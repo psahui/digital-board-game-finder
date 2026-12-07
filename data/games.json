@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:12+00:00",
+ "generated": "2026-12-07T00:20+00:00",
  "country": "au",
  "top_n": 500,
  "games": [
@@ -102,7 +102,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14388887
+    "plays": 14401576
    },
    "steam": [
     {
@@ -445,7 +445,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 7381
+    "plays": 7426
    },
    "steam": [
     {
@@ -576,7 +576,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5982275
+    "plays": 5989224
    },
    "steam": [
     {
@@ -853,7 +853,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 503365
+    "plays": 503600
    },
    "steam": [
     {
@@ -1120,7 +1120,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4718886
+    "plays": 4721925
    },
    "steam": [
     {
@@ -1426,7 +1426,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 28130
+    "plays": 29128
    },
    "steam": [],
    "vtt": [],
@@ -1556,7 +1556,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14661413
+    "plays": 14666972
    },
    "steam": [],
    "vtt": [],
@@ -1685,7 +1685,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 534003
+    "plays": 534248
    },
    "steam": [],
    "vtt": [],
@@ -1750,7 +1750,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 143640
+    "plays": 143800
    },
    "steam": [
     {
@@ -1880,7 +1880,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3527135
+    "plays": 3529542
    },
    "steam": [
     {
@@ -1970,7 +1970,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 61082
+    "plays": 61145
    },
    "steam": [
     {
@@ -2053,11 +2053,11 @@
      3,
      4
     ],
-    "avg_minutes": 52,
+    "avg_minutes": 53,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 436803
+    "plays": 436999
    },
    "steam": [],
    "vtt": [],
@@ -2110,7 +2110,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1045726
+    "plays": 1046413
    },
    "steam": [],
    "vtt": [],
@@ -2306,11 +2306,11 @@
      4,
      5
     ],
-    "avg_minutes": 74,
+    "avg_minutes": 75,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 92846
+    "plays": 92893
    },
    "steam": [],
    "vtt": [
@@ -2380,7 +2380,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 913329
+    "plays": 913482
    },
    "steam": [
     {
@@ -2506,11 +2506,11 @@
      3,
      4
     ],
-    "avg_minutes": 50,
+    "avg_minutes": 51,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 321866
+    "plays": 321983
    },
    "steam": [
     {
@@ -2644,7 +2644,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11032167
+    "plays": 11041510
    },
    "steam": [
     {
@@ -2739,11 +2739,11 @@
      3,
      4
     ],
-    "avg_minutes": 98,
+    "avg_minutes": 99,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 34040
+    "plays": 34144
    },
    "steam": [
     {
@@ -2753,9 +2753,9 @@
      "url": "https://store.steampowered.com/app/5531750/",
      "confidence": 0.85,
      "is_free": false,
-     "price": null,
-     "price_initial": null,
-     "discount": 0,
+     "price": 10.83,
+     "price_initial": 12.75,
+     "discount": 15,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -2764,9 +2764,9 @@
      "publishers": [
       "Recber Studio"
      ],
-     "release": "28 Feb, 2027",
-     "coming_soon": true,
-     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531750/7f72a25930b7d4533e25592ca773a02e672b72dc/header.jpg?t=1795681261",
+     "release": "6 Dec, 2026",
+     "coming_soon": false,
+     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531750/7f72a25930b7d4533e25592ca773a02e672b72dc/header.jpg?t=1796548452",
      "reviews": null
     }
    ],
@@ -2890,7 +2890,7 @@
    "rank": 44,
    "rating": 8.07,
    "weight": 1.23,
-   "usersrated": 21767,
+   "usersrated": 21769,
    "categories": [
     "Family"
    ],
@@ -3009,9 +3009,9 @@
    "name": "Ticket to Ride Legacy: Legends of the West",
    "year": 2023,
    "rank": 46,
-   "rating": 8.6,
+   "rating": 8.59,
    "weight": 2.55,
-   "usersrated": 7517,
+   "usersrated": 7520,
    "categories": [
     "Family"
    ],
@@ -3131,7 +3131,7 @@
    "rank": 48,
    "rating": 8.03,
    "weight": 2.06,
-   "usersrated": 27255,
+   "usersrated": 27261,
    "categories": [
     "Family"
    ],
@@ -3176,7 +3176,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 348538
+    "plays": 348641
    },
    "steam": [],
    "vtt": [],
@@ -3267,7 +3267,7 @@
    "rank": 50,
    "rating": 7.99,
    "weight": 2.2,
-   "usersrated": 44576,
+   "usersrated": 44592,
    "categories": [
     "Family"
    ],
@@ -3318,7 +3318,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 959614
+    "plays": 960194
    },
    "steam": [
     {
@@ -3361,7 +3361,7 @@
    "rank": 51,
    "rating": 8.04,
    "weight": 2.01,
-   "usersrated": 35138,
+   "usersrated": 35175,
    "categories": [
     "Family",
     "Abstract"
@@ -3409,7 +3409,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3642274
+    "plays": 3646949
    },
    "steam": [],
    "vtt": [],
@@ -3664,11 +3664,11 @@
      4,
      5
     ],
-    "avg_minutes": 34,
+    "avg_minutes": 33,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 95820
+    "plays": 95864
    },
    "steam": [],
    "vtt": [],
@@ -3729,7 +3729,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 260480
+    "plays": 260687
    },
    "steam": [],
    "vtt": [],
@@ -3788,7 +3788,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2941678
+    "plays": 2942148
    },
    "steam": [],
    "vtt": [],
@@ -3971,7 +3971,7 @@
    "rank": 63,
    "rating": 7.88,
    "weight": 1.84,
-   "usersrated": 58423,
+   "usersrated": 58438,
    "categories": [
     "Family",
     "Abstract"
@@ -4093,11 +4093,11 @@
      6,
      7
     ],
-    "avg_minutes": 54,
+    "avg_minutes": 55,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 121612
+    "plays": 121650
    },
    "steam": [
     {
@@ -4182,11 +4182,11 @@
      3,
      4
     ],
-    "avg_minutes": 70,
+    "avg_minutes": 71,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 53760
+    "plays": 53773
    },
    "steam": [],
    "vtt": [],
@@ -4365,11 +4365,11 @@
      3,
      4
     ],
-    "avg_minutes": 36,
+    "avg_minutes": 37,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 335708
+    "plays": 335848
    },
    "steam": [],
    "vtt": [],
@@ -4429,7 +4429,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 108247
+    "plays": 108277
    },
    "steam": [
     {
@@ -4565,7 +4565,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 683907
+    "plays": 684598
    },
    "steam": [],
    "vtt": [],
@@ -4816,7 +4816,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 808875
+    "plays": 808960
    },
    "steam": [],
    "vtt": [],
@@ -4872,11 +4872,11 @@
      3,
      4
     ],
-    "avg_minutes": 26,
+    "avg_minutes": 27,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 389283
+    "plays": 389338
    },
    "steam": [],
    "vtt": [],
@@ -5003,7 +5003,7 @@
    "rank": 81,
    "rating": 8.02,
    "weight": 2.01,
-   "usersrated": 16966,
+   "usersrated": 16978,
    "categories": [
     "Family"
    ],
@@ -5041,7 +5041,7 @@
    "rank": 82,
    "rating": 7.8,
    "weight": 1.95,
-   "usersrated": 60934,
+   "usersrated": 60947,
    "categories": [
     "Family"
    ],
@@ -5122,7 +5122,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 33293
+    "plays": 33683
    },
    "steam": [],
    "vtt": [],
@@ -5223,7 +5223,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1963954
+    "plays": 1965003
    },
    "steam": [],
    "vtt": [],
@@ -5443,7 +5443,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 205264
+    "plays": 205373
    },
    "steam": [],
    "vtt": [],
@@ -5497,11 +5497,11 @@
      3,
      4
     ],
-    "avg_minutes": 60,
+    "avg_minutes": 59,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 89076
+    "plays": 89138
    },
    "steam": [],
    "vtt": [],
@@ -5597,7 +5597,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 99157
+    "plays": 99197
    },
    "steam": [],
    "vtt": [],
@@ -5660,7 +5660,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 17161706
+    "plays": 17164211
    },
    "steam": [
     {
@@ -5831,7 +5831,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 104502
+    "plays": 104618
    },
    "steam": [],
    "vtt": [],
@@ -5845,7 +5845,7 @@
    "rank": 98,
    "rating": 7.74,
    "weight": 1.97,
-   "usersrated": 49932,
+   "usersrated": 49939,
    "categories": [
     "Family"
    ],
@@ -5890,7 +5890,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 568625
+    "plays": 568709
    },
    "steam": [],
    "vtt": [],
@@ -5946,7 +5946,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 73044
+    "plays": 73084
    },
    "steam": [],
    "vtt": [],
@@ -6004,7 +6004,7 @@
    "rank": 101,
    "rating": 7.71,
    "weight": 1.78,
-   "usersrated": 112507,
+   "usersrated": 112531,
    "categories": [
     "Family",
     "Abstract"
@@ -6047,7 +6047,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 30014972
+    "plays": 30031143
    },
    "steam": [],
    "vtt": [],
@@ -6099,11 +6099,11 @@
      4,
      5
     ],
-    "avg_minutes": 58,
+    "avg_minutes": 56,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32218
+    "plays": 32223
    },
    "steam": [],
    "vtt": [],
@@ -6463,7 +6463,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1183963
+    "plays": 1185048
    },
    "steam": [],
    "vtt": [],
@@ -6587,7 +6587,7 @@
    "rank": 112,
    "rating": 7.77,
    "weight": 1.4,
-   "usersrated": 30343,
+   "usersrated": 30353,
    "categories": [
     "Family"
    ],
@@ -6739,7 +6739,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 136479
+    "plays": 136500
    },
    "steam": [
     {
@@ -6820,51 +6820,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 248116
+    "plays": 248177
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 62219,
-   "name": "Dominant Species",
-   "year": 2010,
-   "rank": 117,
-   "rating": 7.8,
-   "weight": 4.04,
-   "usersrated": 22659,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 609,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "blurb": "With an ice age approaching, which animals will best propagate, migrate, and adapt?",
-   "digital": [
-    "TableTop Simulator Mod (TTS)",
-    "Tabletopia",
-    "VASSAL"
-   ],
-   "image": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__square200/img/JOpXbkNthbcHvfyTpS09MoGTQI8=/200x200/filters:strip_icc()/pic784193.jpg",
-   "maxplayers": 6,
-   "maxplaytime": 240,
-   "minplayers": 2,
-   "minplaytime": 120,
-   "themes": [
-    "Animals",
-    "Environmental",
-    "Prehistoric"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -6874,10 +6831,10 @@
    "bgg_id": 225694,
    "name": "Decrypto",
    "year": 2018,
-   "rank": 117,
+   "rank": 116,
    "rating": 7.76,
    "weight": 1.82,
-   "usersrated": 28524,
+   "usersrated": 28562,
    "categories": [
     "Party"
    ],
@@ -6925,8 +6882,51 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 68520
+    "plays": 68572
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 62219,
+   "name": "Dominant Species",
+   "year": 2010,
+   "rank": 117,
+   "rating": 7.8,
+   "weight": 4.04,
+   "usersrated": 22659,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 609,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "blurb": "With an ice age approaching, which animals will best propagate, migrate, and adapt?",
+   "digital": [
+    "TableTop Simulator Mod (TTS)",
+    "Tabletopia",
+    "VASSAL"
+   ],
+   "image": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__square200/img/JOpXbkNthbcHvfyTpS09MoGTQI8=/200x200/filters:strip_icc()/pic784193.jpg",
+   "maxplayers": 6,
+   "maxplaytime": 240,
+   "minplayers": 2,
+   "minplaytime": 120,
+   "themes": [
+    "Animals",
+    "Environmental",
+    "Prehistoric"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -6991,7 +6991,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 12629426
+    "plays": 12632283
    },
    "steam": [],
    "vtt": [],
@@ -7005,7 +7005,7 @@
    "rank": 119,
    "rating": 7.72,
    "weight": 1.94,
-   "usersrated": 34242,
+   "usersrated": 34252,
    "categories": [
     "Family"
    ],
@@ -7043,7 +7043,7 @@
    "rank": 120,
    "rating": 7.98,
    "weight": 1.94,
-   "usersrated": 12377,
+   "usersrated": 12384,
    "categories": [
     "Family"
    ],
@@ -7124,7 +7124,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1238342
+    "plays": 1238662
    },
    "steam": [
     {
@@ -7251,7 +7251,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 442265
+    "plays": 442385
    },
    "steam": [],
    "vtt": [],
@@ -7504,7 +7504,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 33185
+    "plays": 33282
    },
    "steam": [],
    "vtt": [],
@@ -7602,11 +7602,11 @@
      3,
      4
     ],
-    "avg_minutes": 37,
+    "avg_minutes": 34,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 142898
+    "plays": 142916
    },
    "steam": [
     {
@@ -7837,7 +7837,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 50410
+    "plays": 50425
    },
    "steam": [],
    "vtt": [],
@@ -7898,7 +7898,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88927
+    "plays": 88955
    },
    "steam": [],
    "vtt": [],
@@ -8030,7 +8030,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 83879
+    "plays": 83901
    },
    "steam": [],
    "vtt": [],
@@ -8275,7 +8275,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 127798
+    "plays": 127807
    },
    "steam": [],
    "vtt": [],
@@ -8331,7 +8331,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 158595
+    "plays": 158616
    },
    "steam": [],
    "vtt": [],
@@ -8453,11 +8453,11 @@
      3,
      4
     ],
-    "avg_minutes": 37,
+    "avg_minutes": 38,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38271
+    "plays": 38306
    },
    "steam": [
     {
@@ -8730,7 +8730,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5890825
+    "plays": 5897517
    },
    "steam": [],
    "vtt": [],
@@ -8744,7 +8744,7 @@
    "rank": 150,
    "rating": 7.57,
    "weight": 1.6,
-   "usersrated": 75617,
+   "usersrated": 75628,
    "categories": [
     "Family",
     "Abstract"
@@ -8786,7 +8786,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3369538
+    "plays": 3370912
    },
    "steam": [
     {
@@ -8981,7 +8981,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 14111
+    "plays": 14319
    },
    "steam": [],
    "vtt": [],
@@ -9037,7 +9037,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 224185
+    "plays": 224202
    },
    "steam": [],
    "vtt": [],
@@ -9200,7 +9200,7 @@
    "rank": 158,
    "rating": 7.59,
    "weight": 1.03,
-   "usersrated": 36386,
+   "usersrated": 36422,
    "categories": [
     "Party"
    ],
@@ -9247,7 +9247,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 293104
+    "plays": 293254
    },
    "steam": [],
    "vtt": [],
@@ -9304,7 +9304,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 5635
+    "plays": 5672
    },
    "steam": [],
    "vtt": [],
@@ -9354,11 +9354,11 @@
      3,
      4
     ],
-    "avg_minutes": 63,
+    "avg_minutes": 61,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88106
+    "plays": 88114
    },
    "steam": [],
    "vtt": [],
@@ -9410,7 +9410,7 @@
    "rank": 162,
    "rating": 7.52,
    "weight": 1.25,
-   "usersrated": 106647,
+   "usersrated": 106724,
    "categories": [
     "Party"
    ],
@@ -9740,7 +9740,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 410277
+    "plays": 410557
    },
    "steam": [],
    "vtt": [],
@@ -9996,7 +9996,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88180
+    "plays": 88355
    },
    "steam": [],
    "vtt": [],
@@ -10054,7 +10054,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 172369
+    "plays": 172438
    },
    "steam": [],
    "vtt": [],
@@ -10182,7 +10182,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1607316
+    "plays": 1608111
    },
    "steam": [],
    "vtt": [],
@@ -10273,7 +10273,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 599304
+    "plays": 599419
    },
    "steam": [],
    "vtt": [],
@@ -10333,11 +10333,11 @@
      4,
      5
     ],
-    "avg_minutes": 12,
+    "avg_minutes": 13,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1091222
+    "plays": 1091380
    },
    "steam": [
     {
@@ -10447,7 +10447,7 @@
    "rank": 181,
    "rating": 7.52,
    "weight": 1.92,
-   "usersrated": 87298,
+   "usersrated": 87303,
    "categories": [
     "Family"
    ],
@@ -10489,7 +10489,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3483166
+    "plays": 3486188
    },
    "steam": [
     {
@@ -10571,11 +10571,11 @@
      3,
      4
     ],
-    "avg_minutes": 45,
+    "avg_minutes": 46,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11150
+    "plays": 11193
    },
    "steam": [],
    "vtt": [],
@@ -10629,7 +10629,7 @@
    "rank": 184,
    "rating": 7.82,
    "weight": 2.32,
-   "usersrated": 12974,
+   "usersrated": 12975,
    "categories": [
     "Abstract"
    ],
@@ -10671,7 +10671,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 586863
+    "plays": 587141
    },
    "steam": [],
    "vtt": [],
@@ -10685,7 +10685,7 @@
    "rank": 185,
    "rating": 7.6,
    "weight": 2.13,
-   "usersrated": 31461,
+   "usersrated": 31465,
    "categories": [
     "Family"
    ],
@@ -10731,7 +10731,69 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 167590
+    "plays": 167707
+   },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 271324,
+   "name": "It's a Wonderful World",
+   "year": 2019,
+   "rank": 187,
+   "rating": 7.62,
+   "weight": 2.32,
+   "usersrated": 24076,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 458,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Draft yourself the ‘perfect’ dystopia, complete projects and churn out resources.",
+   "digital": [
+    "Board Game Arena",
+    "Game Park"
+   ],
+   "image": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__square200/img/Sb4GPFGBqJhmGdn5jW8rzCgYiG0=/200x200/filters:strip_icc()/pic4651175.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 45,
+   "minplayers": 1,
+   "minplaytime": 45,
+   "themes": [
+    "Card Game",
+    "Civilization",
+    "Economic",
+    "Science Fiction"
+   ],
+   "bga": {
+    "slug": "itsawonderfulworld",
+    "name": "It's a Wonderful World",
+    "url": "https://boardgamearena.com/gamepanel?game=itsawonderfulworld",
+    "premium": true,
+    "status": "public",
+    "players": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "avg_minutes": 13,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 4458345
    },
    "steam": [],
    "vtt": [],
@@ -10742,10 +10804,10 @@
    "bgg_id": 263918,
    "name": "Cartographers",
    "year": 2019,
-   "rank": 186,
+   "rank": 187,
    "rating": 7.54,
    "weight": 1.89,
-   "usersrated": 37456,
+   "usersrated": 37461,
    "categories": [
     "Family"
    ],
@@ -10806,7 +10868,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1805402
+    "plays": 1806701
    },
    "steam": [
     {
@@ -10834,68 +10896,6 @@
      "reviews": null
     }
    ],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 271324,
-   "name": "It's a Wonderful World",
-   "year": 2019,
-   "rank": 187,
-   "rating": 7.62,
-   "weight": 2.32,
-   "usersrated": 24076,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 458,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Draft yourself the ‘perfect’ dystopia, complete projects and churn out resources.",
-   "digital": [
-    "Board Game Arena",
-    "Game Park"
-   ],
-   "image": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__square200/img/Sb4GPFGBqJhmGdn5jW8rzCgYiG0=/200x200/filters:strip_icc()/pic4651175.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 45,
-   "minplayers": 1,
-   "minplaytime": 45,
-   "themes": [
-    "Card Game",
-    "Civilization",
-    "Economic",
-    "Science Fiction"
-   ],
-   "bga": {
-    "slug": "itsawonderfulworld",
-    "name": "It's a Wonderful World",
-    "url": "https://boardgamearena.com/gamepanel?game=itsawonderfulworld",
-    "premium": true,
-    "status": "public",
-    "players": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "avg_minutes": 13,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 4455755
-   },
-   "steam": [],
    "vtt": [],
    "note": null,
    "steam_delisted": false
@@ -11052,7 +11052,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1353021
+    "plays": 1353353
    },
    "steam": [],
    "vtt": [],
@@ -11114,7 +11114,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 6026392
+    "plays": 6027612
    },
    "steam": [
     {
@@ -11248,7 +11248,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 57014
+    "plays": 57256
    },
    "steam": [],
    "vtt": [],
@@ -11308,7 +11308,7 @@
    "rank": 195,
    "rating": 7.67,
    "weight": 1.74,
-   "usersrated": 17588,
+   "usersrated": 17606,
    "categories": [
     "Family"
    ],
@@ -11354,7 +11354,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2702954
+    "plays": 2706029
    },
    "steam": [],
    "vtt": [],
@@ -11518,7 +11518,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 27870
+    "plays": 27887
    },
    "steam": [],
    "vtt": [],
@@ -11723,7 +11723,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 51056
+    "plays": 51077
    },
    "steam": [],
    "vtt": [],
@@ -11818,7 +11818,7 @@
    "rank": 205,
    "rating": 7.48,
    "weight": 1.46,
-   "usersrated": 59528,
+   "usersrated": 59532,
    "categories": [
     "Family"
    ],
@@ -11858,7 +11858,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 3022148
+    "plays": 3022601
    },
    "steam": [],
    "vtt": [],
@@ -11961,7 +11961,7 @@
    "rank": 208,
    "rating": 7.55,
    "weight": 1.85,
-   "usersrated": 28734,
+   "usersrated": 28736,
    "categories": [
     "Family"
    ],
@@ -12022,48 +12022,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 103885,
-   "name": "Star Wars: X-Wing Miniatures Game",
-   "year": 2012,
-   "rank": 209,
-   "rating": 7.62,
-   "weight": 2.49,
-   "usersrated": 25620,
-   "categories": [
-    "Wargames",
-    "Customizable"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 361,
-   "rec_players": [
-    2,
-    3
-   ],
-   "blurb": "Pilot your ships in tight arcs to take out the enemy! The universe can be yours.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/yNqgVxaqoZepir7Hzkfe-Q__square200/img/Z7EbQLkjoQns1dt9XMdUeRbyx8g=/200x200/filters:strip_icc()/pic1603292.jpg",
-   "maxplayers": 2,
-   "maxplaytime": 45,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Aviation / Flight",
-    "Bluffing",
-    "Collectible Components",
-    "Miniatures",
-    "Movies / TV / Radio theme",
-    "Science Fiction",
-    "Wargame"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 283948,
    "name": "Marco Polo II: In the Service of the Khan",
    "year": 2019,
@@ -12113,8 +12071,50 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 133906
+    "plays": 133934
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 103885,
+   "name": "Star Wars: X-Wing Miniatures Game",
+   "year": 2012,
+   "rank": 210,
+   "rating": 7.62,
+   "weight": 2.49,
+   "usersrated": 25621,
+   "categories": [
+    "Wargames",
+    "Customizable"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 361,
+   "rec_players": [
+    2,
+    3
+   ],
+   "blurb": "Pilot your ships in tight arcs to take out the enemy! The universe can be yours.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/yNqgVxaqoZepir7Hzkfe-Q__square200/img/Z7EbQLkjoQns1dt9XMdUeRbyx8g=/200x200/filters:strip_icc()/pic1603292.jpg",
+   "maxplayers": 2,
+   "maxplaytime": 45,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Aviation / Flight",
+    "Bluffing",
+    "Collectible Components",
+    "Miniatures",
+    "Movies / TV / Radio theme",
+    "Science Fiction",
+    "Wargame"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -12294,11 +12294,11 @@
      3,
      4
     ],
-    "avg_minutes": 34,
+    "avg_minutes": 33,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 357465
+    "plays": 357625
    },
    "steam": [
     {
@@ -12439,7 +12439,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 318061
+    "plays": 318267
    },
    "steam": [],
    "vtt": [],
@@ -12502,7 +12502,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 444733
+    "plays": 444951
    },
    "steam": [],
    "vtt": [],
@@ -12558,7 +12558,7 @@
    "rank": 219,
    "rating": 7.5,
    "weight": 1.85,
-   "usersrated": 35528,
+   "usersrated": 35532,
    "categories": [
     "Family"
    ],
@@ -12615,7 +12615,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3116939
+    "plays": 3117832
    },
    "steam": [],
    "vtt": [],
@@ -13045,7 +13045,7 @@
    "rank": 229,
    "rating": 7.47,
    "weight": 1.92,
-   "usersrated": 49380,
+   "usersrated": 49384,
    "categories": [
     "Family",
     "Abstract"
@@ -13116,7 +13116,7 @@
    "rank": 230,
    "rating": 7.53,
    "weight": 2.27,
-   "usersrated": 32328,
+   "usersrated": 32329,
    "categories": [
     "Wargames"
    ],
@@ -13154,7 +13154,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 791789
+    "plays": 792127
    },
    "steam": [],
    "vtt": [],
@@ -13209,7 +13209,7 @@
    "rank": 232,
    "rating": 7.54,
    "weight": 2.14,
-   "usersrated": 24388,
+   "usersrated": 24394,
    "categories": [
     "Family"
    ],
@@ -13255,7 +13255,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4210977
+    "plays": 4213369
    },
    "steam": [],
    "vtt": [],
@@ -13394,7 +13394,7 @@
    "rank": 236,
    "rating": 7.98,
    "weight": 2.8,
-   "usersrated": 6801,
+   "usersrated": 6803,
    "categories": [
     "Wargames"
    ],
@@ -13505,7 +13505,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 87507
+    "plays": 87589
    },
    "steam": [],
    "vtt": [],
@@ -13556,63 +13556,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 434654,
-   "name": "Toy Battle",
-   "year": 2025,
-   "rank": 239,
-   "rating": 7.84,
-   "weight": 1.5,
-   "usersrated": 9054,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 88,
-   "rec_players": [
-    2
-   ],
-   "blurb": "Send forth an army of toys to conquer territories.",
-   "digital": [
-    "Board Game Arena"
-   ],
-   "image": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__square200/img/pDValD6pxDpsuUwxBhHUW2jIqt4=/200x200/filters:strip_icc()/pic8589750.jpg",
-   "maxplayers": 2,
-   "maxplaytime": 15,
-   "minplayers": 2,
-   "minplaytime": 15,
-   "themes": [
-    "Wargame"
-   ],
-   "bga": {
-    "slug": "toybattle",
-    "name": "Toy Battle",
-    "url": "https://boardgamearena.com/gamepanel?game=toybattle",
-    "premium": true,
-    "status": "public",
-    "players": [
-     2
-    ],
-    "avg_minutes": 5,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 1565200
-   },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 822,
    "name": "Carcassonne",
    "year": 2000,
-   "rank": 240,
+   "rank": 239,
    "rating": 7.42,
    "weight": 1.88,
-   "usersrated": 142706,
+   "usersrated": 142714,
    "categories": [
     "Family"
    ],
@@ -13660,7 +13610,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 16038323
+    "plays": 16044192
    },
    "steam": [
     {
@@ -13698,47 +13648,50 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 128882,
-   "name": "The Resistance: Avalon",
-   "year": 2012,
+   "bgg_id": 434654,
+   "name": "Toy Battle",
+   "year": 2025,
    "rank": 240,
-   "rating": 7.49,
-   "weight": 1.74,
-   "usersrated": 37312,
+   "rating": 7.84,
+   "weight": 1.5,
+   "usersrated": 9073,
    "categories": [
-    "Party"
+    "Family"
    ],
    "best_players": [
-    7,
-    8
+    2
    ],
-   "player_votes": 545,
+   "player_votes": 88,
    "rec_players": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
+    2
    ],
-   "blurb": "Who can you trust? A game of social deduction set in King Arthur’s legendary realm.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/LPa6rsGcv8S0-OeNjCOAEQ__square200/img/E6EKPkVz2KrmRZVgwCHFYeZXzJU=/200x200/filters:strip_icc()/pic1398895.jpg",
-   "maxplayers": 10,
-   "maxplaytime": 30,
-   "minplayers": 5,
-   "minplaytime": 30,
+   "blurb": "Send forth an army of toys to conquer territories.",
+   "digital": [
+    "Board Game Arena"
+   ],
+   "image": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__square200/img/pDValD6pxDpsuUwxBhHUW2jIqt4=/200x200/filters:strip_icc()/pic8589750.jpg",
+   "maxplayers": 2,
+   "maxplaytime": 15,
+   "minplayers": 2,
+   "minplaytime": 15,
    "themes": [
-    "Bluffing",
-    "Card Game",
-    "Deduction",
-    "Fantasy",
-    "Medieval",
-    "Negotiation",
-    "Party Game",
-    "Spies / Secret Agents"
+    "Wargame"
    ],
-   "bga": null,
+   "bga": {
+    "slug": "toybattle",
+    "name": "Toy Battle",
+    "url": "https://boardgamearena.com/gamepanel?game=toybattle",
+    "premium": true,
+    "status": "public",
+    "players": [
+     2
+    ],
+    "avg_minutes": 5,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 1567497
+   },
    "steam": [],
    "vtt": [],
    "note": null,
@@ -13751,7 +13704,7 @@
    "rank": 241,
    "rating": 7.66,
    "weight": 3.92,
-   "usersrated": 18621,
+   "usersrated": 18620,
    "categories": [
     "Abstract"
    ],
@@ -13797,12 +13750,59 @@
     "players": [
      2
     ],
-    "avg_minutes": 35,
+    "avg_minutes": 34,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 94787
+    "plays": 94809
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 128882,
+   "name": "The Resistance: Avalon",
+   "year": 2012,
+   "rank": 242,
+   "rating": 7.49,
+   "weight": 1.74,
+   "usersrated": 37327,
+   "categories": [
+    "Party"
+   ],
+   "best_players": [
+    7,
+    8
+   ],
+   "player_votes": 545,
+   "rec_players": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "blurb": "Who can you trust? A game of social deduction set in King Arthur’s legendary realm.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/LPa6rsGcv8S0-OeNjCOAEQ__square200/img/E6EKPkVz2KrmRZVgwCHFYeZXzJU=/200x200/filters:strip_icc()/pic1398895.jpg",
+   "maxplayers": 10,
+   "maxplaytime": 30,
+   "minplayers": 5,
+   "minplaytime": 30,
+   "themes": [
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Fantasy",
+    "Medieval",
+    "Negotiation",
+    "Party Game",
+    "Spies / Secret Agents"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -13886,7 +13886,7 @@
    "rank": 244,
    "rating": 7.62,
    "weight": 1.97,
-   "usersrated": 15367,
+   "usersrated": 15370,
    "categories": [
     "Family"
    ],
@@ -13949,7 +13949,7 @@
    "rank": 245,
    "rating": 7.42,
    "weight": 1.77,
-   "usersrated": 92468,
+   "usersrated": 92482,
    "categories": [
     "Family"
    ],
@@ -13993,7 +13993,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11449647
+    "plays": 11455621
    },
    "steam": [
     {
@@ -14079,12 +14079,52 @@
      5,
      6
     ],
-    "avg_minutes": 69,
+    "avg_minutes": 68,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 37867
+    "plays": 37881
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 282524,
+   "name": "Horrified",
+   "year": 2019,
+   "rank": 248,
+   "rating": 7.58,
+   "weight": 2.02,
+   "usersrated": 20623,
+   "categories": [
+    "Thematic",
+    "Family"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 307,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Classic movie monsters terrorize a town! Can your team stop them in time?",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/SoClIcwjDo_iZs0idVikDw__square200/img/aR4gPzJvodkaJzh3iFCJhjWw25w=/200x200/filters:strip_icc()/pic4848330.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 60,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Horror",
+    "Movies / TV / Radio theme"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -14094,10 +14134,10 @@
    "bgg_id": 287954,
    "name": "Azul: Summer Pavilion",
    "year": 2019,
-   "rank": 247,
+   "rank": 248,
    "rating": 7.55,
    "weight": 2.08,
-   "usersrated": 20023,
+   "usersrated": 20028,
    "categories": [
     "Family",
     "Abstract"
@@ -14140,48 +14180,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 599458
+    "plays": 599780
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 282524,
-   "name": "Horrified",
-   "year": 2019,
-   "rank": 248,
-   "rating": 7.58,
-   "weight": 2.02,
-   "usersrated": 20623,
-   "categories": [
-    "Thematic",
-    "Family"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 307,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Classic movie monsters terrorize a town! Can your team stop them in time?",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/SoClIcwjDo_iZs0idVikDw__square200/img/aR4gPzJvodkaJzh3iFCJhjWw25w=/200x200/filters:strip_icc()/pic4848330.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 60,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Horror",
-    "Movies / TV / Radio theme"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -14236,7 +14236,7 @@
    "rank": 250,
    "rating": 7.51,
    "weight": 1.5,
-   "usersrated": 25462,
+   "usersrated": 25476,
    "categories": [
     "Family"
    ],
@@ -14277,7 +14277,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4583376
+    "plays": 4586265
    },
    "steam": [],
    "vtt": [],
@@ -14375,7 +14375,7 @@
    "rank": 253,
    "rating": 7.53,
    "weight": 1.95,
-   "usersrated": 20548,
+   "usersrated": 20557,
    "categories": [
     "Family"
    ],
@@ -14424,7 +14424,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3509038
+    "plays": 3512671
    },
    "steam": [
     {
@@ -14502,7 +14502,7 @@
    "rank": 255,
    "rating": 7.72,
    "weight": 1.17,
-   "usersrated": 12011,
+   "usersrated": 12087,
    "categories": [
     "Family",
     "Party"
@@ -14585,7 +14585,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 335648
+    "plays": 335815
    },
    "steam": [
     {
@@ -14821,11 +14821,11 @@
      4,
      5
     ],
-    "avg_minutes": 20,
+    "avg_minutes": 21,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 321584
+    "plays": 321625
    },
    "steam": [],
    "vtt": [],
@@ -14839,7 +14839,7 @@
    "rank": 261,
    "rating": 7.77,
    "weight": 2.69,
-   "usersrated": 9173,
+   "usersrated": 9176,
    "categories": [
     "Wargames"
    ],
@@ -14912,7 +14912,7 @@
    "rank": 263,
    "rating": 7.7,
    "weight": 2.62,
-   "usersrated": 10212,
+   "usersrated": 10211,
    "categories": [
     "Abstract"
    ],
@@ -14951,7 +14951,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 36442
+    "plays": 36468
    },
    "steam": [],
    "vtt": [],
@@ -14965,7 +14965,7 @@
    "rank": 264,
    "rating": 7.38,
    "weight": 1.82,
-   "usersrated": 100247,
+   "usersrated": 100259,
    "categories": [
     "Family"
    ],
@@ -15010,7 +15010,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18523424
+    "plays": 18533461
    },
    "steam": [
     {
@@ -15118,7 +15118,7 @@
    "rank": 266,
    "rating": 7.59,
    "weight": 1.13,
-   "usersrated": 13116,
+   "usersrated": 13135,
    "categories": [
     "Party"
    ],
@@ -15158,7 +15158,7 @@
    "rank": 267,
    "rating": 8.07,
    "weight": 3.87,
-   "usersrated": 5777,
+   "usersrated": 5779,
    "categories": [
     "Wargames"
    ],
@@ -15196,7 +15196,7 @@
    "rank": 268,
    "rating": 7.53,
    "weight": 1.51,
-   "usersrated": 18917,
+   "usersrated": 18919,
    "categories": [
     "Family",
     "Party"
@@ -15277,7 +15277,7 @@
    "rank": 270,
    "rating": 7.48,
    "weight": 1.74,
-   "usersrated": 35927,
+   "usersrated": 35975,
    "categories": [
     "Party"
    ],
@@ -15505,7 +15505,7 @@
    "rank": 275,
    "rating": 7.5,
    "weight": 1.82,
-   "usersrated": 19002,
+   "usersrated": 19004,
    "categories": [
     "Family"
    ],
@@ -15633,7 +15633,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 211982
+    "plays": 212149
    },
    "steam": [],
    "vtt": [],
@@ -15684,11 +15684,11 @@
      3,
      4
     ],
-    "avg_minutes": 44,
+    "avg_minutes": 45,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 69457
+    "plays": 69470
    },
    "steam": [],
    "vtt": [],
@@ -15743,7 +15743,7 @@
    "rank": 280,
    "rating": 7.47,
    "weight": 2.2,
-   "usersrated": 24372,
+   "usersrated": 24376,
    "categories": [
     "Family",
     "Abstract"
@@ -15808,6 +15808,48 @@
    ],
    "vtt": [],
    "note": "Digital version is called Quilts and Cats of Calico.",
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 446497,
+   "name": "Hot Streak",
+   "year": 2025,
+   "rank": 281,
+   "rating": 7.75,
+   "weight": 1.22,
+   "usersrated": 8887,
+   "categories": [
+    "Party"
+   ],
+   "best_players": [
+    5,
+    6
+   ],
+   "player_votes": 122,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "blurb": "Which mascot will cross the finish line first? Who will be DQ'd?",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/co36SqyPYlM1QwVW6XSwyQ__square200/img/kSF8iE1KZFu_mHpCmyGReNAaYb0=/200x200/filters:strip_icc()/pic8933083.jpg",
+   "maxplayers": 99,
+   "maxplaytime": 20,
+   "minplayers": 2,
+   "minplaytime": 20,
+   "themes": [
+    "Humor",
+    "Party Game",
+    "Racing"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
    "steam_delisted": false
   },
   {
@@ -15897,7 +15939,7 @@
    "rank": 284,
    "rating": 7.4,
    "weight": 1.36,
-   "usersrated": 27485,
+   "usersrated": 27488,
    "categories": [
     "Family",
     "Party"
@@ -15960,48 +16002,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 446497,
-   "name": "Hot Streak",
-   "year": 2025,
-   "rank": 284,
-   "rating": 7.75,
-   "weight": 1.22,
-   "usersrated": 8826,
-   "categories": [
-    "Party"
-   ],
-   "best_players": [
-    5,
-    6
-   ],
-   "player_votes": 122,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "blurb": "Which mascot will cross the finish line first? Who will be DQ'd?",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/co36SqyPYlM1QwVW6XSwyQ__square200/img/kSF8iE1KZFu_mHpCmyGReNAaYb0=/200x200/filters:strip_icc()/pic8933083.jpg",
-   "maxplayers": 99,
-   "maxplaytime": 20,
-   "minplayers": 2,
-   "minplaytime": 20,
-   "themes": [
-    "Humor",
-    "Party Game",
-    "Racing"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 146886,
    "name": "La Granja",
    "year": 2014,
@@ -16048,11 +16048,11 @@
      3,
      4
     ],
-    "avg_minutes": 37,
+    "avg_minutes": 36,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 234149
+    "plays": 234199
    },
    "steam": [],
    "vtt": [],
@@ -16066,7 +16066,7 @@
    "rank": 286,
    "rating": 7.53,
    "weight": 1.73,
-   "usersrated": 16828,
+   "usersrated": 16831,
    "categories": [
     "Family"
    ],
@@ -16116,7 +16116,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 466664
+    "plays": 467452
    },
    "steam": [],
    "vtt": [],
@@ -16246,7 +16246,7 @@
    "rank": 290,
    "rating": 7.95,
    "weight": 3.27,
-   "usersrated": 6190,
+   "usersrated": 6192,
    "categories": [
     "Wargames"
    ],
@@ -16283,7 +16283,7 @@
    "rank": 291,
    "rating": 7.44,
    "weight": 1.67,
-   "usersrated": 21981,
+   "usersrated": 21983,
    "categories": [
     "Family"
    ],
@@ -16320,7 +16320,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 226651
+    "plays": 226763
    },
    "steam": [],
    "vtt": [],
@@ -16499,7 +16499,7 @@
    "rank": 296,
    "rating": 7.47,
    "weight": 1.71,
-   "usersrated": 20218,
+   "usersrated": 20222,
    "categories": [
     "Family"
    ],
@@ -16536,7 +16536,7 @@
    "rank": 297,
    "rating": 7.37,
    "weight": 1.33,
-   "usersrated": 41325,
+   "usersrated": 41332,
    "categories": [
     "Family"
    ],
@@ -16586,7 +16586,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 394910
+    "plays": 395055
    },
    "steam": [
     {
@@ -16832,7 +16832,7 @@
    "rank": 302,
    "rating": 7.41,
    "weight": 1.6,
-   "usersrated": 25681,
+   "usersrated": 25692,
    "categories": [
     "Party"
    ],
@@ -17005,54 +17005,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 156546,
-   "name": "Monikers",
-   "year": 2015,
-   "rank": 304,
-   "rating": 7.75,
-   "weight": 1.09,
-   "usersrated": 8100,
-   "categories": [
-    "Party"
-   ],
-   "best_players": [
-    6,
-    8,
-    10
-   ],
-   "player_votes": 53,
-   "rec_players": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "blurb": "Get your friends to guess the name on the card with different rule each round.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/XvWGuvDebUB5Vht9x00ZMg__square200/img/_20lBzjCsv5Zd6HfvU4tfqqtpow=/200x200/filters:strip_icc()/pic9147640.png",
-   "maxplayers": 16,
-   "maxplaytime": 60,
-   "minplayers": 4,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Humor",
-    "Mature / Adult",
-    "Party Game",
-    "Print & Play"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 311193,
    "name": "Anno 1800: The Board Game",
    "year": 2020,
@@ -17119,6 +17071,54 @@
    ],
    "vtt": [],
    "note": "This is the original video game the board game is based on.",
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 156546,
+   "name": "Monikers",
+   "year": 2015,
+   "rank": 306,
+   "rating": 7.75,
+   "weight": 1.09,
+   "usersrated": 8106,
+   "categories": [
+    "Party"
+   ],
+   "best_players": [
+    6,
+    8,
+    10
+   ],
+   "player_votes": 53,
+   "rec_players": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "blurb": "Get your friends to guess the name on the card with different rule each round.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/XvWGuvDebUB5Vht9x00ZMg__square200/img/_20lBzjCsv5Zd6HfvU4tfqqtpow=/200x200/filters:strip_icc()/pic9147640.png",
+   "maxplayers": 16,
+   "maxplaytime": 60,
+   "minplayers": 4,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Humor",
+    "Mature / Adult",
+    "Party Game",
+    "Print & Play"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
    "steam_delisted": false
   },
   {
@@ -17251,7 +17251,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 621577
+    "plays": 621873
    },
    "steam": [],
    "vtt": [
@@ -17462,10 +17462,10 @@
    "bgg_id": 277085,
    "name": "Love Letter",
    "year": 2019,
-   "rank": 314,
+   "rank": 313,
    "rating": 7.5,
    "weight": 1.13,
-   "usersrated": 17294,
+   "usersrated": 17300,
    "categories": [
     "Family",
     "Party"
@@ -17512,7 +17512,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 942999
+    "plays": 943253
    },
    "steam": [
     {
@@ -17698,7 +17698,7 @@
    "rank": 318,
    "rating": 7.33,
    "weight": 1.72,
-   "usersrated": 42944,
+   "usersrated": 42951,
    "categories": [
     "Abstract"
    ],
@@ -17742,7 +17742,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 843432
+    "plays": 843653
    },
    "steam": [],
    "vtt": [],
@@ -17991,11 +17991,11 @@
      4,
      5
     ],
-    "avg_minutes": 62,
+    "avg_minutes": 61,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 61982
+    "plays": 62031
    },
    "steam": [],
    "vtt": [],
@@ -18048,11 +18048,11 @@
      4,
      5
     ],
-    "avg_minutes": 79,
+    "avg_minutes": 78,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5311
+    "plays": 5314
    },
    "steam": [],
    "vtt": [],
@@ -18159,7 +18159,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 854055
+    "plays": 854307
    },
    "steam": [],
    "vtt": [],
@@ -18220,7 +18220,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 503122
+    "plays": 503274
    },
    "steam": [],
    "vtt": [],
@@ -18275,11 +18275,11 @@
      3,
      4
     ],
-    "avg_minutes": 65,
+    "avg_minutes": 62,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5832
+    "plays": 5835
    },
    "steam": [],
    "vtt": [],
@@ -18334,7 +18334,7 @@
    "rank": 330,
    "rating": 7.57,
    "weight": 1.64,
-   "usersrated": 12252,
+   "usersrated": 12257,
    "categories": [
     "Family"
    ],
@@ -18441,11 +18441,11 @@
      4,
      5
     ],
-    "avg_minutes": 29,
+    "avg_minutes": 30,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 13647
+    "plays": 13655
    },
    "steam": [],
    "vtt": [],
@@ -18456,8 +18456,8 @@
    "bgg_id": 244271,
    "name": "Dice Throne: Season Two – Battle Chest",
    "year": 2019,
-   "rank": 332,
-   "rating": 8.03,
+   "rank": 331,
+   "rating": 8.02,
    "weight": 2.16,
    "usersrated": 5633,
    "categories": [
@@ -18712,7 +18712,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 331142
+    "plays": 331309
    },
    "steam": [],
    "vtt": [],
@@ -18726,7 +18726,7 @@
    "rank": 337,
    "rating": 7.29,
    "weight": 1.24,
-   "usersrated": 54191,
+   "usersrated": 54196,
    "categories": [
     "Family"
    ],
@@ -18773,7 +18773,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 7265733
+    "plays": 7267608
    },
    "steam": [
     {
@@ -18859,7 +18859,7 @@
    "rank": 339,
    "rating": 7.31,
    "weight": 2.31,
-   "usersrated": 41038,
+   "usersrated": 41037,
    "categories": [
     "Abstract"
    ],
@@ -18899,7 +18899,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1071240
+    "plays": 1071334
    },
    "steam": [],
    "vtt": [],
@@ -19063,7 +19063,7 @@
    "rank": 344,
    "rating": 7.53,
    "weight": 1.85,
-   "usersrated": 13733,
+   "usersrated": 13734,
    "categories": [
     "Family"
    ],
@@ -19145,11 +19145,11 @@
      4,
      5
     ],
-    "avg_minutes": 40,
+    "avg_minutes": 39,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 77607
+    "plays": 77614
    },
    "steam": [],
    "vtt": [],
@@ -19271,7 +19271,7 @@
    "rank": 348,
    "rating": 7.54,
    "weight": 1.57,
-   "usersrated": 11407,
+   "usersrated": 11417,
    "categories": [
     "Family"
    ],
@@ -19313,7 +19313,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 217683
+    "plays": 218093
    },
    "steam": [],
    "vtt": [],
@@ -19408,7 +19408,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 24348
+    "plays": 24399
    },
    "steam": [],
    "vtt": [],
@@ -19422,7 +19422,7 @@
    "rank": 351,
    "rating": 7.26,
    "weight": 1.47,
-   "usersrated": 51902,
+   "usersrated": 51907,
    "categories": [
     "Family"
    ],
@@ -19462,7 +19462,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5418539
+    "plays": 5419862
    },
    "steam": [
     {
@@ -19649,6 +19649,46 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 46213,
+   "name": "Telestrations",
+   "year": 2009,
+   "rank": 355,
+   "rating": 7.38,
+   "weight": 1.07,
+   "usersrated": 21278,
+   "categories": [
+    "Party"
+   ],
+   "best_players": [
+    8
+   ],
+   "player_votes": 246,
+   "rec_players": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "blurb": "Guess what they drew, then draw what they guessed, and see how funny the changes get.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__square200/img/z6PWzfyL5OwuzlNYuJpcDLJVfkU=/200x200/filters:strip_icc()/pic8855812.jpg",
+   "maxplayers": 8,
+   "maxplaytime": 30,
+   "minplayers": 4,
+   "minplaytime": 30,
+   "themes": [
+    "Humor",
+    "Party Game",
+    "Real-time"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 223321,
    "name": "Detective: A Modern Crime Board Game",
    "year": 2018,
@@ -19681,46 +19721,6 @@
    "themes": [
     "Deduction",
     "Murder / Mystery"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 46213,
-   "name": "Telestrations",
-   "year": 2009,
-   "rank": 356,
-   "rating": 7.38,
-   "weight": 1.07,
-   "usersrated": 21260,
-   "categories": [
-    "Party"
-   ],
-   "best_players": [
-    8
-   ],
-   "player_votes": 246,
-   "rec_players": [
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "blurb": "Guess what they drew, then draw what they guessed, and see how funny the changes get.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__square200/img/z6PWzfyL5OwuzlNYuJpcDLJVfkU=/200x200/filters:strip_icc()/pic8855812.jpg",
-   "maxplayers": 8,
-   "maxplaytime": 30,
-   "minplayers": 4,
-   "minplaytime": 30,
-   "themes": [
-    "Humor",
-    "Party Game",
-    "Real-time"
    ],
    "bga": null,
    "steam": [],
@@ -19820,7 +19820,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 147770
+    "plays": 147870
    },
    "steam": [],
    "vtt": [],
@@ -19834,7 +19834,7 @@
    "rank": 359,
    "rating": 7.27,
    "weight": 1.25,
-   "usersrated": 35048,
+   "usersrated": 35049,
    "categories": [
     "Family"
    ],
@@ -19877,7 +19877,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 883026
+    "plays": 883184
    },
    "steam": [],
    "vtt": [],
@@ -19937,7 +19937,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 302049
+    "plays": 302256
    },
    "steam": [],
    "vtt": [],
@@ -20028,9 +20028,9 @@
    "name": "Dixit: Odyssey",
    "year": 2011,
    "rank": 363,
-   "rating": 7.38,
+   "rating": 7.37,
    "weight": 1.16,
-   "usersrated": 23336,
+   "usersrated": 23342,
    "categories": [
     "Party"
    ],
@@ -20114,7 +20114,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 10552334
+    "plays": 10553448
    },
    "steam": [],
    "vtt": [],
@@ -20250,7 +20250,7 @@
    "rank": 368,
    "rating": 7.33,
    "weight": 1.66,
-   "usersrated": 25486,
+   "usersrated": 25487,
    "categories": [
     "Abstract"
    ],
@@ -20287,7 +20287,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 134773
+    "plays": 134806
    },
    "steam": [],
    "vtt": [],
@@ -20502,7 +20502,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 79496
+    "plays": 79533
    },
    "steam": [],
    "vtt": [],
@@ -20562,7 +20562,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 84213
+    "plays": 84269
    },
    "steam": [],
    "vtt": [],
@@ -20636,13 +20636,68 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 63888,
+   "name": "Innovation",
+   "year": 2010,
+   "rank": 377,
+   "rating": 7.33,
+   "weight": 2.78,
+   "usersrated": 21191,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 613,
+   "rec_players": [
+    2,
+    3
+   ],
+   "blurb": "Guide your civilization with inventions from the stone age through to the modern era.",
+   "digital": [
+    "Board Game Arena",
+    "Yucata"
+   ],
+   "image": "https://cf.geekdo-images.com/l4fVXtRnhKMf5UPn78rEdg__square200/img/P0JjqKHQArPsVseeNvtqnom5Tn8=/200x200/filters:strip_icc()/pic8792317.png",
+   "maxplayers": 5,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 20,
+   "themes": [
+    "Card Game",
+    "Civilization"
+   ],
+   "bga": {
+    "slug": "innovation",
+    "name": "Innovation",
+    "url": "https://boardgamearena.com/gamepanel?game=innovation",
+    "premium": false,
+    "status": "public",
+    "players": [
+     2,
+     3,
+     4
+    ],
+    "avg_minutes": 16,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 2151838
+   },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 129622,
    "name": "Love Letter",
    "year": 2012,
-   "rank": 376,
+   "rank": 377,
    "rating": 7.23,
    "weight": 1.18,
-   "usersrated": 72692,
+   "usersrated": 72694,
    "categories": [
     "Family"
    ],
@@ -20699,61 +20754,6 @@
      "reviews": null
     }
    ],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 63888,
-   "name": "Innovation",
-   "year": 2010,
-   "rank": 377,
-   "rating": 7.33,
-   "weight": 2.78,
-   "usersrated": 21191,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 613,
-   "rec_players": [
-    2,
-    3
-   ],
-   "blurb": "Guide your civilization with inventions from the stone age through to the modern era.",
-   "digital": [
-    "Board Game Arena",
-    "Yucata"
-   ],
-   "image": "https://cf.geekdo-images.com/l4fVXtRnhKMf5UPn78rEdg__square200/img/P0JjqKHQArPsVseeNvtqnom5Tn8=/200x200/filters:strip_icc()/pic8792317.png",
-   "maxplayers": 5,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 20,
-   "themes": [
-    "Card Game",
-    "Civilization"
-   ],
-   "bga": {
-    "slug": "innovation",
-    "name": "Innovation",
-    "url": "https://boardgamearena.com/gamepanel?game=innovation",
-    "premium": false,
-    "status": "public",
-    "players": [
-     2,
-     3,
-     4
-    ],
-    "avg_minutes": 16,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 2151255
-   },
-   "steam": [],
    "vtt": [],
    "note": null,
    "steam_delisted": false
@@ -20888,7 +20888,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 6104
+    "plays": 6150
    },
    "steam": [],
    "vtt": [],
@@ -20902,7 +20902,7 @@
    "rank": 381,
    "rating": 7.5,
    "weight": 1.96,
-   "usersrated": 10946,
+   "usersrated": 10949,
    "categories": [
     "Family"
    ],
@@ -21116,7 +21116,7 @@
    "rank": 386,
    "rating": 7.42,
    "weight": 2.05,
-   "usersrated": 13593,
+   "usersrated": 13598,
    "categories": [
     "Family"
    ],
@@ -21158,7 +21158,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 76345
+    "plays": 76387
    },
    "steam": [],
    "vtt": [],
@@ -21342,11 +21342,11 @@
      3,
      4
     ],
-    "avg_minutes": 67,
+    "avg_minutes": 65,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 21053
+    "plays": 21057
    },
    "steam": [],
    "vtt": [],
@@ -21400,7 +21400,7 @@
    "rank": 392,
    "rating": 7.43,
    "weight": 1.56,
-   "usersrated": 13866,
+   "usersrated": 13868,
    "categories": [
     "Family",
     "Abstract"
@@ -21476,46 +21476,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 2653,
-   "name": "Survive: Escape from Atlantis!",
-   "year": 1982,
-   "rank": 394,
-   "rating": 7.3,
-   "weight": 1.7,
-   "usersrated": 28237,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 461,
-   "rec_players": [
-    3,
-    4
-   ],
-   "blurb": "Sharks, whales, and sea monsters, oh my! Hurry and escape before Atlantis disappears!",
-   "digital": [
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__square200/img/8M5MTNurpoKZv_xlHbp3uTQDsas=/200x200/filters:strip_icc()/pic1300182.png",
-   "maxplayers": 4,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 45,
-   "themes": [
-    "Adventure",
-    "Animals",
-    "Bluffing",
-    "Nautical"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 425549,
    "name": "Moon Colony Bloodbath",
    "year": 2025,
@@ -21549,6 +21509,46 @@
    "themes": [
     "Card Game",
     "Science Fiction"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 2653,
+   "name": "Survive: Escape from Atlantis!",
+   "year": 1982,
+   "rank": 395,
+   "rating": 7.3,
+   "weight": 1.7,
+   "usersrated": 28237,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 461,
+   "rec_players": [
+    3,
+    4
+   ],
+   "blurb": "Sharks, whales, and sea monsters, oh my! Hurry and escape before Atlantis disappears!",
+   "digital": [
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__square200/img/8M5MTNurpoKZv_xlHbp3uTQDsas=/200x200/filters:strip_icc()/pic1300182.png",
+   "maxplayers": 4,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 45,
+   "themes": [
+    "Adventure",
+    "Animals",
+    "Bluffing",
+    "Nautical"
    ],
    "bga": null,
    "steam": [],
@@ -21602,11 +21602,11 @@
      3,
      4
     ],
-    "avg_minutes": 84,
+    "avg_minutes": 85,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 15884
+    "plays": 15890
    },
    "steam": [],
    "vtt": [],
@@ -21748,7 +21748,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 431799
+    "plays": 431999
    },
    "steam": [],
    "vtt": [],
@@ -21762,7 +21762,7 @@
    "rank": 400,
    "rating": 7.29,
    "weight": 1.8,
-   "usersrated": 28136,
+   "usersrated": 28135,
    "categories": [
     "Family"
    ],
@@ -21928,11 +21928,11 @@
      3,
      4
     ],
-    "avg_minutes": 40,
+    "avg_minutes": 37,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18079
+    "plays": 18084
    },
    "steam": [],
    "vtt": [],
@@ -22302,7 +22302,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 20138
+    "plays": 20147
    },
    "steam": [],
    "vtt": [],
@@ -22432,7 +22432,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18281
+    "plays": 18400
    },
    "steam": [],
    "vtt": [],
@@ -22533,7 +22533,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 806013
+    "plays": 806562
    },
    "steam": [],
    "vtt": [],
@@ -22594,7 +22594,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 150535
+    "plays": 150602
    },
    "steam": [
     {
@@ -22754,7 +22754,7 @@
    "rank": 419,
    "rating": 7.55,
    "weight": 2.27,
-   "usersrated": 8453,
+   "usersrated": 8454,
    "categories": [
     "Family"
    ],
@@ -22799,7 +22799,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 244520
+    "plays": 244706
    },
    "steam": [],
    "vtt": [],
@@ -22855,7 +22855,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2646972
+    "plays": 2648706
    },
    "steam": [],
    "vtt": [],
@@ -22947,7 +22947,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 384355
+    "plays": 384823
    },
    "steam": [],
    "vtt": [],
@@ -23012,7 +23012,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 16433
+    "plays": 16496
    },
    "steam": [],
    "vtt": [],
@@ -23463,7 +23463,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 125755
+    "plays": 125790
    },
    "steam": [],
    "vtt": [],
@@ -23629,7 +23629,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 654910
+    "plays": 655225
    },
    "steam": [
     {
@@ -23747,11 +23747,11 @@
      4,
      5
     ],
-    "avg_minutes": 50,
+    "avg_minutes": 51,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 1844
+    "plays": 1889
    },
    "steam": [],
    "vtt": [],
@@ -23872,10 +23872,10 @@
    "bgg_id": 372,
    "name": "Schotten Totten",
    "year": 1999,
-   "rank": 441,
+   "rank": 440,
    "rating": 7.35,
    "weight": 1.67,
-   "usersrated": 14767,
+   "usersrated": 14773,
    "categories": [
     "Family"
    ],
@@ -23911,7 +23911,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 483910
+    "plays": 484386
    },
    "steam": [],
    "vtt": [],
@@ -23925,7 +23925,7 @@
    "rank": 442,
    "rating": 7.27,
    "weight": 1.66,
-   "usersrated": 21349,
+   "usersrated": 21351,
    "categories": [
     "Family"
    ],
@@ -23966,7 +23966,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 269488
+    "plays": 269566
    },
    "steam": [],
    "vtt": [],
@@ -23980,7 +23980,7 @@
    "rank": 443,
    "rating": 7.18,
    "weight": 1.19,
-   "usersrated": 72706,
+   "usersrated": 72749,
    "categories": [
     "Party"
    ],
@@ -24148,7 +24148,7 @@
    "rank": 447,
    "rating": 7.44,
    "weight": 1.82,
-   "usersrated": 11116,
+   "usersrated": 11120,
    "categories": [
     "Family"
    ],
@@ -24192,7 +24192,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 717156
+    "plays": 717485
    },
    "steam": [],
    "vtt": [],
@@ -24370,7 +24370,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 31000
+    "plays": 31007
    },
    "steam": [],
    "vtt": [],
@@ -24461,60 +24461,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 351040,
-   "name": "Ready Set Bet",
-   "year": 2022,
-   "rank": 453,
-   "rating": 7.47,
-   "weight": 1.34,
-   "usersrated": 9456,
-   "categories": [
-    "Party"
-   ],
-   "best_players": [
-    6,
-    7,
-    8
-   ],
-   "player_votes": 124,
-   "rec_players": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "blurb": "Head to the races for a day of cheering, jeering, and betting!",
-   "digital": [
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/4ZCV2o_OiGha0bknXDTfdA__square200/img/7x-gmj-yKN1eAOlTBNSz5f3ZCm0=/200x200/filters:strip_icc()/pic6678381.jpg",
-   "maxplayers": 9,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 45,
-   "themes": [
-    "Animals",
-    "Party Game",
-    "Racing",
-    "Real-time",
-    "Sports"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 70919,
    "name": "Takenoko",
    "year": 2011,
-   "rank": 454,
+   "rank": 455,
    "rating": 7.19,
    "weight": 1.97,
-   "usersrated": 48748,
+   "usersrated": 48752,
    "categories": [
     "Family"
    ],
@@ -24560,7 +24513,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2782680
+    "plays": 2782984
    },
    "steam": [],
    "vtt": [],
@@ -24568,13 +24521,52 @@
    "steam_delisted": true
   },
   {
+   "bgg_id": 456440,
+   "name": "Cozy Stickerville",
+   "year": 2026,
+   "rank": 456,
+   "rating": 8.16,
+   "weight": 1.21,
+   "usersrated": 3658,
+   "categories": [
+    "Thematic",
+    "Family"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 123,
+   "rec_players": [
+    1,
+    2,
+    3
+   ],
+   "blurb": "Build your village with over 800 stickers! ",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/tQn8UU3A_zsi730zNQyNzA__square200/img/-fQ_FjODDSGtydZDZT5lhjX_hz8=/200x200/filters:strip_icc()/pic9171780.png",
+   "maxplayers": 6,
+   "maxplaytime": 30,
+   "minplayers": 1,
+   "minplaytime": 30,
+   "themes": [
+    "Adventure",
+    "City Building",
+    "Exploration"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 140934,
    "name": "Arboretum",
    "year": 2015,
-   "rank": 455,
+   "rank": 456,
    "rating": 7.24,
    "weight": 2.11,
-   "usersrated": 24385,
+   "usersrated": 24386,
    "categories": [
     "Family"
    ],
@@ -24616,7 +24608,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 26297
+    "plays": 26309
    },
    "steam": [],
    "vtt": [],
@@ -24624,37 +24616,45 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 456440,
-   "name": "Cozy Stickerville",
-   "year": 2026,
-   "rank": 456,
-   "rating": 8.16,
-   "weight": 1.21,
-   "usersrated": 3658,
+   "bgg_id": 351040,
+   "name": "Ready Set Bet",
+   "year": 2022,
+   "rank": 457,
+   "rating": 7.47,
+   "weight": 1.34,
+   "usersrated": 9474,
    "categories": [
-    "Thematic",
-    "Family"
+    "Party"
    ],
    "best_players": [
-    2
+    6,
+    7,
+    8
    ],
-   "player_votes": 123,
+   "player_votes": 124,
    "rec_players": [
-    1,
-    2,
-    3
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
-   "blurb": "Build your village with over 800 stickers! ",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/tQn8UU3A_zsi730zNQyNzA__square200/img/-fQ_FjODDSGtydZDZT5lhjX_hz8=/200x200/filters:strip_icc()/pic9171780.png",
-   "maxplayers": 6,
-   "maxplaytime": 30,
-   "minplayers": 1,
-   "minplaytime": 30,
+   "blurb": "Head to the races for a day of cheering, jeering, and betting!",
+   "digital": [
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/4ZCV2o_OiGha0bknXDTfdA__square200/img/7x-gmj-yKN1eAOlTBNSz5f3ZCm0=/200x200/filters:strip_icc()/pic6678381.jpg",
+   "maxplayers": 9,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 45,
    "themes": [
-    "Adventure",
-    "City Building",
-    "Exploration"
+    "Animals",
+    "Party Game",
+    "Racing",
+    "Real-time",
+    "Sports"
    ],
    "bga": null,
    "steam": [],
@@ -24713,7 +24713,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 216055
+    "plays": 216089
    },
    "steam": [],
    "vtt": [],
@@ -24825,11 +24825,11 @@
     "players": [
      2
     ],
-    "avg_minutes": 67,
+    "avg_minutes": 66,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18229
+    "plays": 18240
    },
    "steam": [],
    "vtt": [],
@@ -25091,7 +25091,7 @@
    "rank": 467,
    "rating": 7.25,
    "weight": 3.64,
-   "usersrated": 41363,
+   "usersrated": 41367,
    "categories": [
     "Abstract"
    ],
@@ -25144,7 +25144,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1455839
+    "plays": 1456138
    },
    "steam": [],
    "vtt": [],
@@ -25390,54 +25390,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 199042,
-   "name": "Harry Potter: Hogwarts Battle",
-   "year": 2016,
-   "rank": 474,
-   "rating": 7.32,
-   "weight": 2.09,
-   "usersrated": 22529,
-   "categories": [
-    "Thematic",
-    "Family"
-   ],
-   "best_players": [
-    2,
-    4
-   ],
-   "player_votes": 403,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Battle for the fate of the Wizarding World over your 7 years at Hogwarts.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__square200/img/1EMU8brKYpsRNF-Tr_f6ha1CZUA=/200x200/filters:strip_icc()/pic3518231.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Fantasy",
-    "Movies / TV / Radio theme",
-    "Novel-based"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 318243,
    "name": "Hitster",
    "year": 2022,
-   "rank": 474,
+   "rank": 473,
    "rating": 7.51,
    "weight": 1.02,
-   "usersrated": 8749,
+   "usersrated": 8779,
    "categories": [
     "Party"
    ],
@@ -25471,6 +25430,47 @@
     "Party Game",
     "Print & Play",
     "Trivia"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 199042,
+   "name": "Harry Potter: Hogwarts Battle",
+   "year": 2016,
+   "rank": 474,
+   "rating": 7.32,
+   "weight": 2.09,
+   "usersrated": 22529,
+   "categories": [
+    "Thematic",
+    "Family"
+   ],
+   "best_players": [
+    2,
+    4
+   ],
+   "player_votes": 403,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Battle for the fate of the Wizarding World over your 7 years at Hogwarts.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__square200/img/1EMU8brKYpsRNF-Tr_f6ha1CZUA=/200x200/filters:strip_icc()/pic3518231.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Fantasy",
+    "Movies / TV / Radio theme",
+    "Novel-based"
    ],
    "bga": null,
    "steam": [],
@@ -25525,7 +25525,7 @@
    "rank": 476,
    "rating": 7.72,
    "weight": 1.78,
-   "usersrated": 5909,
+   "usersrated": 5915,
    "categories": [
     "Family"
    ],
@@ -25567,7 +25567,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 16617
+    "plays": 16695
    },
    "steam": [],
    "vtt": [],
@@ -25793,7 +25793,7 @@
    "rank": 481,
    "rating": 7.48,
    "weight": 1.91,
-   "usersrated": 9109,
+   "usersrated": 9115,
    "categories": [
     "Family"
    ],
@@ -25833,7 +25833,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 321849
+    "plays": 322007
    },
    "steam": [],
    "vtt": [],
@@ -25882,7 +25882,7 @@
    "bgg_id": 146439,
    "name": "BattleLore: Second Edition",
    "year": 2013,
-   "rank": 483,
+   "rank": 482,
    "rating": 7.67,
    "weight": 2.74,
    "usersrated": 6638,
@@ -25988,10 +25988,10 @@
    "bgg_id": 41114,
    "name": "The Resistance",
    "year": 2009,
-   "rank": 484,
+   "rank": 485,
    "rating": 7.19,
    "weight": 1.59,
-   "usersrated": 43054,
+   "usersrated": 43062,
    "categories": [
     "Party"
    ],
@@ -26031,13 +26031,52 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 385610,
+   "name": "Kutná Hora: The City of Silver",
+   "year": 2023,
+   "rank": 487,
+   "rating": 7.74,
+   "weight": 3.34,
+   "usersrated": 5793,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3,
+    4
+   ],
+   "player_votes": 196,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Smelt precious silver, develop a medieval city, but mind the ever-changing economy!",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/ar_YhktX6VcXBLcEfnu_dw__square200/img/mFxxxNAydkuen0XgiuLOjZJyzYE=/200x200/filters:strip_icc()/pic7464921.png",
+   "maxplayers": 4,
+   "maxplaytime": 120,
+   "minplayers": 2,
+   "minplaytime": 60,
+   "themes": [
+    "City Building",
+    "Economic",
+    "Medieval"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 352515,
    "name": "Trio",
    "year": 2021,
-   "rank": 486,
+   "rank": 487,
    "rating": 7.38,
    "weight": 1.08,
-   "usersrated": 13116,
+   "usersrated": 13124,
    "categories": [
     "Family"
    ],
@@ -26082,47 +26121,8 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 206208
+    "plays": 206311
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 385610,
-   "name": "Kutná Hora: The City of Silver",
-   "year": 2023,
-   "rank": 487,
-   "rating": 7.74,
-   "weight": 3.34,
-   "usersrated": 5793,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3,
-    4
-   ],
-   "player_votes": 196,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Smelt precious silver, develop a medieval city, but mind the ever-changing economy!",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/ar_YhktX6VcXBLcEfnu_dw__square200/img/mFxxxNAydkuen0XgiuLOjZJyzYE=/200x200/filters:strip_icc()/pic7464921.png",
-   "maxplayers": 4,
-   "maxplaytime": 120,
-   "minplayers": 2,
-   "minplaytime": 60,
-   "themes": [
-    "City Building",
-    "Economic",
-    "Medieval"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -26175,7 +26175,7 @@
    "rank": 489,
    "rating": 7.41,
    "weight": 2.27,
-   "usersrated": 10488,
+   "usersrated": 10493,
    "categories": [
     "Family"
    ],
@@ -26254,9 +26254,9 @@
    "name": "Agent Avenue",
    "year": 2024,
    "rank": 491,
-   "rating": 7.49,
+   "rating": 7.5,
    "weight": 1.22,
-   "usersrated": 8462,
+   "usersrated": 8475,
    "categories": [
     "Family"
    ],
@@ -26297,7 +26297,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 375757
+    "plays": 376142
    },
    "steam": [],
    "vtt": [],
@@ -26474,7 +26474,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32326
+    "plays": 32334
    },
    "steam": [],
    "vtt": [],
@@ -26624,7 +26624,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 205593
+    "plays": 206092
    },
    "steam": [],
    "vtt": [

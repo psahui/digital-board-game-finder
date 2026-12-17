@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:11+00:00",
+ "generated": "2026-12-17T22:11+00:00",
  "country": "au",
  "top_n": 500,
  "games": [
@@ -102,7 +102,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14533735
+    "plays": 14547667
    },
    "steam": [
     {
@@ -112,9 +112,9 @@
      "url": "https://store.steampowered.com/app/2438990/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 35.49,
+     "price": 23.06,
      "price_initial": 35.49,
-     "discount": 0,
+     "discount": 35,
      "currency": "AUD",
      "mp": [
       "async",
@@ -292,9 +292,9 @@
      "url": "https://store.steampowered.com/app/4598200/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 20.95,
+     "price": 18.85,
      "price_initial": 20.95,
-     "discount": 0,
+     "discount": 10,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -363,9 +363,9 @@
      "url": "https://store.steampowered.com/app/1689500/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 33.58,
+     "price": 20.14,
      "price_initial": 33.58,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -441,11 +441,11 @@
      5,
      6
     ],
-    "avg_minutes": 224,
+    "avg_minutes": 227,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 8004
+    "plays": 8054
    },
    "steam": [
     {
@@ -576,7 +576,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 6059713
+    "plays": 6066804
    },
    "steam": [
     {
@@ -586,9 +586,9 @@
      "url": "https://store.steampowered.com/app/800270/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.5,
+     "price": 8.85,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "async",
@@ -697,9 +697,9 @@
      "url": "https://store.steampowered.com/app/1236720/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 36.5,
+     "price": 7.3,
      "price_initial": 36.5,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -853,7 +853,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 506454
+    "plays": 506742
    },
    "steam": [
     {
@@ -863,9 +863,9 @@
      "url": "https://store.steampowered.com/app/1516400/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 35.95,
+     "price": 16.17,
      "price_initial": 35.95,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "async",
@@ -1050,7 +1050,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4755312
+    "plays": 4758701
    },
    "steam": [
     {
@@ -1060,9 +1060,9 @@
      "url": "https://store.steampowered.com/app/903040/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.5,
+     "price": 9.67,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "async",
@@ -1131,9 +1131,9 @@
      "url": "https://store.steampowered.com/app/406290/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 8.7,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "async",
@@ -1238,9 +1238,9 @@
      "url": "https://store.steampowered.com/app/758370/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 22.95,
+     "price": 11.47,
      "price_initial": 22.95,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "async",
@@ -1310,9 +1310,9 @@
      "url": "https://store.steampowered.com/app/2347080/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 58.5,
+     "price": 40.95,
      "price_initial": 58.5,
-     "discount": 0,
+     "discount": 30,
      "currency": "AUD",
      "mp": [
       "online_coop"
@@ -1426,7 +1426,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 39057
+    "plays": 39953
    },
    "steam": [],
    "vtt": [],
@@ -1482,9 +1482,9 @@
      "url": "https://store.steampowered.com/app/3290350/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 18.95,
+     "price": 11.37,
      "price_initial": 18.95,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "async",
@@ -1556,7 +1556,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14727483
+    "plays": 14733838
    },
    "steam": [],
    "vtt": [],
@@ -1608,9 +1608,9 @@
      "url": "https://store.steampowered.com/app/1915550/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.95,
+     "price": 3.65,
      "price_initial": 36.5,
-     "discount": 70,
+     "discount": 90,
      "currency": "AUD",
      "mp": [
       "online_coop",
@@ -1685,7 +1685,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 537040
+    "plays": 537325
    },
    "steam": [],
    "vtt": [],
@@ -1746,11 +1746,11 @@
      4,
      5
     ],
-    "avg_minutes": 49,
+    "avg_minutes": 50,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 145270
+    "plays": 145417
    },
    "steam": [
     {
@@ -1760,9 +1760,9 @@
      "url": "https://store.steampowered.com/app/718560/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 28.95,
+     "price": 11.58,
      "price_initial": 28.95,
-     "discount": 0,
+     "discount": 60,
      "currency": "AUD",
      "mp": [
       "local_pvp",
@@ -1880,7 +1880,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3554775
+    "plays": 3557384
    },
    "steam": [
     {
@@ -1970,7 +1970,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 61895
+    "plays": 61974
    },
    "steam": [
     {
@@ -1980,9 +1980,9 @@
      "url": "https://store.steampowered.com/app/1450330/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.5,
+     "price": 14.75,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2057,7 +2057,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 438852
+    "plays": 439048
    },
    "steam": [],
    "vtt": [],
@@ -2110,7 +2110,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1053334
+    "plays": 1053913
    },
    "steam": [],
    "vtt": [],
@@ -2233,9 +2233,9 @@
      "url": "https://store.steampowered.com/app/965580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.5,
+     "price": 6.45,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2310,7 +2310,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 93604
+    "plays": 93681
    },
    "steam": [],
    "vtt": [
@@ -2380,7 +2380,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 915013
+    "plays": 915200
    },
    "steam": [
     {
@@ -2390,9 +2390,9 @@
      "url": "https://store.steampowered.com/app/628900/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 24.95,
+     "price": 11.22,
      "price_initial": 24.95,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2510,7 +2510,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 323389
+    "plays": 323547
    },
    "steam": [
     {
@@ -2520,9 +2520,9 @@
      "url": "https://store.steampowered.com/app/2879570/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 19.75,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 10,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2644,7 +2644,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11137170
+    "plays": 11146761
    },
    "steam": [
     {
@@ -2654,9 +2654,9 @@
      "url": "https://store.steampowered.com/app/1054490/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.99,
+     "price": 2.99,
      "price_initial": 29.99,
-     "discount": 0,
+     "discount": 90,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2739,11 +2739,11 @@
      3,
      4
     ],
-    "avg_minutes": 97,
+    "avg_minutes": 96,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 35212
+    "plays": 35307
    },
    "steam": [
     {
@@ -2857,9 +2857,9 @@
      "url": "https://store.steampowered.com/app/1722870/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 36.5,
+     "price": 21.9,
      "price_initial": 36.5,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "async",
@@ -2948,7 +2948,7 @@
    "rank": 45,
    "rating": 8.07,
    "weight": 1.23,
-   "usersrated": 21789,
+   "usersrated": 21794,
    "categories": [
     "Family"
    ],
@@ -3013,7 +3013,7 @@
    "rank": 46,
    "rating": 8.59,
    "weight": 2.55,
-   "usersrated": 7540,
+   "usersrated": 7547,
    "categories": [
     "Family"
    ],
@@ -3092,9 +3092,9 @@
      "url": "https://store.steampowered.com/app/1325800/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.5,
+     "price": 9.67,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "async",
@@ -3176,9 +3176,9 @@
      "url": "https://store.steampowered.com/app/1722840/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 28.95,
+     "price": 14.47,
      "price_initial": 28.95,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "async",
@@ -3209,7 +3209,7 @@
    "rank": 49,
    "rating": 8.03,
    "weight": 2.06,
-   "usersrated": 27309,
+   "usersrated": 27325,
    "categories": [
     "Family"
    ],
@@ -3254,7 +3254,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 349728
+    "plays": 349849
    },
    "steam": [],
    "vtt": [],
@@ -3268,7 +3268,7 @@
    "rank": 50,
    "rating": 7.99,
    "weight": 2.2,
-   "usersrated": 44715,
+   "usersrated": 44765,
    "categories": [
     "Family"
    ],
@@ -3319,7 +3319,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 966590
+    "plays": 967206
    },
    "steam": [
     {
@@ -3362,7 +3362,7 @@
    "rank": 51,
    "rating": 8.04,
    "weight": 2.01,
-   "usersrated": 35411,
+   "usersrated": 35473,
    "categories": [
     "Family",
     "Abstract"
@@ -3410,7 +3410,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3697614
+    "plays": 3702434
    },
    "steam": [],
    "vtt": [],
@@ -3664,11 +3664,11 @@
      4,
      5
     ],
-    "avg_minutes": 35,
+    "avg_minutes": 36,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 96354
+    "plays": 96411
    },
    "steam": [],
    "vtt": [],
@@ -3729,7 +3729,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 263130
+    "plays": 263374
    },
    "steam": [],
    "vtt": [],
@@ -3788,7 +3788,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2947239
+    "plays": 2947736
    },
    "steam": [],
    "vtt": [],
@@ -4012,11 +4012,11 @@
      3,
      4
     ],
-    "avg_minutes": 74,
+    "avg_minutes": 75,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 53927
+    "plays": 53941
    },
    "steam": [],
    "vtt": [],
@@ -4027,10 +4027,10 @@
    "bgg_id": 295947,
    "name": "Cascadia",
    "year": 2021,
-   "rank": 63,
+   "rank": 64,
    "rating": 7.88,
    "weight": 1.84,
-   "usersrated": 58548,
+   "usersrated": 58586,
    "categories": [
     "Family",
     "Abstract"
@@ -4072,9 +4072,9 @@
      "url": "https://store.steampowered.com/app/2438970/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 14.26,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 35,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -4156,7 +4156,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 122135
+    "plays": 122174
    },
    "steam": [
     {
@@ -4166,9 +4166,9 @@
      "url": "https://store.steampowered.com/app/3216750/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 29.5,
+     "price": 13.27,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "async",
@@ -4332,7 +4332,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 337404
+    "plays": 337549
    },
    "steam": [],
    "vtt": [],
@@ -4429,7 +4429,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 108661
+    "plays": 108693
    },
    "steam": [
     {
@@ -4439,9 +4439,9 @@
      "url": "https://store.steampowered.com/app/1015930/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 29.5,
+     "price": 7.37,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 75,
      "currency": "AUD",
      "mp": [
       "local_pvp",
@@ -4565,7 +4565,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 692618
+    "plays": 693423
    },
    "steam": [],
    "vtt": [],
@@ -4741,9 +4741,9 @@
      "url": "https://store.steampowered.com/app/2983910/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 13.99,
+     "price": 6.99,
      "price_initial": 13.99,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -4817,7 +4817,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 809956
+    "plays": 810075
    },
    "steam": [],
    "vtt": [],
@@ -4877,7 +4877,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 390049
+    "plays": 390124
    },
    "steam": [],
    "vtt": [],
@@ -5004,7 +5004,7 @@
    "rank": 81,
    "rating": 8.02,
    "weight": 2.01,
-   "usersrated": 17116,
+   "usersrated": 17156,
    "categories": [
     "Family"
    ],
@@ -5042,7 +5042,7 @@
    "rank": 82,
    "rating": 7.8,
    "weight": 1.95,
-   "usersrated": 61019,
+   "usersrated": 61036,
    "categories": [
     "Family"
    ],
@@ -5123,7 +5123,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 37410
+    "plays": 37755
    },
    "steam": [],
    "vtt": [],
@@ -5263,7 +5263,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1976044
+    "plays": 1977173
    },
    "steam": [],
    "vtt": [],
@@ -5441,11 +5441,11 @@
      3,
      4
     ],
-    "avg_minutes": 51,
+    "avg_minutes": 52,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 206676
+    "plays": 206801
    },
    "steam": [],
    "vtt": [],
@@ -5503,7 +5503,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 89952
+    "plays": 90023
    },
    "steam": [],
    "vtt": [],
@@ -5563,7 +5563,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 99647
+    "plays": 99683
    },
    "steam": [],
    "vtt": [],
@@ -5662,7 +5662,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 17194026
+    "plays": 17197242
    },
    "steam": [
     {
@@ -5672,9 +5672,9 @@
      "url": "https://store.steampowered.com/app/579940/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 12.45,
+     "price": 8.71,
      "price_initial": 12.45,
-     "discount": 0,
+     "discount": 30,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -5790,7 +5790,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 105781
+    "plays": 105913
    },
    "steam": [],
    "vtt": [],
@@ -5847,7 +5847,7 @@
    "rank": 98,
    "rating": 7.74,
    "weight": 1.97,
-   "usersrated": 50001,
+   "usersrated": 50015,
    "categories": [
     "Family"
    ],
@@ -5892,7 +5892,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 569498
+    "plays": 569561
    },
    "steam": [],
    "vtt": [],
@@ -5948,7 +5948,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 73591
+    "plays": 73649
    },
    "steam": [],
    "vtt": [],
@@ -6006,7 +6006,7 @@
    "rank": 101,
    "rating": 7.71,
    "weight": 1.77,
-   "usersrated": 112699,
+   "usersrated": 112744,
    "categories": [
     "Family",
     "Abstract"
@@ -6049,7 +6049,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 30206884
+    "plays": 30224890
    },
    "steam": [],
    "vtt": [],
@@ -6105,7 +6105,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32328
+    "plays": 32337
    },
    "steam": [],
    "vtt": [],
@@ -6275,9 +6275,9 @@
      "url": "https://store.steampowered.com/app/1722870/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 36.5,
+     "price": 21.9,
      "price_initial": 36.5,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "async",
@@ -6505,7 +6505,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1195485
+    "plays": 1196576
    },
    "steam": [],
    "vtt": [],
@@ -6559,9 +6559,9 @@
      "url": "https://store.steampowered.com/app/1063580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 4.39,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "local_coop",
@@ -6590,7 +6590,7 @@
    "rank": 112,
    "rating": 7.76,
    "weight": 1.4,
-   "usersrated": 30427,
+   "usersrated": 30446,
    "categories": [
     "Family"
    ],
@@ -6626,9 +6626,9 @@
      "url": "https://store.steampowered.com/app/1933490/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 35.95,
+     "price": 26.96,
      "price_initial": 35.95,
-     "discount": 0,
+     "discount": 25,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -6742,7 +6742,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 136719
+    "plays": 136739
    },
    "steam": [
     {
@@ -6823,7 +6823,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 248840
+    "plays": 248897
    },
    "steam": [],
    "vtt": [],
@@ -6885,7 +6885,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 68941
+    "plays": 68980
    },
    "steam": [],
    "vtt": [],
@@ -6994,7 +6994,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 12661533
+    "plays": 12664515
    },
    "steam": [],
    "vtt": [],
@@ -7008,7 +7008,7 @@
    "rank": 119,
    "rating": 7.98,
    "weight": 1.93,
-   "usersrated": 12505,
+   "usersrated": 12539,
    "categories": [
     "Family"
    ],
@@ -7048,7 +7048,7 @@
    "rank": 120,
    "rating": 7.72,
    "weight": 1.94,
-   "usersrated": 34317,
+   "usersrated": 34337,
    "categories": [
     "Family"
    ],
@@ -7127,7 +7127,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1242228
+    "plays": 1242562
    },
    "steam": [
     {
@@ -7137,9 +7137,9 @@
      "url": "https://store.steampowered.com/app/758370/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 22.95,
+     "price": 11.47,
      "price_initial": 22.95,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "async",
@@ -7254,7 +7254,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 443906
+    "plays": 444080
    },
    "steam": [],
    "vtt": [],
@@ -7369,7 +7369,7 @@
      ],
      "release": "Coming soon",
      "coming_soon": true,
-     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339080/69cf01816994dfceaa78cf9eaaf759d0940c5f43/header.jpg?t=1797333890",
+     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339080/69cf01816994dfceaa78cf9eaaf759d0940c5f43/header.jpg?t=1797506441",
      "reviews": null
     }
    ],
@@ -7507,7 +7507,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 34170
+    "plays": 34250
    },
    "steam": [],
    "vtt": [],
@@ -7605,11 +7605,11 @@
      3,
      4
     ],
-    "avg_minutes": 24,
+    "avg_minutes": 27,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 143173
+    "plays": 143214
    },
    "steam": [
     {
@@ -7687,9 +7687,9 @@
      "url": "https://store.steampowered.com/app/1915550/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.95,
+     "price": 3.65,
      "price_initial": 36.5,
-     "discount": 70,
+     "discount": 90,
      "currency": "AUD",
      "mp": [
       "online_coop",
@@ -7844,7 +7844,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 89261
+    "plays": 89287
    },
    "steam": [],
    "vtt": [],
@@ -7901,7 +7901,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 50642
+    "plays": 50655
    },
    "steam": [],
    "vtt": [],
@@ -8029,11 +8029,11 @@
      5,
      6
     ],
-    "avg_minutes": 57,
+    "avg_minutes": 56,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 84021
+    "plays": 84050
    },
    "steam": [],
    "vtt": [],
@@ -8128,9 +8128,9 @@
      "url": "https://store.steampowered.com/app/965600/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.5,
+     "price": 4.3,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -8278,7 +8278,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 127971
+    "plays": 127989
    },
    "steam": [],
    "vtt": [],
@@ -8334,7 +8334,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 158743
+    "plays": 158755
    },
    "steam": [],
    "vtt": [],
@@ -8388,9 +8388,9 @@
      "url": "https://store.steampowered.com/app/1466060/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 32.97,
+     "price": 26.38,
      "price_initial": 65.95,
-     "discount": 50,
+     "discount": 60,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -8460,7 +8460,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38610
+    "plays": 38646
    },
    "steam": [
     {
@@ -8470,9 +8470,9 @@
      "url": "https://store.steampowered.com/app/1034540/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.5,
+     "price": 8.6,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 60,
      "currency": "AUD",
      "mp": [
       "online_pvp"
@@ -8733,7 +8733,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5968125
+    "plays": 5975082
    },
    "steam": [],
    "vtt": [],
@@ -8747,7 +8747,7 @@
    "rank": 150,
    "rating": 7.57,
    "weight": 1.6,
-   "usersrated": 75685,
+   "usersrated": 75701,
    "categories": [
     "Family",
     "Abstract"
@@ -8789,7 +8789,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3384694
+    "plays": 3386210
    },
    "steam": [
     {
@@ -8799,9 +8799,9 @@
      "url": "https://store.steampowered.com/app/528250/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.15,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 79,
      "currency": "AUD",
      "mp": [
       "async",
@@ -8913,11 +8913,11 @@
      3,
      4
     ],
-    "avg_minutes": 75,
+    "avg_minutes": 76,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 16387
+    "plays": 16852
    },
    "steam": [
     {
@@ -8994,9 +8994,9 @@
      "url": "https://store.steampowered.com/app/1063580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 4.39,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "local_coop",
@@ -9067,7 +9067,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 224379
+    "plays": 224394
    },
    "steam": [],
    "vtt": [],
@@ -9271,11 +9271,11 @@
      4,
      5
     ],
-    "avg_minutes": 91,
+    "avg_minutes": 90,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 6248
+    "plays": 6310
    },
    "steam": [],
    "vtt": [],
@@ -9336,7 +9336,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 294423
+    "plays": 294521
    },
    "steam": [],
    "vtt": [],
@@ -9390,7 +9390,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88270
+    "plays": 88292
    },
    "steam": [],
    "vtt": [],
@@ -9733,7 +9733,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 413142
+    "plays": 413390
    },
    "steam": [],
    "vtt": [],
@@ -9949,11 +9949,11 @@
      3,
      4
     ],
-    "avg_minutes": 55,
+    "avg_minutes": 56,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 2206
+    "plays": 2221
    },
    "steam": [
     {
@@ -10044,7 +10044,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 90855
+    "plays": 91105
    },
    "steam": [],
    "vtt": [],
@@ -10169,7 +10169,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 173260
+    "plays": 173356
    },
    "steam": [],
    "vtt": [],
@@ -10230,7 +10230,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1616490
+    "plays": 1617444
    },
    "steam": [],
    "vtt": [],
@@ -10282,7 +10282,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 600621
+    "plays": 600702
    },
    "steam": [],
    "vtt": [],
@@ -10385,7 +10385,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1092898
+    "plays": 1093051
    },
    "steam": [
     {
@@ -10395,9 +10395,9 @@
      "url": "https://store.steampowered.com/app/893840/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 22.95,
+     "price": 16.06,
      "price_initial": 22.95,
-     "discount": 0,
+     "discount": 30,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -10535,7 +10535,7 @@
    "rank": 182,
    "rating": 7.52,
    "weight": 1.91,
-   "usersrated": 87365,
+   "usersrated": 87381,
    "categories": [
     "Family"
    ],
@@ -10577,7 +10577,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3515781
+    "plays": 3518882
    },
    "steam": [
     {
@@ -10587,9 +10587,9 @@
      "url": "https://store.steampowered.com/app/2477010/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 16.99,
+     "price": 5.09,
      "price_initial": 16.99,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -10663,7 +10663,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11507
+    "plays": 11534
    },
    "steam": [],
    "vtt": [],
@@ -10719,7 +10719,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 589973
+    "plays": 590307
    },
    "steam": [],
    "vtt": [],
@@ -10733,7 +10733,7 @@
    "rank": 185,
    "rating": 7.6,
    "weight": 2.13,
-   "usersrated": 31490,
+   "usersrated": 31501,
    "categories": [
     "Family"
    ],
@@ -10779,7 +10779,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 168825
+    "plays": 168959
    },
    "steam": [],
    "vtt": [],
@@ -10837,11 +10837,11 @@
      4,
      5
     ],
-    "avg_minutes": 13,
+    "avg_minutes": 14,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4486627
+    "plays": 4489416
    },
    "steam": [],
    "vtt": [],
@@ -10852,10 +10852,10 @@
    "bgg_id": 263918,
    "name": "Cartographers",
    "year": 2019,
-   "rank": 187,
+   "rank": 188,
    "rating": 7.54,
    "weight": 1.89,
-   "usersrated": 37506,
+   "usersrated": 37513,
    "categories": [
     "Family"
    ],
@@ -10916,7 +10916,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1821757
+    "plays": 1823333
    },
    "steam": [
     {
@@ -10926,9 +10926,9 @@
      "url": "https://store.steampowered.com/app/2977360/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 8.79,
+     "price": 4.39,
      "price_initial": 8.79,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -11029,9 +11029,9 @@
      "url": "https://store.steampowered.com/app/509580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.5,
+     "price": 7.37,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 75,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -11100,7 +11100,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1356716
+    "plays": 1357087
    },
    "steam": [],
    "vtt": [],
@@ -11163,7 +11163,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 59523
+    "plays": 59753
    },
    "steam": [],
    "vtt": [],
@@ -11225,7 +11225,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 6040214
+    "plays": 6041444
    },
    "steam": [
     {
@@ -11235,9 +11235,9 @@
      "url": "https://store.steampowered.com/app/2177570/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 22.95,
+     "price": 15.14,
      "price_initial": 22.95,
-     "discount": 0,
+     "discount": 34,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -11356,7 +11356,7 @@
    "rank": 195,
    "rating": 7.67,
    "weight": 1.74,
-   "usersrated": 17709,
+   "usersrated": 17737,
    "categories": [
     "Family"
    ],
@@ -11402,7 +11402,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2736585
+    "plays": 2739606
    },
    "steam": [],
    "vtt": [],
@@ -11456,7 +11456,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 28121
+    "plays": 28143
    },
    "steam": [],
    "vtt": [],
@@ -11547,9 +11547,9 @@
      "url": "https://store.steampowered.com/app/943410/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 18.95,
+     "price": 9.47,
      "price_initial": 18.95,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -11697,9 +11697,9 @@
      "url": "https://store.steampowered.com/app/1677980/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 32.16,
+     "price": 25.72,
      "price_initial": 32.16,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -11771,7 +11771,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 51303
+    "plays": 51336
    },
    "steam": [],
    "vtt": [],
@@ -11866,7 +11866,7 @@
    "rank": 205,
    "rating": 7.48,
    "weight": 1.46,
-   "usersrated": 59567,
+   "usersrated": 59575,
    "categories": [
     "Family"
    ],
@@ -11906,7 +11906,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 3027425
+    "plays": 3027891
    },
    "steam": [],
    "vtt": [],
@@ -12009,7 +12009,7 @@
    "rank": 208,
    "rating": 7.55,
    "weight": 1.85,
-   "usersrated": 28762,
+   "usersrated": 28769,
    "categories": [
     "Family"
    ],
@@ -12048,9 +12048,9 @@
      "url": "https://store.steampowered.com/app/1065410/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 7.5,
+     "price": 2.25,
      "price_initial": 7.5,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -12115,11 +12115,11 @@
      3,
      4
     ],
-    "avg_minutes": 41,
+    "avg_minutes": 40,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 134178
+    "plays": 134207
    },
    "steam": [],
    "vtt": [],
@@ -12346,7 +12346,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 359317
+    "plays": 359475
    },
    "steam": [
     {
@@ -12356,9 +12356,9 @@
      "url": "https://store.steampowered.com/app/2438980/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 13.17,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 40,
      "currency": "AUD",
      "mp": [
       "async",
@@ -12484,7 +12484,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 447232
+    "plays": 447464
    },
    "steam": [],
    "vtt": [],
@@ -12592,7 +12592,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 320832
+    "plays": 321090
    },
    "steam": [],
    "vtt": [],
@@ -12606,7 +12606,7 @@
    "rank": 219,
    "rating": 7.5,
    "weight": 1.85,
-   "usersrated": 35562,
+   "usersrated": 35564,
    "categories": [
     "Family"
    ],
@@ -12663,7 +12663,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3127295
+    "plays": 3128304
    },
    "steam": [],
    "vtt": [],
@@ -13060,9 +13060,9 @@
      "url": "https://store.steampowered.com/app/3239710/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.99,
+     "price": 11.24,
      "price_initial": 14.99,
-     "discount": 0,
+     "discount": 25,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -13093,7 +13093,7 @@
    "rank": 229,
    "rating": 7.47,
    "weight": 1.92,
-   "usersrated": 49437,
+   "usersrated": 49446,
    "categories": [
     "Family",
     "Abstract"
@@ -13134,9 +13134,9 @@
      "url": "https://store.steampowered.com/app/965590/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 4.35,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "online_pvp"
@@ -13202,7 +13202,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 795607
+    "plays": 795982
    },
    "steam": [],
    "vtt": [],
@@ -13257,7 +13257,7 @@
    "rank": 232,
    "rating": 7.54,
    "weight": 2.14,
-   "usersrated": 24430,
+   "usersrated": 24436,
    "categories": [
     "Family"
    ],
@@ -13303,7 +13303,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4237547
+    "plays": 4240014
    },
    "steam": [],
    "vtt": [],
@@ -13553,7 +13553,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88412
+    "plays": 88489
    },
    "steam": [],
    "vtt": [],
@@ -13567,7 +13567,7 @@
    "rank": 238,
    "rating": 7.84,
    "weight": 1.5,
-   "usersrated": 9194,
+   "usersrated": 9229,
    "categories": [
     "Family"
    ],
@@ -13603,7 +13603,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1593930
+    "plays": 1596655
    },
    "steam": [],
    "vtt": [],
@@ -13660,7 +13660,7 @@
    "rank": 240,
    "rating": 7.42,
    "weight": 1.88,
-   "usersrated": 142824,
+   "usersrated": 142844,
    "categories": [
     "Family"
    ],
@@ -13708,7 +13708,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 16107638
+    "plays": 16114189
    },
    "steam": [
     {
@@ -13718,9 +13718,9 @@
      "url": "https://store.steampowered.com/app/598810/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 14.5,
+     "price": 4.35,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "async",
@@ -13850,7 +13850,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 95054
+    "plays": 95079
    },
    "steam": [],
    "vtt": [],
@@ -13905,9 +13905,9 @@
      "url": "https://store.steampowered.com/app/1075190/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 29.5,
+     "price": 14.75,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "online_pvp"
@@ -13966,9 +13966,9 @@
      "url": "https://store.steampowered.com/app/2477010/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 16.99,
+     "price": 5.09,
      "price_initial": 16.99,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -13998,7 +13998,7 @@
    "rank": 245,
    "rating": 7.42,
    "weight": 1.77,
-   "usersrated": 92586,
+   "usersrated": 92608,
    "categories": [
     "Family"
    ],
@@ -14042,7 +14042,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11515393
+    "plays": 11521351
    },
    "steam": [
     {
@@ -14052,9 +14052,9 @@
      "url": "https://store.steampowered.com/app/376680/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 2.9,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -14132,7 +14132,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38000
+    "plays": 38018
    },
    "steam": [],
    "vtt": [],
@@ -14186,7 +14186,7 @@
    "rank": 248,
    "rating": 7.55,
    "weight": 2.08,
-   "usersrated": 20049,
+   "usersrated": 20056,
    "categories": [
     "Family",
     "Abstract"
@@ -14229,7 +14229,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 603410
+    "plays": 603770
    },
    "steam": [],
    "vtt": [],
@@ -14279,13 +14279,56 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 454103,
+   "name": "Magical Athlete",
+   "year": 2025,
+   "rank": 250,
+   "rating": 7.72,
+   "weight": 1.17,
+   "usersrated": 12573,
+   "categories": [
+    "Family",
+    "Party"
+   ],
+   "best_players": [
+    5,
+    6
+   ],
+   "player_votes": 277,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "blurb": "Pit a cast of crazy characters against each other in a madcap race to the finish.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__square200/img/OJ7OWTUqJnxvpyHLvwDsIDoDg38=/200x200/filters:strip_icc()/pic9106864.png",
+   "maxplayers": 6,
+   "maxplaytime": 30,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Animals",
+    "Dice",
+    "Humor",
+    "Party Game",
+    "Racing"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 367220,
    "name": "Sea Salt & Paper",
    "year": 2022,
-   "rank": 250,
+   "rank": 251,
    "rating": 7.51,
    "weight": 1.5,
-   "usersrated": 25562,
+   "usersrated": 25583,
    "categories": [
     "Family"
    ],
@@ -14326,7 +14369,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4617212
+    "plays": 4620339
    },
    "steam": [],
    "vtt": [],
@@ -14367,49 +14410,6 @@
     "Modern Warfare",
     "Nautical",
     "Real-time"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 454103,
-   "name": "Magical Athlete",
-   "year": 2025,
-   "rank": 252,
-   "rating": 7.72,
-   "weight": 1.17,
-   "usersrated": 12466,
-   "categories": [
-    "Family",
-    "Party"
-   ],
-   "best_players": [
-    5,
-    6
-   ],
-   "player_votes": 277,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "blurb": "Pit a cast of crazy characters against each other in a madcap race to the finish.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__square200/img/OJ7OWTUqJnxvpyHLvwDsIDoDg38=/200x200/filters:strip_icc()/pic9106864.png",
-   "maxplayers": 6,
-   "maxplaytime": 30,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Animals",
-    "Dice",
-    "Humor",
-    "Party Game",
-    "Racing"
    ],
    "bga": null,
    "steam": [],
@@ -14467,7 +14467,7 @@
    "rank": 254,
    "rating": 7.53,
    "weight": 1.95,
-   "usersrated": 20633,
+   "usersrated": 20656,
    "categories": [
     "Family"
    ],
@@ -14516,7 +14516,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3553460
+    "plays": 3557810
    },
    "steam": [
     {
@@ -14526,9 +14526,9 @@
      "url": "https://store.steampowered.com/app/2831000/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.95,
+     "price": 10.46,
      "price_initial": 14.95,
-     "discount": 0,
+     "discount": 30,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -14634,7 +14634,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 337839
+    "plays": 338072
    },
    "steam": [
     {
@@ -14874,7 +14874,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 322133
+    "plays": 322210
    },
    "steam": [],
    "vtt": [],
@@ -14925,7 +14925,7 @@
    "rank": 262,
    "rating": 7.62,
    "weight": 1.05,
-   "usersrated": 12707,
+   "usersrated": 12708,
    "categories": [
     "Family",
     "Party"
@@ -15000,7 +15000,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 36757
+    "plays": 36787
    },
    "steam": [],
    "vtt": [],
@@ -15014,7 +15014,7 @@
    "rank": 264,
    "rating": 7.38,
    "weight": 1.82,
-   "usersrated": 100328,
+   "usersrated": 100347,
    "categories": [
     "Family"
    ],
@@ -15059,7 +15059,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18637820
+    "plays": 18648229
    },
    "steam": [
     {
@@ -15069,9 +15069,9 @@
      "url": "https://store.steampowered.com/app/2477010/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 16.99,
+     "price": 5.09,
      "price_initial": 16.99,
-     "discount": 0,
+     "discount": 70,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -15136,9 +15136,9 @@
      "url": "https://store.steampowered.com/app/1063580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 4.39,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "local_coop",
@@ -15322,7 +15322,7 @@
    "rank": 270,
    "rating": 7.53,
    "weight": 1.51,
-   "usersrated": 18949,
+   "usersrated": 18969,
    "categories": [
     "Family",
     "Party"
@@ -15554,7 +15554,7 @@
    "rank": 275,
    "rating": 7.5,
    "weight": 1.82,
-   "usersrated": 19022,
+   "usersrated": 19030,
    "categories": [
     "Family"
    ],
@@ -15640,7 +15640,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 213579
+    "plays": 213710
    },
    "steam": [],
    "vtt": [],
@@ -15737,7 +15737,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 69657
+    "plays": 69671
    },
    "steam": [],
    "vtt": [],
@@ -15792,7 +15792,7 @@
    "rank": 280,
    "rating": 7.47,
    "weight": 2.2,
-   "usersrated": 24412,
+   "usersrated": 24418,
    "categories": [
     "Family",
     "Abstract"
@@ -15832,9 +15832,9 @@
      "url": "https://store.steampowered.com/app/1993180/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.99,
+     "price": 14.99,
      "price_initial": 29.99,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -15985,10 +15985,10 @@
    "bgg_id": 224037,
    "name": "Codenames: Duet",
    "year": 2017,
-   "rank": 283,
+   "rank": 284,
    "rating": 7.4,
    "weight": 1.36,
-   "usersrated": 27522,
+   "usersrated": 27536,
    "categories": [
     "Family",
     "Party"
@@ -16097,11 +16097,11 @@
      3,
      4
     ],
-    "avg_minutes": 34,
+    "avg_minutes": 35,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 234634
+    "plays": 234676
    },
    "steam": [],
    "vtt": [],
@@ -16115,7 +16115,7 @@
    "rank": 286,
    "rating": 7.53,
    "weight": 1.73,
-   "usersrated": 16876,
+   "usersrated": 16890,
    "categories": [
     "Family"
    ],
@@ -16165,7 +16165,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 476095
+    "plays": 476958
    },
    "steam": [],
    "vtt": [],
@@ -16380,7 +16380,7 @@
    "rank": 292,
    "rating": 7.44,
    "weight": 1.67,
-   "usersrated": 21997,
+   "usersrated": 21998,
    "categories": [
     "Family"
    ],
@@ -16417,7 +16417,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 228322
+    "plays": 228446
    },
    "steam": [],
    "vtt": [],
@@ -16548,7 +16548,7 @@
    "rank": 296,
    "rating": 7.47,
    "weight": 1.71,
-   "usersrated": 20238,
+   "usersrated": 20241,
    "categories": [
     "Family"
    ],
@@ -16585,7 +16585,7 @@
    "rank": 297,
    "rating": 7.37,
    "weight": 1.33,
-   "usersrated": 41371,
+   "usersrated": 41381,
    "categories": [
     "Family"
    ],
@@ -16635,7 +16635,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 396499
+    "plays": 396654
    },
    "steam": [
     {
@@ -16808,9 +16808,9 @@
      "url": "https://store.steampowered.com/app/873980/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.05,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "async",
@@ -17003,9 +17003,9 @@
      "url": "https://store.steampowered.com/app/1063580/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 21.95,
+     "price": 4.39,
      "price_initial": 21.95,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "local_coop",
@@ -17120,9 +17120,9 @@
      "url": "https://store.steampowered.com/app/916440/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 89.95,
+     "price": 22.48,
      "price_initial": 89.95,
-     "discount": 0,
+     "discount": 75,
      "currency": "AUD",
      "mp": [
       "online_coop",
@@ -17188,9 +17188,9 @@
      "url": "https://store.steampowered.com/app/1677980/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 32.16,
+     "price": 25.72,
      "price_initial": 32.16,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -17218,7 +17218,7 @@
    "rank": 308,
    "rating": 7.43,
    "weight": 1.11,
-   "usersrated": 20560,
+   "usersrated": 20562,
    "categories": [
     "Family"
    ],
@@ -17300,7 +17300,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 625495
+    "plays": 625804
    },
    "steam": [],
    "vtt": [
@@ -17400,9 +17400,9 @@
      "url": "https://store.steampowered.com/app/1939940/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 21.5,
+     "price": 8.6,
      "price_initial": 21.5,
-     "discount": 0,
+     "discount": 60,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -17468,13 +17468,53 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 224783,
+   "name": "Vindication",
+   "year": 2018,
+   "rank": 314,
+   "rating": 7.75,
+   "weight": 3.1,
+   "usersrated": 8502,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 151,
+   "rec_players": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Reclaim your honor by defeating monsters and gaining heroic attributes.",
+   "digital": [
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/8kEIlWY3rg27NgmVBZkFyg__square200/img/NjyYHbR-NIZzy-ChJS5RW9LNvP4=/200x200/filters:strip_icc()/pic4101638.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 150,
+   "minplayers": 2,
+   "minplaytime": 45,
+   "themes": [
+    "Exploration",
+    "Fantasy"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 277085,
    "name": "Love Letter",
    "year": 2019,
-   "rank": 313,
+   "rank": 314,
    "rating": 7.5,
    "weight": 1.13,
-   "usersrated": 17339,
+   "usersrated": 17359,
    "categories": [
     "Family",
     "Party"
@@ -17521,7 +17561,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 945834
+    "plays": 946113
    },
    "steam": [
     {
@@ -17531,9 +17571,9 @@
      "url": "https://store.steampowered.com/app/926520/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.05,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "online_pvp"
@@ -17550,46 +17590,6 @@
      "reviews": null
     }
    ],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 224783,
-   "name": "Vindication",
-   "year": 2018,
-   "rank": 314,
-   "rating": 7.75,
-   "weight": 3.1,
-   "usersrated": 8502,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 151,
-   "rec_players": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Reclaim your honor by defeating monsters and gaining heroic attributes.",
-   "digital": [
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/8kEIlWY3rg27NgmVBZkFyg__square200/img/NjyYHbR-NIZzy-ChJS5RW9LNvP4=/200x200/filters:strip_icc()/pic4101638.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 150,
-   "minplayers": 2,
-   "minplaytime": 45,
-   "themes": [
-    "Exploration",
-    "Fantasy"
-   ],
-   "bga": null,
-   "steam": [],
    "vtt": [],
    "note": null,
    "steam_delisted": false
@@ -17791,7 +17791,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 845550
+    "plays": 845728
    },
    "steam": [],
    "vtt": [],
@@ -18046,7 +18046,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 62481
+    "plays": 62512
    },
    "steam": [],
    "vtt": [],
@@ -18103,7 +18103,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5341
+    "plays": 5345
    },
    "steam": [],
    "vtt": [],
@@ -18169,7 +18169,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 857500
+    "plays": 857889
    },
    "steam": [],
    "vtt": [],
@@ -18271,7 +18271,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 504723
+    "plays": 504862
    },
    "steam": [],
    "vtt": [],
@@ -18332,7 +18332,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 13740
+    "plays": 13748
    },
    "steam": [],
    "vtt": [],
@@ -18391,7 +18391,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5866
+    "plays": 5869
    },
    "steam": [],
    "vtt": [],
@@ -18402,10 +18402,10 @@
    "bgg_id": 244271,
    "name": "Dice Throne: Season Two – Battle Chest",
    "year": 2019,
-   "rank": 329,
+   "rank": 330,
    "rating": 8.03,
    "weight": 2.16,
-   "usersrated": 5638,
+   "usersrated": 5640,
    "categories": [
     "Family"
    ],
@@ -18465,70 +18465,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 370591,
-   "name": "Dorfromantik: The Board Game",
-   "year": 2022,
-   "rank": 331,
-   "rating": 7.57,
-   "weight": 1.64,
-   "usersrated": 12291,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    1,
-    2
-   ],
-   "player_votes": 380,
-   "rec_players": [
-    1,
-    2,
-    3
-   ],
-   "blurb": "Experience the peaceful and relaxed atmosphere of the video game on your table.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/Nqw3SzV4JDd64lcDgytPEg__square200/img/XyAWkJi-2Ybua7fjQw4uJDqDaL8=/200x200/filters:strip_icc()/pic7227691.jpg",
-   "maxplayers": 6,
-   "maxplaytime": 60,
-   "minplayers": 1,
-   "minplaytime": 30,
-   "themes": [
-    "Environmental",
-    "Puzzle",
-    "Territory Building",
-    "Video Game Theme"
-   ],
-   "bga": null,
-   "steam": [
-    {
-     "appid": 1455840,
-     "name": "Dorfromantik",
-     "dlc": false,
-     "url": "https://store.steampowered.com/app/1455840/",
-     "confidence": 1.0,
-     "is_free": false,
-     "price": 19.95,
-     "price_initial": 19.95,
-     "discount": 0,
-     "currency": "AUD",
-     "mp": [],
-     "developers": [
-      "Toukana Interactive"
-     ],
-     "publishers": [
-      "Toukana Interactive"
-     ],
-     "release": "28 Apr, 2022",
-     "coming_soon": false,
-     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/header.jpg?t=1786951108",
-     "reviews": null
-    }
-   ],
-   "vtt": [],
-   "note": "This is the original video game the board game is based on.",
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 109276,
    "name": "Kanban: Driver's Edition",
    "year": 2014,
@@ -18567,6 +18503,70 @@
    "steam": [],
    "vtt": [],
    "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 370591,
+   "name": "Dorfromantik: The Board Game",
+   "year": 2022,
+   "rank": 332,
+   "rating": 7.57,
+   "weight": 1.64,
+   "usersrated": 12302,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    1,
+    2
+   ],
+   "player_votes": 380,
+   "rec_players": [
+    1,
+    2,
+    3
+   ],
+   "blurb": "Experience the peaceful and relaxed atmosphere of the video game on your table.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/Nqw3SzV4JDd64lcDgytPEg__square200/img/XyAWkJi-2Ybua7fjQw4uJDqDaL8=/200x200/filters:strip_icc()/pic7227691.jpg",
+   "maxplayers": 6,
+   "maxplaytime": 60,
+   "minplayers": 1,
+   "minplaytime": 30,
+   "themes": [
+    "Environmental",
+    "Puzzle",
+    "Territory Building",
+    "Video Game Theme"
+   ],
+   "bga": null,
+   "steam": [
+    {
+     "appid": 1455840,
+     "name": "Dorfromantik",
+     "dlc": false,
+     "url": "https://store.steampowered.com/app/1455840/",
+     "confidence": 1.0,
+     "is_free": false,
+     "price": 12.96,
+     "price_initial": 19.95,
+     "discount": 35,
+     "currency": "AUD",
+     "mp": [],
+     "developers": [
+      "Toukana Interactive"
+     ],
+     "publishers": [
+      "Toukana Interactive"
+     ],
+     "release": "28 Apr, 2022",
+     "coming_soon": false,
+     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/header.jpg?t=1786951108",
+     "reviews": null
+    }
+   ],
+   "vtt": [],
+   "note": "This is the original video game the board game is based on.",
    "steam_delisted": false
   },
   {
@@ -18690,9 +18690,9 @@
      "url": "https://store.steampowered.com/app/4806180/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 34.95,
+     "price": 27.96,
      "price_initial": 34.95,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -18802,7 +18802,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 333451
+    "plays": 333641
    },
    "steam": [],
    "vtt": [],
@@ -18816,7 +18816,7 @@
    "rank": 338,
    "rating": 7.29,
    "weight": 1.24,
-   "usersrated": 54250,
+   "usersrated": 54265,
    "categories": [
     "Family"
    ],
@@ -18863,7 +18863,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 7287398
+    "plays": 7289379
    },
    "steam": [
     {
@@ -18873,9 +18873,9 @@
      "url": "https://store.steampowered.com/app/3029180/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 5.8,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 60,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -18989,7 +18989,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1072511
+    "plays": 1072624
    },
    "steam": [],
    "vtt": [],
@@ -19108,6 +19108,45 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 298047,
+   "name": "Marvel United",
+   "year": 2020,
+   "rank": 344,
+   "rating": 7.53,
+   "weight": 1.85,
+   "usersrated": 13746,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 228,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Cooperate as Marvel Superheroes to stop the Villains' master plans!",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/-19XPXmTn9QyyvqwpcFkBw__square200/img/ualVsfYmRkDY2EVYp2sVnr1wrz0=/200x200/filters:strip_icc()/pic5231006.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 40,
+   "minplayers": 1,
+   "minplaytime": 40,
+   "themes": [
+    "Card Game",
+    "Comic Book / Strip",
+    "Fighting"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 333255,
    "name": "Keep the Heroes Out!",
    "year": 2022,
@@ -19150,9 +19189,9 @@
      "url": "https://store.steampowered.com/app/2592340/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.99,
+     "price": 25.49,
      "price_initial": 29.99,
-     "discount": 0,
+     "discount": 15,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -19232,84 +19271,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 77696
+    "plays": 77702
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 298047,
-   "name": "Marvel United",
-   "year": 2020,
-   "rank": 346,
-   "rating": 7.53,
-   "weight": 1.85,
-   "usersrated": 13746,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 228,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Cooperate as Marvel Superheroes to stop the Villains' master plans!",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/-19XPXmTn9QyyvqwpcFkBw__square200/img/ualVsfYmRkDY2EVYp2sVnr1wrz0=/200x200/filters:strip_icc()/pic5231006.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 40,
-   "minplayers": 1,
-   "minplaytime": 40,
-   "themes": [
-    "Card Game",
-    "Comic Book / Strip",
-    "Fighting"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 246784,
-   "name": "Cryptid",
-   "year": 2018,
-   "rank": 348,
-   "rating": 7.42,
-   "weight": 2.27,
-   "usersrated": 17787,
-   "categories": [
-    "Strategy",
-    "Family"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 253,
-   "rec_players": [
-    3,
-    4,
-    5
-   ],
-   "blurb": "Be the first to locate the cryptid through pure deduction and subtle deception.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__square200/img/PZjkWdpImX7qAmDuqiUYpSWj6EE=/200x200/filters:strip_icc()/pic4037705.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 50,
-   "minplayers": 3,
-   "minplaytime": 30,
-   "themes": [
-    "Deduction"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -19319,10 +19282,10 @@
    "bgg_id": 411567,
    "name": "The Gang",
    "year": 2024,
-   "rank": 348,
+   "rank": 347,
    "rating": 7.54,
    "weight": 1.57,
-   "usersrated": 11510,
+   "usersrated": 11539,
    "categories": [
     "Family"
    ],
@@ -19364,8 +19327,45 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 222225
+    "plays": 222715
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 246784,
+   "name": "Cryptid",
+   "year": 2018,
+   "rank": 348,
+   "rating": 7.42,
+   "weight": 2.27,
+   "usersrated": 17787,
+   "categories": [
+    "Strategy",
+    "Family"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 253,
+   "rec_players": [
+    3,
+    4,
+    5
+   ],
+   "blurb": "Be the first to locate the cryptid through pure deduction and subtle deception.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__square200/img/PZjkWdpImX7qAmDuqiUYpSWj6EE=/200x200/filters:strip_icc()/pic4037705.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 50,
+   "minplayers": 3,
+   "minplaytime": 30,
+   "themes": [
+    "Deduction"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -19422,7 +19422,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 25189
+    "plays": 25265
    },
    "steam": [],
    "vtt": [],
@@ -19473,7 +19473,7 @@
    "rank": 351,
    "rating": 7.26,
    "weight": 1.47,
-   "usersrated": 51957,
+   "usersrated": 51963,
    "categories": [
     "Family"
    ],
@@ -19513,7 +19513,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5434317
+    "plays": 5435736
    },
    "steam": [
     {
@@ -19673,9 +19673,9 @@
      "url": "https://store.steampowered.com/app/595930/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 14.5,
+     "price": 6.52,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 55,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -19751,7 +19751,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 149163
+    "plays": 149289
    },
    "steam": [],
    "vtt": [],
@@ -19931,64 +19931,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 304792
-   },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 172,
-   "name": "For Sale",
-   "year": 1997,
-   "rank": 360,
-   "rating": 7.27,
-   "weight": 1.25,
-   "usersrated": 35075,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    5
-   ],
-   "player_votes": 522,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "blurb": "What's your bid? Bid on promising property bundles, then sell properties for checks.",
-   "digital": [
-    "Board Game Arena"
-   ],
-   "image": "https://cf.geekdo-images.com/dJh9HkZC346NgPTAicJq_A__square200/img/A-iWZSBLldzV-sS1cXhsuzJAsvo=/200x200/filters:strip_icc()/pic1513085.jpg",
-   "maxplayers": 6,
-   "maxplaytime": 30,
-   "minplayers": 3,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Economic"
-   ],
-   "bga": {
-    "slug": "forsale",
-    "name": "For Sale",
-    "url": "https://boardgamearena.com/gamepanel?game=forsale",
-    "premium": true,
-    "status": "public",
-    "players": [
-     3,
-     4,
-     5,
-     6
-    ],
-    "avg_minutes": 8,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 884819
+    "plays": 305063
    },
    "steam": [],
    "vtt": [],
@@ -20032,6 +19975,63 @@
     "Territory Building"
    ],
    "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 172,
+   "name": "For Sale",
+   "year": 1997,
+   "rank": 361,
+   "rating": 7.27,
+   "weight": 1.25,
+   "usersrated": 35079,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    5
+   ],
+   "player_votes": 522,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "blurb": "What's your bid? Bid on promising property bundles, then sell properties for checks.",
+   "digital": [
+    "Board Game Arena"
+   ],
+   "image": "https://cf.geekdo-images.com/dJh9HkZC346NgPTAicJq_A__square200/img/A-iWZSBLldzV-sS1cXhsuzJAsvo=/200x200/filters:strip_icc()/pic1513085.jpg",
+   "maxplayers": 6,
+   "maxplaytime": 30,
+   "minplayers": 3,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Economic"
+   ],
+   "bga": {
+    "slug": "forsale",
+    "name": "For Sale",
+    "url": "https://boardgamearena.com/gamepanel?game=forsale",
+    "premium": true,
+    "status": "public",
+    "players": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "avg_minutes": 8,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 884938
+   },
    "steam": [],
    "vtt": [],
    "note": null,
@@ -20204,7 +20204,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 10565275
+    "plays": 10566382
    },
    "steam": [],
    "vtt": [],
@@ -20418,7 +20418,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 135222
+    "plays": 135277
    },
    "steam": [],
    "vtt": [],
@@ -20591,11 +20591,11 @@
      3,
      4
     ],
-    "avg_minutes": 31,
+    "avg_minutes": 32,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 84775
+    "plays": 84821
    },
    "steam": [],
    "vtt": [],
@@ -20653,7 +20653,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 79951
+    "plays": 79986
    },
    "steam": [],
    "vtt": [],
@@ -20705,9 +20705,9 @@
      "url": "https://store.steampowered.com/app/323190/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 43.95,
+     "price": 4.39,
      "price_initial": 43.95,
-     "discount": 0,
+     "discount": 90,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -20733,7 +20733,7 @@
    "rank": 377,
    "rating": 7.23,
    "weight": 1.18,
-   "usersrated": 72728,
+   "usersrated": 72735,
    "categories": [
     "Family"
    ],
@@ -20771,9 +20771,9 @@
      "url": "https://store.steampowered.com/app/926520/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.05,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "online_pvp"
@@ -20842,7 +20842,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2158776
+    "plays": 2159465
    },
    "steam": [],
    "vtt": [],
@@ -20896,11 +20896,11 @@
      4,
      5
     ],
-    "avg_minutes": 73,
+    "avg_minutes": 72,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 6630
+    "plays": 6674
    },
    "steam": [],
    "vtt": [],
@@ -20952,7 +20952,7 @@
    "rank": 381,
    "rating": 7.5,
    "weight": 1.96,
-   "usersrated": 10970,
+   "usersrated": 10976,
    "categories": [
     "Family"
    ],
@@ -21165,13 +21165,56 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 302723,
+   "name": "Forgotten Waters",
+   "year": 2020,
+   "rank": 387,
+   "rating": 7.71,
+   "weight": 2.12,
+   "usersrated": 7258,
+   "categories": [
+    "Thematic"
+   ],
+   "best_players": [
+    5
+   ],
+   "player_votes": 172,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "blurb": "Seek fortune and infamy in a fantastical world of piratical misadventure.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__square200/img/_xbloy-RJln0nU4rnQPMhgQw5rc=/200x200/filters:strip_icc()/pic5253984.jpg",
+   "maxplayers": 7,
+   "maxplaytime": 240,
+   "minplayers": 3,
+   "minplaytime": 120,
+   "themes": [
+    "Adventure",
+    "Exploration",
+    "Fantasy",
+    "Nautical",
+    "Pirates",
+    "Travel"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 345972,
    "name": "Cat in the Box: Deluxe Edition",
    "year": 2022,
-   "rank": 386,
+   "rank": 387,
    "rating": 7.42,
    "weight": 2.05,
-   "usersrated": 13624,
+   "usersrated": 13632,
    "categories": [
     "Family"
    ],
@@ -21213,51 +21256,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 76622
+    "plays": 76647
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 302723,
-   "name": "Forgotten Waters",
-   "year": 2020,
-   "rank": 387,
-   "rating": 7.71,
-   "weight": 2.12,
-   "usersrated": 7258,
-   "categories": [
-    "Thematic"
-   ],
-   "best_players": [
-    5
-   ],
-   "player_votes": 172,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "blurb": "Seek fortune and infamy in a fantastical world of piratical misadventure.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__square200/img/_xbloy-RJln0nU4rnQPMhgQw5rc=/200x200/filters:strip_icc()/pic5253984.jpg",
-   "maxplayers": 7,
-   "maxplaytime": 240,
-   "minplayers": 3,
-   "minplaytime": 120,
-   "themes": [
-    "Adventure",
-    "Exploration",
-    "Fantasy",
-    "Nautical",
-    "Pirates",
-    "Travel"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -21430,10 +21430,10 @@
    "bgg_id": 260180,
    "name": "Project L",
    "year": 2020,
-   "rank": 392,
-   "rating": 7.43,
+   "rank": 391,
+   "rating": 7.44,
    "weight": 1.56,
-   "usersrated": 13894,
+   "usersrated": 13897,
    "categories": [
     "Family",
     "Abstract"
@@ -21517,11 +21517,11 @@
      3,
      4
     ],
-    "avg_minutes": 57,
+    "avg_minutes": 58,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 21097
+    "plays": 21100
    },
    "steam": [],
    "vtt": [],
@@ -21535,7 +21535,7 @@
    "rank": 394,
    "rating": 7.3,
    "weight": 1.7,
-   "usersrated": 28254,
+   "usersrated": 28257,
    "categories": [
     "Family"
    ],
@@ -21652,11 +21652,11 @@
      3,
      4
     ],
-    "avg_minutes": 96,
+    "avg_minutes": 95,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 15973
+    "plays": 15979
    },
    "steam": [],
    "vtt": [],
@@ -21798,7 +21798,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 434490
+    "plays": 434779
    },
    "steam": [],
    "vtt": [],
@@ -21812,7 +21812,7 @@
    "rank": 400,
    "rating": 7.29,
    "weight": 1.8,
-   "usersrated": 28159,
+   "usersrated": 28165,
    "categories": [
     "Family"
    ],
@@ -21982,7 +21982,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18138
+    "plays": 18141
    },
    "steam": [],
    "vtt": [],
@@ -22311,7 +22311,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 19655
+    "plays": 19763
    },
    "steam": [],
    "vtt": [],
@@ -22323,9 +22323,9 @@
    "name": "Marvel United: X-Men",
    "year": 2021,
    "rank": 411,
-   "rating": 7.96,
+   "rating": 7.95,
    "weight": 2.02,
-   "usersrated": 4939,
+   "usersrated": 4938,
    "categories": [
     "Family"
    ],
@@ -22406,11 +22406,11 @@
      3,
      4
     ],
-    "avg_minutes": 51,
+    "avg_minutes": 52,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 20249
+    "plays": 20259
    },
    "steam": [],
    "vtt": [],
@@ -22462,9 +22462,9 @@
      "url": "https://store.steampowered.com/app/3201730/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 29.5,
+     "price": 23.6,
      "price_initial": 29.5,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -22579,11 +22579,11 @@
      3,
      4
     ],
-    "avg_minutes": 20,
+    "avg_minutes": 21,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 813941
+    "plays": 814803
    },
    "steam": [],
    "vtt": [],
@@ -22644,7 +22644,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 151402
+    "plays": 151517
    },
    "steam": [
     {
@@ -22654,9 +22654,9 @@
      "url": "https://store.steampowered.com/app/235620/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 2.9,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "async",
@@ -22729,9 +22729,9 @@
      "url": "https://store.steampowered.com/app/958530/",
      "confidence": 0.95,
      "is_free": false,
-     "price": 18.95,
+     "price": 6.63,
      "price_initial": 18.95,
-     "discount": 0,
+     "discount": 65,
      "currency": "AUD",
      "mp": [
       "local_coop",
@@ -22844,7 +22844,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 390170
+    "plays": 390683
    },
    "steam": [],
    "vtt": [],
@@ -22858,7 +22858,7 @@
    "rank": 420,
    "rating": 7.55,
    "weight": 2.27,
-   "usersrated": 8493,
+   "usersrated": 8507,
    "categories": [
     "Family"
    ],
@@ -22899,11 +22899,11 @@
      4,
      5
     ],
-    "avg_minutes": 15,
+    "avg_minutes": 14,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 246493
+    "plays": 246653
    },
    "steam": [],
    "vtt": [],
@@ -22997,7 +22997,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2666506
+    "plays": 2668565
    },
    "steam": [],
    "vtt": [],
@@ -23188,7 +23188,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 17259
+    "plays": 17341
    },
    "steam": [],
    "vtt": [],
@@ -23283,9 +23283,9 @@
      "url": "https://store.steampowered.com/app/2324150/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 14.5,
+     "price": 7.25,
      "price_initial": 14.5,
-     "discount": 0,
+     "discount": 50,
      "currency": "AUD",
      "mp": [
       "local_pvp",
@@ -23508,11 +23508,11 @@
     "players": [
      1
     ],
-    "avg_minutes": 22,
+    "avg_minutes": 23,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 126293
+    "plays": 126349
    },
    "steam": [],
    "vtt": [],
@@ -23640,9 +23640,9 @@
      "url": "https://store.steampowered.com/app/1677980/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 32.16,
+     "price": 25.72,
      "price_initial": 32.16,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -23711,7 +23711,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 2331
+    "plays": 2380
    },
    "steam": [],
    "vtt": [],
@@ -23774,7 +23774,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 658594
+    "plays": 658923
    },
    "steam": [
     {
@@ -23934,7 +23934,7 @@
    "rank": 442,
    "rating": 7.35,
    "weight": 1.67,
-   "usersrated": 14794,
+   "usersrated": 14799,
    "categories": [
     "Family"
    ],
@@ -23970,7 +23970,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 490195
+    "plays": 490734
    },
    "steam": [],
    "vtt": [],
@@ -24054,7 +24054,7 @@
    "rank": 444,
    "rating": 7.27,
    "weight": 1.66,
-   "usersrated": 21365,
+   "usersrated": 21367,
    "categories": [
     "Family"
    ],
@@ -24095,7 +24095,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 270413
+    "plays": 270494
    },
    "steam": [],
    "vtt": [],
@@ -24278,7 +24278,7 @@
    "rank": 448,
    "rating": 7.44,
    "weight": 1.82,
-   "usersrated": 11143,
+   "usersrated": 11161,
    "categories": [
     "Family"
    ],
@@ -24318,11 +24318,11 @@
      3,
      4
     ],
-    "avg_minutes": 14,
+    "avg_minutes": 15,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 721206
+    "plays": 721553
    },
    "steam": [],
    "vtt": [],
@@ -24500,7 +24500,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 31110
+    "plays": 31117
    },
    "steam": [],
    "vtt": [],
@@ -24589,9 +24589,9 @@
      "url": "https://store.steampowered.com/app/4806180/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 34.95,
+     "price": 27.96,
      "price_initial": 34.95,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [],
      "developers": [
@@ -24614,10 +24614,10 @@
    "bgg_id": 70919,
    "name": "Takenoko",
    "year": 2011,
-   "rank": 456,
+   "rank": 457,
    "rating": 7.19,
    "weight": 1.97,
-   "usersrated": 48778,
+   "usersrated": 48787,
    "categories": [
     "Family"
    ],
@@ -24663,7 +24663,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2785939
+    "plays": 2786223
    },
    "steam": [],
    "vtt": [],
@@ -24724,7 +24724,7 @@
    "rank": 458,
    "rating": 7.23,
    "weight": 2.11,
-   "usersrated": 24421,
+   "usersrated": 24424,
    "categories": [
     "Family"
    ],
@@ -24766,7 +24766,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 26433
+    "plays": 26445
    },
    "steam": [],
    "vtt": [],
@@ -24824,7 +24824,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 216451
+    "plays": 216471
    },
    "steam": [],
    "vtt": [],
@@ -24879,7 +24879,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18370
+    "plays": 18382
    },
    "steam": [],
    "vtt": [],
@@ -25240,7 +25240,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1459485
+    "plays": 1459779
    },
    "steam": [],
    "vtt": [],
@@ -25414,9 +25414,9 @@
      "url": "https://store.steampowered.com/app/556180/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.15,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 79,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -25436,6 +25436,62 @@
      "reviews": null
     }
    ],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 440540,
+   "name": "Take Time",
+   "year": 2025,
+   "rank": 473,
+   "rating": 7.71,
+   "weight": 1.79,
+   "usersrated": 6031,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    3,
+    4
+   ],
+   "player_votes": 147,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Time beckons you to discover a multitude of challenging universes.",
+   "digital": [
+    "Board Game Arena"
+   ],
+   "image": "https://cf.geekdo-images.com/h6Bg4PZkapMB-fYfugoBrw__square200/img/zaC7wWbbq-YC_SMJ2iKBMhYABKY=/200x200/filters:strip_icc()/pic8751380.png",
+   "maxplayers": 4,
+   "maxplaytime": 30,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Puzzle"
+   ],
+   "bga": {
+    "slug": "taketime",
+    "name": "Take Time",
+    "url": "https://boardgamearena.com/gamepanel?game=taketime",
+    "premium": true,
+    "status": "public",
+    "players": [
+     2,
+     3,
+     4
+    ],
+    "avg_minutes": 39,
+    "realtime": true,
+    "turnbased": false,
+    "tutorial": true,
+    "plays": 17464
+   },
+   "steam": [],
    "vtt": [],
    "note": null,
    "steam_delisted": false
@@ -25483,62 +25539,6 @@
     "Trivia"
    ],
    "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 440540,
-   "name": "Take Time",
-   "year": 2025,
-   "rank": 474,
-   "rating": 7.72,
-   "weight": 1.79,
-   "usersrated": 5999,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    3,
-    4
-   ],
-   "player_votes": 147,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Time beckons you to discover a multitude of challenging universes.",
-   "digital": [
-    "Board Game Arena"
-   ],
-   "image": "https://cf.geekdo-images.com/h6Bg4PZkapMB-fYfugoBrw__square200/img/zaC7wWbbq-YC_SMJ2iKBMhYABKY=/200x200/filters:strip_icc()/pic8751380.png",
-   "maxplayers": 4,
-   "maxplaytime": 30,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Puzzle"
-   ],
-   "bga": {
-    "slug": "taketime",
-    "name": "Take Time",
-    "url": "https://boardgamearena.com/gamepanel?game=taketime",
-    "premium": true,
-    "status": "public",
-    "players": [
-     2,
-     3,
-     4
-    ],
-    "avg_minutes": 39,
-    "realtime": true,
-    "turnbased": false,
-    "tutorial": true,
-    "plays": 17401
-   },
    "steam": [],
    "vtt": [],
    "note": null,
@@ -25669,9 +25669,9 @@
      "url": "https://store.steampowered.com/app/1677980/",
      "confidence": 0.85,
      "is_free": false,
-     "price": 32.16,
+     "price": 25.72,
      "price_initial": 32.16,
-     "discount": 0,
+     "discount": 20,
      "currency": "AUD",
      "mp": [
       "crossplay",
@@ -25733,9 +25733,9 @@
      "url": "https://store.steampowered.com/app/528180/",
      "confidence": 1.0,
      "is_free": false,
-     "price": 10.25,
+     "price": 2.05,
      "price_initial": 10.25,
-     "discount": 0,
+     "discount": 80,
      "currency": "AUD",
      "mp": [
       "async",
@@ -25947,7 +25947,7 @@
    "rank": 483,
    "rating": 7.47,
    "weight": 1.91,
-   "usersrated": 9148,
+   "usersrated": 9164,
    "categories": [
     "Family"
    ],
@@ -25987,7 +25987,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 323628
+    "plays": 323791
    },
    "steam": [],
    "vtt": [],
@@ -26167,7 +26167,7 @@
    "rank": 488,
    "rating": 7.38,
    "weight": 1.08,
-   "usersrated": 13171,
+   "usersrated": 13192,
    "categories": [
     "Family"
    ],
@@ -26212,50 +26212,8 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 207688
+    "plays": 207810
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 269210,
-   "name": "Twice as Clever!",
-   "year": 2019,
-   "rank": 489,
-   "rating": 7.41,
-   "weight": 2.27,
-   "usersrated": 10505,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 150,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Roll colorful dice, choosing just one each roll to combo bonuses and points!",
-   "digital": [
-    "Apple App Store",
-    "BrettspielWelt",
-    "Google Play"
-   ],
-   "image": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__square200/img/ZCRTk86ywtADayCjyCkMMLBglGI=/200x200/filters:strip_icc()/pic8014068.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 30,
-   "minplayers": 1,
-   "minplaytime": 30,
-   "themes": [
-    "Dice",
-    "Number"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -26265,10 +26223,10 @@
    "bgg_id": 422732,
    "name": "Agent Avenue",
    "year": 2024,
-   "rank": 490,
+   "rank": 489,
    "rating": 7.49,
    "weight": 1.22,
-   "usersrated": 8559,
+   "usersrated": 8598,
    "categories": [
     "Family"
    ],
@@ -26309,8 +26267,50 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 380596
+    "plays": 381024
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 269210,
+   "name": "Twice as Clever!",
+   "year": 2019,
+   "rank": 490,
+   "rating": 7.41,
+   "weight": 2.27,
+   "usersrated": 10504,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 150,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Roll colorful dice, choosing just one each roll to combo bonuses and points!",
+   "digital": [
+    "Apple App Store",
+    "BrettspielWelt",
+    "Google Play"
+   ],
+   "image": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__square200/img/ZCRTk86ywtADayCjyCkMMLBglGI=/200x200/filters:strip_icc()/pic8014068.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 30,
+   "minplayers": 1,
+   "minplaytime": 30,
+   "themes": [
+    "Dice",
+    "Number"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -26521,11 +26521,11 @@
      3,
      4
     ],
-    "avg_minutes": 25,
+    "avg_minutes": 26,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32553
+    "plays": 32568
    },
    "steam": [],
    "vtt": [],
@@ -26631,7 +26631,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 210909
+    "plays": 211340
    },
    "steam": [],
    "vtt": [

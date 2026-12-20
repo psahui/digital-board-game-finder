@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:30+00:00",
+ "generated": "2026-12-20T21:42+00:00",
  "country": "au",
  "top_n": 500,
  "games": [
@@ -10,7 +10,7 @@
    "rank": 1,
    "rating": 8.56,
    "weight": 3.86,
-   "usersrated": 61499,
+   "usersrated": 61510,
    "categories": [
     "Strategy"
    ],
@@ -56,7 +56,7 @@
    "rank": 2,
    "rating": 8.54,
    "weight": 3.8,
-   "usersrated": 64606,
+   "usersrated": 64619,
    "categories": [
     "Strategy"
    ],
@@ -102,7 +102,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14574441
+    "plays": 14587294
    },
    "steam": [
     {
@@ -143,7 +143,7 @@
    "rank": 3,
    "rating": 8.5,
    "weight": 2.83,
-   "usersrated": 58151,
+   "usersrated": 58154,
    "categories": [
     "Strategy",
     "Thematic"
@@ -175,13 +175,81 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 397598,
+   "name": "Dune: Imperium – Uprising",
+   "year": 2023,
+   "rank": 4,
+   "rating": 8.7,
+   "weight": 3.54,
+   "usersrated": 21706,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 557,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "blurb": "Deploy agents, build your deck, and engage in strategic battles to control Arrakis.",
+   "digital": [
+    "Apple App Store",
+    "Google Play"
+   ],
+   "image": "https://cf.geekdo-images.com/UVUkjMV_Q2paVUIUP30Vvw__square200/img/N-wPvyGj69vuCWMD1-5bRhgDBqs=/200x200/filters:strip_icc()/pic7664424.jpg",
+   "maxplayers": 6,
+   "maxplaytime": 120,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Movies / TV / Radio theme",
+    "Novel-based",
+    "Science Fiction"
+   ],
+   "bga": null,
+   "steam": [
+    {
+     "appid": 4598200,
+     "name": "Dune: Imperium - Uprising",
+     "dlc": true,
+     "url": "https://store.steampowered.com/app/4598200/",
+     "confidence": 1.0,
+     "is_free": false,
+     "price": 18.85,
+     "price_initial": 20.95,
+     "discount": 10,
+     "currency": "AUD",
+     "mp": [
+      "crossplay",
+      "online_pvp"
+     ],
+     "developers": [
+      "Dire Wolf"
+     ],
+     "publishers": [],
+     "release": "9 Jun, 2026",
+     "coming_soon": false,
+     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598200/186f696f0a7ccc27463c5f68851287dd0496a7e4/header.jpg?t=1797027837",
+     "reviews": null
+    }
+   ],
+   "vtt": [],
+   "note": "Steam DLC for Dune: Imperium - you need the base game too.",
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 174430,
    "name": "Gloomhaven",
    "year": 2017,
-   "rank": 4,
+   "rank": 5,
    "rating": 8.53,
    "weight": 3.92,
-   "usersrated": 68149,
+   "usersrated": 68155,
    "categories": [
     "Strategy",
     "Thematic"
@@ -247,81 +315,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 397598,
-   "name": "Dune: Imperium – Uprising",
-   "year": 2023,
-   "rank": 5,
-   "rating": 8.7,
-   "weight": 3.54,
-   "usersrated": 21685,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 557,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4,
-    6
-   ],
-   "blurb": "Deploy agents, build your deck, and engage in strategic battles to control Arrakis.",
-   "digital": [
-    "Apple App Store",
-    "Google Play"
-   ],
-   "image": "https://cf.geekdo-images.com/UVUkjMV_Q2paVUIUP30Vvw__square200/img/N-wPvyGj69vuCWMD1-5bRhgDBqs=/200x200/filters:strip_icc()/pic7664424.jpg",
-   "maxplayers": 6,
-   "maxplaytime": 120,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Movies / TV / Radio theme",
-    "Novel-based",
-    "Science Fiction"
-   ],
-   "bga": null,
-   "steam": [
-    {
-     "appid": 4598200,
-     "name": "Dune: Imperium - Uprising",
-     "dlc": true,
-     "url": "https://store.steampowered.com/app/4598200/",
-     "confidence": 1.0,
-     "is_free": false,
-     "price": 18.85,
-     "price_initial": 20.95,
-     "discount": 10,
-     "currency": "AUD",
-     "mp": [
-      "crossplay",
-      "online_pvp"
-     ],
-     "developers": [
-      "Dire Wolf"
-     ],
-     "publishers": [],
-     "release": "9 Jun, 2026",
-     "coming_soon": false,
-     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598200/186f696f0a7ccc27463c5f68851287dd0496a7e4/header.jpg?t=1797027837",
-     "reviews": null
-    }
-   ],
-   "vtt": [],
-   "note": "Steam DLC for Dune: Imperium - you need the base game too.",
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 316554,
    "name": "Dune: Imperium",
    "year": 2020,
    "rank": 6,
-   "rating": 8.4,
+   "rating": 8.41,
    "weight": 3.08,
-   "usersrated": 60891,
+   "usersrated": 60900,
    "categories": [
     "Strategy"
    ],
@@ -394,7 +394,7 @@
    "rank": 7,
    "rating": 8.55,
    "weight": 4.37,
-   "usersrated": 29522,
+   "usersrated": 29528,
    "categories": [
     "Strategy",
     "Thematic"
@@ -441,11 +441,11 @@
      5,
      6
     ],
-    "avg_minutes": 228,
+    "avg_minutes": 227,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 8156
+    "plays": 8202
    },
    "steam": [
     {
@@ -524,7 +524,7 @@
    "rank": 9,
    "rating": 8.33,
    "weight": 3.27,
-   "usersrated": 116311,
+   "usersrated": 116325,
    "categories": [
     "Strategy"
    ],
@@ -576,7 +576,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 6080754
+    "plays": 6087688
    },
    "steam": [
     {
@@ -657,7 +657,7 @@
    "rank": 11,
    "rating": 8.34,
    "weight": 4.08,
-   "usersrated": 65870,
+   "usersrated": 65882,
    "categories": [
     "Strategy"
    ],
@@ -730,7 +730,7 @@
    "rank": 12,
    "rating": 8.34,
    "weight": 3.65,
-   "usersrated": 42564,
+   "usersrated": 42574,
    "categories": [
     "Strategy",
     "Thematic"
@@ -802,7 +802,7 @@
    "rank": 13,
    "rating": 8.35,
    "weight": 4.4,
-   "usersrated": 32225,
+   "usersrated": 32228,
    "categories": [
     "Strategy"
    ],
@@ -853,7 +853,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 507296
+    "plays": 507535
    },
    "steam": [
     {
@@ -897,7 +897,7 @@
    "rank": 14,
    "rating": 8.41,
    "weight": 3.85,
-   "usersrated": 23776,
+   "usersrated": 23787,
    "categories": [
     "Strategy"
    ],
@@ -935,7 +935,7 @@
    "rank": 15,
    "rating": 8.6,
    "weight": 2.91,
-   "usersrated": 15449,
+   "usersrated": 15459,
    "categories": [
     "Strategy"
    ],
@@ -1003,7 +1003,7 @@
    "rank": 16,
    "rating": 8.22,
    "weight": 3.61,
-   "usersrated": 52746,
+   "usersrated": 52751,
    "categories": [
     "Strategy",
     "Wargames"
@@ -1073,7 +1073,7 @@
    "rank": 17,
    "rating": 8.16,
    "weight": 2.97,
-   "usersrated": 71287,
+   "usersrated": 71288,
    "categories": [
     "Strategy"
    ],
@@ -1120,7 +1120,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4765193
+    "plays": 4768206
    },
    "steam": [
     {
@@ -1164,7 +1164,7 @@
    "rank": 18,
    "rating": 8.35,
    "weight": 2.07,
-   "usersrated": 23699,
+   "usersrated": 23714,
    "categories": [
     "Strategy"
    ],
@@ -1200,7 +1200,7 @@
    "rank": 19,
    "rating": 8.24,
    "weight": 4.45,
-   "usersrated": 35424,
+   "usersrated": 35423,
    "categories": [
     "Strategy"
    ],
@@ -1270,7 +1270,7 @@
    "rank": 20,
    "rating": 8.71,
    "weight": 4.41,
-   "usersrated": 10823,
+   "usersrated": 10827,
    "categories": [
     "Strategy",
     "Thematic"
@@ -1340,7 +1340,7 @@
    "rank": 21,
    "rating": 8.14,
    "weight": 3.69,
-   "usersrated": 44396,
+   "usersrated": 44397,
    "categories": [
     "Strategy"
    ],
@@ -1379,7 +1379,7 @@
    "rank": 22,
    "rating": 8.2,
    "weight": 3.84,
-   "usersrated": 28198,
+   "usersrated": 28201,
    "categories": [
     "Strategy"
    ],
@@ -1426,7 +1426,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 41707
+    "plays": 42486
    },
    "steam": [],
    "vtt": [],
@@ -1440,7 +1440,7 @@
    "rank": 23,
    "rating": 8.38,
    "weight": 3.67,
-   "usersrated": 18217,
+   "usersrated": 18221,
    "categories": [
     "Strategy"
    ],
@@ -1514,7 +1514,7 @@
    "rank": 24,
    "rating": 8.07,
    "weight": 2.23,
-   "usersrated": 111870,
+   "usersrated": 111884,
    "categories": [
     "Strategy"
    ],
@@ -1556,7 +1556,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 14746054
+    "plays": 14751697
    },
    "steam": [],
    "vtt": [],
@@ -1639,7 +1639,7 @@
    "rank": 26,
    "rating": 8.16,
    "weight": 3.87,
-   "usersrated": 34642,
+   "usersrated": 34647,
    "categories": [
     "Strategy"
    ],
@@ -1685,7 +1685,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 537951
+    "plays": 538229
    },
    "steam": [],
    "vtt": [],
@@ -1699,7 +1699,7 @@
    "rank": 27,
    "rating": 8.09,
    "weight": 3.45,
-   "usersrated": 95517,
+   "usersrated": 95527,
    "categories": [
     "Strategy"
    ],
@@ -1750,7 +1750,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 145693
+    "plays": 145806
    },
    "steam": [
     {
@@ -1835,7 +1835,7 @@
    "rank": 29,
    "rating": 8.09,
    "weight": 2.94,
-   "usersrated": 60091,
+   "usersrated": 60102,
    "categories": [
     "Strategy"
    ],
@@ -1880,7 +1880,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3562385
+    "plays": 3564598
    },
    "steam": [
     {
@@ -1922,7 +1922,7 @@
    "rank": 30,
    "rating": 8.07,
    "weight": 2.98,
-   "usersrated": 46945,
+   "usersrated": 46951,
    "categories": [
     "Strategy"
    ],
@@ -1970,7 +1970,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 62131
+    "plays": 62197
    },
    "steam": [
     {
@@ -2014,7 +2014,7 @@
    "rank": 31,
    "rating": 8.25,
    "weight": 3.7,
-   "usersrated": 19121,
+   "usersrated": 19127,
    "categories": [
     "Strategy"
    ],
@@ -2057,7 +2057,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 439434
+    "plays": 439642
    },
    "steam": [],
    "vtt": [],
@@ -2110,7 +2110,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1055154
+    "plays": 1055793
    },
    "steam": [],
    "vtt": [],
@@ -2192,7 +2192,7 @@
    "rank": 34,
    "rating": 8.07,
    "weight": 3.85,
-   "usersrated": 67445,
+   "usersrated": 67455,
    "categories": [
     "Strategy",
     "Wargames"
@@ -2266,7 +2266,7 @@
    "rank": 35,
    "rating": 8.05,
    "weight": 3.01,
-   "usersrated": 36564,
+   "usersrated": 36568,
    "categories": [
     "Strategy"
    ],
@@ -2310,7 +2310,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 93810
+    "plays": 93881
    },
    "steam": [],
    "vtt": [
@@ -2330,7 +2330,7 @@
    "rank": 36,
    "rating": 8.03,
    "weight": 3.97,
-   "usersrated": 51693,
+   "usersrated": 51696,
    "categories": [
     "Strategy"
    ],
@@ -2380,7 +2380,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 915551
+    "plays": 915742
    },
    "steam": [
     {
@@ -2424,7 +2424,7 @@
    "rank": 37,
    "rating": 8.27,
    "weight": 3.87,
-   "usersrated": 17805,
+   "usersrated": 17807,
    "categories": [
     "Strategy",
     "Thematic"
@@ -2467,7 +2467,7 @@
    "rank": 38,
    "rating": 8.13,
    "weight": 4.12,
-   "usersrated": 22670,
+   "usersrated": 22678,
    "categories": [
     "Strategy"
    ],
@@ -2506,11 +2506,11 @@
      3,
      4
     ],
-    "avg_minutes": 51,
+    "avg_minutes": 52,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 323817
+    "plays": 323923
    },
    "steam": [
     {
@@ -2551,7 +2551,7 @@
    "rank": 39,
    "rating": 8.08,
    "weight": 4.38,
-   "usersrated": 35604,
+   "usersrated": 35605,
    "categories": [
     "Strategy",
     "Thematic"
@@ -2592,7 +2592,7 @@
    "rank": 40,
    "rating": 7.99,
    "weight": 2.48,
-   "usersrated": 117361,
+   "usersrated": 117381,
    "categories": [
     "Strategy",
     "Family"
@@ -2644,7 +2644,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11165526
+    "plays": 11174763
    },
    "steam": [
     {
@@ -2698,7 +2698,7 @@
    "rank": 41,
    "rating": 8.34,
    "weight": 4.27,
-   "usersrated": 13438,
+   "usersrated": 13443,
    "categories": [
     "Strategy"
    ],
@@ -2743,7 +2743,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 35516
+    "plays": 35602
    },
    "steam": [
     {
@@ -2781,7 +2781,7 @@
    "rank": 42,
    "rating": 8.37,
    "weight": 4.29,
-   "usersrated": 10897,
+   "usersrated": 10898,
    "categories": [
     "Strategy"
    ],
@@ -2879,7 +2879,7 @@
    "rank": 44,
    "rating": 8.23,
    "weight": 2.49,
-   "usersrated": 16291,
+   "usersrated": 16299,
    "categories": [
     "Strategy"
    ],
@@ -2942,13 +2942,50 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 390092,
+   "name": "Ticket to Ride Legacy: Legends of the West",
+   "year": 2023,
+   "rank": 45,
+   "rating": 8.59,
+   "weight": 2.55,
+   "usersrated": 7569,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 183,
+   "rec_players": [
+    3,
+    4,
+    5
+   ],
+   "blurb": "Build train lines across the United States in a twelve-game campaign.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__square200/img/qWByOsW3m4eQsBUubz7Jd-nHqJU=/200x200/filters:strip_icc()/pic7541330.png",
+   "maxplayers": 5,
+   "maxplaytime": 90,
+   "minplayers": 2,
+   "minplaytime": 20,
+   "themes": [
+    "American West",
+    "Trains"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 521,
    "name": "Crokinole",
    "year": 1876,
-   "rank": 45,
+   "rank": 46,
    "rating": 8.07,
    "weight": 1.23,
-   "usersrated": 21806,
+   "usersrated": 21813,
    "categories": [
     "Family"
    ],
@@ -3007,50 +3044,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 390092,
-   "name": "Ticket to Ride Legacy: Legends of the West",
-   "year": 2023,
-   "rank": 46,
-   "rating": 8.59,
-   "weight": 2.55,
-   "usersrated": 7561,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 183,
-   "rec_players": [
-    3,
-    4,
-    5
-   ],
-   "blurb": "Build train lines across the United States in a twelve-game campaign.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__square200/img/qWByOsW3m4eQsBUubz7Jd-nHqJU=/200x200/filters:strip_icc()/pic7541330.png",
-   "maxplayers": 5,
-   "maxplaytime": 90,
-   "minplayers": 2,
-   "minplaytime": 20,
-   "themes": [
-    "American West",
-    "Trains"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 183394,
    "name": "Viticulture Essential Edition",
    "year": 2015,
    "rank": 47,
    "rating": 7.95,
    "weight": 2.9,
-   "usersrated": 56551,
+   "usersrated": 56560,
    "categories": [
     "Strategy"
    ],
@@ -3132,7 +3132,7 @@
    "rank": 48,
    "rating": 7.97,
    "weight": 2.84,
-   "usersrated": 71253,
+   "usersrated": 71263,
    "categories": [
     "Strategy",
     "Family"
@@ -3209,7 +3209,7 @@
    "rank": 49,
    "rating": 8.03,
    "weight": 2.06,
-   "usersrated": 27338,
+   "usersrated": 27347,
    "categories": [
     "Family"
    ],
@@ -3254,7 +3254,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 350095
+    "plays": 350196
    },
    "steam": [],
    "vtt": [],
@@ -3266,9 +3266,9 @@
    "name": "Heat: Pedal to the Metal",
    "year": 2022,
    "rank": 50,
-   "rating": 7.99,
+   "rating": 7.98,
    "weight": 2.2,
-   "usersrated": 44820,
+   "usersrated": 44837,
    "categories": [
     "Family"
    ],
@@ -3319,7 +3319,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 968431
+    "plays": 968941
    },
    "steam": [
     {
@@ -3362,7 +3362,7 @@
    "rank": 51,
    "rating": 8.04,
    "weight": 2.01,
-   "usersrated": 35552,
+   "usersrated": 35575,
    "categories": [
     "Family",
     "Abstract"
@@ -3410,7 +3410,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3712519
+    "plays": 3717570
    },
    "steam": [],
    "vtt": [],
@@ -3464,7 +3464,7 @@
    "rank": 53,
    "rating": 8.04,
    "weight": 3.59,
-   "usersrated": 23737,
+   "usersrated": 23740,
    "categories": [
     "Strategy"
    ],
@@ -3534,7 +3534,7 @@
    "rank": 54,
    "rating": 8.03,
    "weight": 4.18,
-   "usersrated": 23848,
+   "usersrated": 23849,
    "categories": [
     "Strategy"
    ],
@@ -3619,7 +3619,7 @@
    "rank": 56,
    "rating": 8.11,
    "weight": 3.84,
-   "usersrated": 18448,
+   "usersrated": 18453,
    "categories": [
     "Strategy"
    ],
@@ -3668,7 +3668,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 96506
+    "plays": 96549
    },
    "steam": [],
    "vtt": [],
@@ -3729,7 +3729,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 263873
+    "plays": 264114
    },
    "steam": [],
    "vtt": [],
@@ -3743,7 +3743,7 @@
    "rank": 58,
    "rating": 7.9,
    "weight": 3.27,
-   "usersrated": 75107,
+   "usersrated": 75114,
    "categories": [
     "Strategy"
    ],
@@ -3788,7 +3788,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2948747
+    "plays": 2949184
    },
    "steam": [],
    "vtt": [],
@@ -3802,7 +3802,7 @@
    "rank": 59,
    "rating": 8.16,
    "weight": 4.62,
-   "usersrated": 15529,
+   "usersrated": 15532,
    "categories": [
     "Strategy"
    ],
@@ -3846,7 +3846,7 @@
    "rank": 60,
    "rating": 8.2,
    "weight": 2.94,
-   "usersrated": 12651,
+   "usersrated": 12670,
    "categories": [
     "Strategy"
    ],
@@ -3885,7 +3885,7 @@
    "rank": 61,
    "rating": 8.32,
    "weight": 3.18,
-   "usersrated": 9894,
+   "usersrated": 9899,
    "categories": [
     "Strategy",
     "Thematic"
@@ -3925,7 +3925,7 @@
    "rank": 62,
    "rating": 8.03,
    "weight": 4.0,
-   "usersrated": 22151,
+   "usersrated": 22156,
    "categories": [
     "Strategy"
    ],
@@ -3966,11 +3966,11 @@
      3,
      4
     ],
-    "avg_minutes": 74,
+    "avg_minutes": 72,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 53967
+    "plays": 53984
    },
    "steam": [],
    "vtt": [],
@@ -3984,7 +3984,7 @@
    "rank": 63,
    "rating": 7.92,
    "weight": 3.78,
-   "usersrated": 37798,
+   "usersrated": 37800,
    "categories": [
     "Strategy"
    ],
@@ -4032,11 +4032,11 @@
      6,
      7
     ],
-    "avg_minutes": 58,
+    "avg_minutes": 59,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 122268
+    "plays": 122298
    },
    "steam": [
     {
@@ -4080,7 +4080,7 @@
    "rank": 64,
    "rating": 7.88,
    "weight": 1.85,
-   "usersrated": 58619,
+   "usersrated": 58637,
    "categories": [
     "Family",
     "Abstract"
@@ -4148,13 +4148,57 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 31260,
+   "name": "Agricola",
+   "year": 2007,
+   "rank": 65,
+   "rating": 7.85,
+   "weight": 3.64,
+   "usersrated": 77651,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3,
+    4
+   ],
+   "player_votes": 2075,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Build your farmstead by sowing fields and raising livestock. But don't forget to eat!",
+   "digital": [
+    "Board Game Arena",
+    "Boiteajeux"
+   ],
+   "image": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__square200/img/bWrkWbzfhvWAr0czjLnC09w2170=/200x200/filters:strip_icc()/pic1899157.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 150,
+   "minplayers": 1,
+   "minplaytime": 30,
+   "themes": [
+    "Animals",
+    "Economic",
+    "Farming"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 240980,
    "name": "Blood on the Clocktower",
    "year": 2022,
-   "rank": 65,
+   "rank": 66,
    "rating": 8.3,
    "weight": 3.01,
-   "usersrated": 13175,
+   "usersrated": 13195,
    "categories": [
     "Strategy",
     "Party"
@@ -4186,50 +4230,6 @@
     "Deduction",
     "Murder / Mystery",
     "Party Game"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 31260,
-   "name": "Agricola",
-   "year": 2007,
-   "rank": 66,
-   "rating": 7.85,
-   "weight": 3.64,
-   "usersrated": 77650,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3,
-    4
-   ],
-   "player_votes": 2075,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Build your farmstead by sowing fields and raising livestock. But don't forget to eat!",
-   "digital": [
-    "Board Game Arena",
-    "Boiteajeux"
-   ],
-   "image": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__square200/img/bWrkWbzfhvWAr0czjLnC09w2170=/200x200/filters:strip_icc()/pic1899157.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 150,
-   "minplayers": 1,
-   "minplaytime": 30,
-   "themes": [
-    "Animals",
-    "Economic",
-    "Farming"
    ],
    "bga": null,
    "steam": [],
@@ -4290,7 +4290,7 @@
    "rank": 68,
    "rating": 7.96,
    "weight": 3.19,
-   "usersrated": 26041,
+   "usersrated": 26044,
    "categories": [
     "Strategy"
    ],
@@ -4327,7 +4327,7 @@
    "rank": 69,
    "rating": 8.06,
    "weight": 3.12,
-   "usersrated": 19284,
+   "usersrated": 19287,
    "categories": [
     "Strategy",
     "Thematic"
@@ -4365,11 +4365,11 @@
      3,
      4
     ],
-    "avg_minutes": 37,
+    "avg_minutes": 36,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 337842
+    "plays": 337961
    },
    "steam": [],
    "vtt": [],
@@ -4383,7 +4383,7 @@
    "rank": 70,
    "rating": 7.89,
    "weight": 2.88,
-   "usersrated": 52824,
+   "usersrated": 52829,
    "categories": [
     "Strategy"
    ],
@@ -4429,7 +4429,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 108754
+    "plays": 108789
    },
    "steam": [
     {
@@ -4476,7 +4476,7 @@
    "rank": 71,
    "rating": 8.16,
    "weight": 4.56,
-   "usersrated": 13297,
+   "usersrated": 13300,
    "categories": [
     "Strategy"
    ],
@@ -4517,9 +4517,9 @@
    "name": "The White Castle",
    "year": 2023,
    "rank": 72,
-   "rating": 7.97,
+   "rating": 7.98,
    "weight": 3.08,
-   "usersrated": 25538,
+   "usersrated": 25556,
    "categories": [
     "Strategy"
    ],
@@ -4565,7 +4565,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 694992
+    "plays": 695745
    },
    "steam": [],
    "vtt": [],
@@ -4579,7 +4579,7 @@
    "rank": 73,
    "rating": 8.43,
    "weight": 3.99,
-   "usersrated": 7718,
+   "usersrated": 7720,
    "categories": [
     "Strategy"
    ],
@@ -4619,7 +4619,7 @@
    "rank": 74,
    "rating": 8.49,
    "weight": 4.63,
-   "usersrated": 7739,
+   "usersrated": 7743,
    "categories": [
     "Strategy"
    ],
@@ -4661,7 +4661,7 @@
    "rank": 75,
    "rating": 8.01,
    "weight": 3.25,
-   "usersrated": 18597,
+   "usersrated": 18600,
    "categories": [
     "Strategy",
     "Thematic"
@@ -4701,7 +4701,7 @@
    "rank": 76,
    "rating": 7.8,
    "weight": 3.24,
-   "usersrated": 70512,
+   "usersrated": 70517,
    "categories": [
     "Strategy"
    ],
@@ -4772,7 +4772,7 @@
    "rank": 77,
    "rating": 7.84,
    "weight": 3.66,
-   "usersrated": 43175,
+   "usersrated": 43179,
    "categories": [
     "Strategy"
    ],
@@ -4813,11 +4813,11 @@
      3,
      4
     ],
-    "avg_minutes": 29,
+    "avg_minutes": 30,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 810296
+    "plays": 810397
    },
    "steam": [],
    "vtt": [],
@@ -4831,7 +4831,7 @@
    "rank": 78,
    "rating": 7.94,
    "weight": 3.47,
-   "usersrated": 23479,
+   "usersrated": 23481,
    "categories": [
     "Strategy"
    ],
@@ -4873,11 +4873,11 @@
      3,
      4
     ],
-    "avg_minutes": 26,
+    "avg_minutes": 27,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 390304
+    "plays": 390414
    },
    "steam": [],
    "vtt": [],
@@ -5004,7 +5004,7 @@
    "rank": 81,
    "rating": 8.02,
    "weight": 2.01,
-   "usersrated": 17204,
+   "usersrated": 17219,
    "categories": [
     "Family"
    ],
@@ -5041,8 +5041,8 @@
    "year": 2018,
    "rank": 82,
    "rating": 7.8,
-   "weight": 1.95,
-   "usersrated": 61065,
+   "weight": 1.94,
+   "usersrated": 61074,
    "categories": [
     "Family"
    ],
@@ -5081,7 +5081,7 @@
    "rank": 83,
    "rating": 7.95,
    "weight": 3.7,
-   "usersrated": 21309,
+   "usersrated": 21316,
    "categories": [
     "Strategy"
    ],
@@ -5123,7 +5123,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38428
+    "plays": 38708
    },
    "steam": [],
    "vtt": [],
@@ -5137,7 +5137,7 @@
    "rank": 84,
    "rating": 7.83,
    "weight": 3.7,
-   "usersrated": 34313,
+   "usersrated": 34314,
    "categories": [
     "Strategy"
    ],
@@ -5218,7 +5218,7 @@
    "rank": 86,
    "rating": 7.95,
    "weight": 3.45,
-   "usersrated": 22042,
+   "usersrated": 22048,
    "categories": [
     "Strategy"
    ],
@@ -5263,7 +5263,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1979408
+    "plays": 1980591
    },
    "steam": [],
    "vtt": [],
@@ -5277,7 +5277,7 @@
    "rank": 87,
    "rating": 8.0,
    "weight": 4.21,
-   "usersrated": 16902,
+   "usersrated": 16907,
    "categories": [
     "Strategy"
    ],
@@ -5361,7 +5361,7 @@
    "rank": 89,
    "rating": 8.2,
    "weight": 2.64,
-   "usersrated": 10954,
+   "usersrated": 10956,
    "categories": [
     "Strategy"
    ],
@@ -5401,7 +5401,7 @@
    "rank": 90,
    "rating": 8.08,
    "weight": 3.91,
-   "usersrated": 13216,
+   "usersrated": 13221,
    "categories": [
     "Strategy"
    ],
@@ -5445,7 +5445,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 207063
+    "plays": 207216
    },
    "steam": [],
    "vtt": [],
@@ -5459,7 +5459,7 @@
    "rank": 91,
    "rating": 8.04,
    "weight": 3.47,
-   "usersrated": 13761,
+   "usersrated": 13764,
    "categories": [
     "Strategy"
    ],
@@ -5503,7 +5503,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 90169
+    "plays": 90236
    },
    "steam": [],
    "vtt": [],
@@ -5517,7 +5517,7 @@
    "rank": 92,
    "rating": 7.93,
    "weight": 3.92,
-   "usersrated": 19132,
+   "usersrated": 19137,
    "categories": [
     "Strategy"
    ],
@@ -5563,7 +5563,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 99753
+    "plays": 99782
    },
    "steam": [],
    "vtt": [],
@@ -5613,7 +5613,7 @@
    "rank": 94,
    "rating": 7.74,
    "weight": 3.0,
-   "usersrated": 59762,
+   "usersrated": 59764,
    "categories": [
     "Strategy"
    ],
@@ -5662,7 +5662,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 17203315
+    "plays": 17206049
    },
    "steam": [
     {
@@ -5703,7 +5703,7 @@
    "rank": 95,
    "rating": 7.94,
    "weight": 2.46,
-   "usersrated": 18644,
+   "usersrated": 18647,
    "categories": [
     "Strategy",
     "Thematic"
@@ -5741,9 +5741,9 @@
    "name": "Galactic Cruise",
    "year": 2025,
    "rank": 96,
-   "rating": 8.28,
+   "rating": 8.27,
    "weight": 3.99,
-   "usersrated": 8742,
+   "usersrated": 8752,
    "categories": [
     "Strategy"
    ],
@@ -5790,7 +5790,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 106169
+    "plays": 106284
    },
    "steam": [],
    "vtt": [],
@@ -5847,7 +5847,7 @@
    "rank": 98,
    "rating": 7.74,
    "weight": 1.97,
-   "usersrated": 50030,
+   "usersrated": 50037,
    "categories": [
     "Family"
    ],
@@ -5892,7 +5892,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 569699
+    "plays": 569787
    },
    "steam": [],
    "vtt": [],
@@ -5906,7 +5906,7 @@
    "rank": 99,
    "rating": 7.76,
    "weight": 2.84,
-   "usersrated": 46054,
+   "usersrated": 46059,
    "categories": [
     "Strategy"
    ],
@@ -5948,7 +5948,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 73750
+    "plays": 73802
    },
    "steam": [],
    "vtt": [],
@@ -6006,7 +6006,7 @@
    "rank": 101,
    "rating": 7.71,
    "weight": 1.77,
-   "usersrated": 112778,
+   "usersrated": 112793,
    "categories": [
     "Family",
     "Abstract"
@@ -6049,7 +6049,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 30259954
+    "plays": 30276779
    },
    "steam": [],
    "vtt": [],
@@ -6063,7 +6063,7 @@
    "rank": 102,
    "rating": 7.77,
    "weight": 2.93,
-   "usersrated": 34021,
+   "usersrated": 34023,
    "categories": [
     "Strategy"
    ],
@@ -6105,7 +6105,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32361
+    "plays": 32367
    },
    "steam": [],
    "vtt": [],
@@ -6119,7 +6119,7 @@
    "rank": 103,
    "rating": 8.25,
    "weight": 3.01,
-   "usersrated": 7951,
+   "usersrated": 7952,
    "categories": [
     "Strategy"
    ],
@@ -6158,7 +6158,7 @@
    "rank": 104,
    "rating": 8.02,
    "weight": 3.85,
-   "usersrated": 12741,
+   "usersrated": 12742,
    "categories": [
     "Strategy"
    ],
@@ -6194,10 +6194,10 @@
    "bgg_id": 359871,
    "name": "Arcs",
    "year": 2024,
-   "rank": 105,
+   "rank": 106,
    "rating": 7.97,
    "weight": 3.47,
-   "usersrated": 19669,
+   "usersrated": 19678,
    "categories": [
     "Strategy"
    ],
@@ -6234,10 +6234,10 @@
    "bgg_id": 201808,
    "name": "Clank!: A Deck-Building Adventure",
    "year": 2016,
-   "rank": 106,
+   "rank": 107,
    "rating": 7.76,
    "weight": 2.23,
-   "usersrated": 48485,
+   "usersrated": 48488,
    "categories": [
     "Strategy",
     "Family"
@@ -6348,7 +6348,7 @@
    "rank": 108,
    "rating": 7.73,
    "weight": 2.45,
-   "usersrated": 60047,
+   "usersrated": 60054,
    "categories": [
     "Strategy"
    ],
@@ -6419,7 +6419,7 @@
    "rank": 109,
    "rating": 7.81,
    "weight": 3.71,
-   "usersrated": 29147,
+   "usersrated": 29148,
    "categories": [
     "Strategy"
    ],
@@ -6465,7 +6465,7 @@
    "rank": 110,
    "rating": 7.88,
    "weight": 2.05,
-   "usersrated": 21384,
+   "usersrated": 21396,
    "categories": [
     "Strategy",
     "Family"
@@ -6505,7 +6505,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1198579
+    "plays": 1199594
    },
    "steam": [],
    "vtt": [],
@@ -6519,7 +6519,7 @@
    "rank": 111,
    "rating": 7.86,
    "weight": 2.81,
-   "usersrated": 24671,
+   "usersrated": 24675,
    "categories": [
     "Strategy"
    ],
@@ -6590,7 +6590,7 @@
    "rank": 112,
    "rating": 7.76,
    "weight": 1.4,
-   "usersrated": 30465,
+   "usersrated": 30473,
    "categories": [
     "Family"
    ],
@@ -6661,7 +6661,7 @@
    "rank": 113,
    "rating": 7.73,
    "weight": 2.3,
-   "usersrated": 33634,
+   "usersrated": 33638,
    "categories": [
     "Strategy"
    ],
@@ -6699,7 +6699,7 @@
    "rank": 114,
    "rating": 7.83,
    "weight": 3.78,
-   "usersrated": 22487,
+   "usersrated": 22490,
    "categories": [
     "Strategy"
    ],
@@ -6738,11 +6738,11 @@
      3,
      4
     ],
-    "avg_minutes": 38,
+    "avg_minutes": 39,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 136777
+    "plays": 136795
    },
    "steam": [
     {
@@ -6819,11 +6819,11 @@
      3,
      4
     ],
-    "avg_minutes": 38,
+    "avg_minutes": 39,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 249012
+    "plays": 249050
    },
    "steam": [],
    "vtt": [],
@@ -6881,11 +6881,11 @@
      7,
      8
     ],
-    "avg_minutes": 39,
+    "avg_minutes": 38,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 69050
+    "plays": 69103
    },
    "steam": [],
    "vtt": [],
@@ -6899,7 +6899,7 @@
    "rank": 117,
    "rating": 7.8,
    "weight": 4.04,
-   "usersrated": 22676,
+   "usersrated": 22678,
    "categories": [
     "Strategy"
    ],
@@ -6942,7 +6942,7 @@
    "rank": 118,
    "rating": 7.98,
    "weight": 1.93,
-   "usersrated": 12572,
+   "usersrated": 12583,
    "categories": [
     "Family"
    ],
@@ -6982,7 +6982,7 @@
    "rank": 119,
    "rating": 7.66,
    "weight": 2.31,
-   "usersrated": 114544,
+   "usersrated": 114552,
    "categories": [
     "Strategy",
     "Family"
@@ -7034,7 +7034,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 12670237
+    "plays": 12673073
    },
    "steam": [],
    "vtt": [],
@@ -7048,7 +7048,7 @@
    "rank": 120,
    "rating": 7.72,
    "weight": 1.94,
-   "usersrated": 34353,
+   "usersrated": 34364,
    "categories": [
     "Family"
    ],
@@ -7127,7 +7127,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1243196
+    "plays": 1243523
    },
    "steam": [
     {
@@ -7169,7 +7169,7 @@
    "rank": 122,
    "rating": 7.88,
    "weight": 2.43,
-   "usersrated": 16355,
+   "usersrated": 16362,
    "categories": [
     "Strategy"
    ],
@@ -7209,7 +7209,7 @@
    "rank": 123,
    "rating": 7.76,
    "weight": 3.18,
-   "usersrated": 26606,
+   "usersrated": 26608,
    "categories": [
     "Strategy"
    ],
@@ -7254,7 +7254,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 444402
+    "plays": 444545
    },
    "steam": [],
    "vtt": [],
@@ -7312,7 +7312,7 @@
    "rank": 125,
    "rating": 7.93,
    "weight": 2.83,
-   "usersrated": 17844,
+   "usersrated": 17860,
    "categories": [
     "Strategy"
    ],
@@ -7422,7 +7422,7 @@
    "rank": 127,
    "rating": 7.82,
    "weight": 2.94,
-   "usersrated": 23848,
+   "usersrated": 23851,
    "categories": [
     "Strategy"
    ],
@@ -7462,7 +7462,7 @@
    "rank": 128,
    "rating": 8.11,
    "weight": 4.19,
-   "usersrated": 9388,
+   "usersrated": 9393,
    "categories": [
     "Strategy"
    ],
@@ -7507,7 +7507,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 34413
+    "plays": 34483
    },
    "steam": [],
    "vtt": [],
@@ -7564,7 +7564,7 @@
    "rank": 130,
    "rating": 7.94,
    "weight": 3.81,
-   "usersrated": 12476,
+   "usersrated": 12479,
    "categories": [
     "Strategy"
    ],
@@ -7609,7 +7609,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 143271
+    "plays": 143297
    },
    "steam": [
     {
@@ -7718,7 +7718,7 @@
    "rank": 132,
    "rating": 8.09,
    "weight": 3.24,
-   "usersrated": 9870,
+   "usersrated": 9873,
    "categories": [
     "Strategy"
    ],
@@ -7760,7 +7760,7 @@
    "rank": 133,
    "rating": 8.02,
    "weight": 3.05,
-   "usersrated": 11305,
+   "usersrated": 11312,
    "categories": [
     "Strategy"
    ],
@@ -7797,7 +7797,7 @@
    "rank": 134,
    "rating": 7.7,
    "weight": 2.76,
-   "usersrated": 33308,
+   "usersrated": 33313,
    "categories": [
     "Strategy"
    ],
@@ -7840,11 +7840,11 @@
      4,
      5
     ],
-    "avg_minutes": 32,
+    "avg_minutes": 33,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 89337
+    "plays": 89367
    },
    "steam": [],
    "vtt": [],
@@ -7856,9 +7856,9 @@
    "name": "Tigris & Euphrates",
    "year": 1997,
    "rank": 135,
-   "rating": 7.7,
+   "rating": 7.71,
    "weight": 3.47,
-   "usersrated": 30286,
+   "usersrated": 30288,
    "categories": [
     "Strategy"
    ],
@@ -7901,7 +7901,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 50689
+    "plays": 50706
    },
    "steam": [],
    "vtt": [],
@@ -7915,7 +7915,7 @@
    "rank": 136,
    "rating": 7.68,
    "weight": 2.41,
-   "usersrated": 34950,
+   "usersrated": 34955,
    "categories": [
     "Strategy"
    ],
@@ -7983,7 +7983,7 @@
    "rank": 137,
    "rating": 7.71,
    "weight": 3.33,
-   "usersrated": 24982,
+   "usersrated": 24981,
    "categories": [
     "Strategy"
    ],
@@ -8029,11 +8029,11 @@
      5,
      6
     ],
-    "avg_minutes": 55,
+    "avg_minutes": 54,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 84060
+    "plays": 84064
    },
    "steam": [],
    "vtt": [],
@@ -8047,7 +8047,7 @@
    "rank": 138,
    "rating": 7.72,
    "weight": 2.57,
-   "usersrated": 26929,
+   "usersrated": 26931,
    "categories": [
     "Strategy"
    ],
@@ -8122,7 +8122,7 @@
    "rank": 139,
    "rating": 7.88,
    "weight": 3.86,
-   "usersrated": 12985,
+   "usersrated": 12986,
    "categories": [
     "Strategy"
    ],
@@ -8233,7 +8233,7 @@
    "rank": 141,
    "rating": 7.7,
    "weight": 3.79,
-   "usersrated": 30069,
+   "usersrated": 30072,
    "categories": [
     "Strategy"
    ],
@@ -8278,7 +8278,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 128036
+    "plays": 128045
    },
    "steam": [],
    "vtt": [],
@@ -8292,7 +8292,7 @@
    "rank": 142,
    "rating": 7.7,
    "weight": 3.37,
-   "usersrated": 25448,
+   "usersrated": 25450,
    "categories": [
     "Strategy"
    ],
@@ -8334,7 +8334,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 158775
+    "plays": 158788
    },
    "steam": [],
    "vtt": [],
@@ -8414,9 +8414,9 @@
    "name": "Lorenzo il Magnifico",
    "year": 2016,
    "rank": 144,
-   "rating": 7.82,
+   "rating": 7.81,
    "weight": 3.3,
-   "usersrated": 15846,
+   "usersrated": 15847,
    "categories": [
     "Strategy"
    ],
@@ -8460,7 +8460,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38715
+    "plays": 38738
    },
    "steam": [
     {
@@ -8579,7 +8579,7 @@
    "rank": 147,
    "rating": 7.6,
    "weight": 2.34,
-   "usersrated": 98020,
+   "usersrated": 98039,
    "categories": [
     "Strategy"
    ],
@@ -8687,7 +8687,7 @@
    "rank": 149,
    "rating": 7.73,
    "weight": 2.22,
-   "usersrated": 24186,
+   "usersrated": 24200,
    "categories": [
     "Strategy",
     "Family"
@@ -8733,7 +8733,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5988840
+    "plays": 5995785
    },
    "steam": [],
    "vtt": [],
@@ -8747,7 +8747,7 @@
    "rank": 150,
    "rating": 7.57,
    "weight": 1.6,
-   "usersrated": 75721,
+   "usersrated": 75731,
    "categories": [
     "Family",
     "Abstract"
@@ -8789,7 +8789,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3389014
+    "plays": 3390367
    },
    "steam": [
     {
@@ -8833,7 +8833,7 @@
    "rank": 151,
    "rating": 7.74,
    "weight": 3.63,
-   "usersrated": 19147,
+   "usersrated": 19148,
    "categories": [
     "Strategy"
    ],
@@ -8871,7 +8871,7 @@
    "rank": 152,
    "rating": 8.16,
    "weight": 4.27,
-   "usersrated": 7172,
+   "usersrated": 7176,
    "categories": [
     "Strategy"
    ],
@@ -8913,11 +8913,11 @@
      3,
      4
     ],
-    "avg_minutes": 77,
+    "avg_minutes": 79,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 17855
+    "plays": 18336
    },
    "steam": [
     {
@@ -9025,7 +9025,7 @@
    "rank": 154,
    "rating": 7.72,
    "weight": 3.39,
-   "usersrated": 19112,
+   "usersrated": 19113,
    "categories": [
     "Strategy"
    ],
@@ -9067,7 +9067,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 224416
+    "plays": 224425
    },
    "steam": [],
    "vtt": [],
@@ -9081,7 +9081,7 @@
    "rank": 155,
    "rating": 7.78,
    "weight": 4.26,
-   "usersrated": 19617,
+   "usersrated": 19618,
    "categories": [
     "Strategy",
     "Thematic"
@@ -9150,7 +9150,7 @@
    "rank": 156,
    "rating": 7.75,
    "weight": 3.3,
-   "usersrated": 23735,
+   "usersrated": 23738,
    "categories": [
     "Strategy"
    ],
@@ -9230,7 +9230,7 @@
    "rank": 158,
    "rating": 8.22,
    "weight": 3.75,
-   "usersrated": 7014,
+   "usersrated": 7019,
    "categories": [
     "Strategy"
    ],
@@ -9275,7 +9275,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 6401
+    "plays": 6446
    },
    "steam": [],
    "vtt": [],
@@ -9336,7 +9336,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 294787
+    "plays": 294951
    },
    "steam": [],
    "vtt": [],
@@ -9350,7 +9350,7 @@
    "rank": 160,
    "rating": 7.78,
    "weight": 3.28,
-   "usersrated": 14221,
+   "usersrated": 14224,
    "categories": [
     "Strategy"
    ],
@@ -9386,11 +9386,11 @@
      3,
      4
     ],
-    "avg_minutes": 59,
+    "avg_minutes": 60,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88325
+    "plays": 88347
    },
    "steam": [],
    "vtt": [],
@@ -9604,7 +9604,7 @@
    "rank": 165,
    "rating": 7.75,
    "weight": 2.59,
-   "usersrated": 16463,
+   "usersrated": 16464,
    "categories": [
     "Strategy"
    ],
@@ -9642,7 +9642,7 @@
    "rank": 166,
    "rating": 7.91,
    "weight": 2.56,
-   "usersrated": 11138,
+   "usersrated": 11139,
    "categories": [
     "Strategy"
    ],
@@ -9679,10 +9679,9 @@
    "rank": 167,
    "rating": 7.75,
    "weight": 2.26,
-   "usersrated": 15269,
+   "usersrated": 15277,
    "categories": [
-    "Strategy",
-    "Family"
+    "Strategy"
    ],
    "best_players": [
     4
@@ -9733,7 +9732,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 413868
+    "plays": 414106
    },
    "steam": [],
    "vtt": [],
@@ -9826,7 +9825,7 @@
    "rank": 170,
    "rating": 7.72,
    "weight": 2.9,
-   "usersrated": 16486,
+   "usersrated": 16487,
    "categories": [
     "Strategy"
    ],
@@ -9868,7 +9867,7 @@
    "rank": 171,
    "rating": 8.64,
    "weight": 4.03,
-   "usersrated": 4201,
+   "usersrated": 4202,
    "categories": [
     "Strategy",
     "Thematic"
@@ -9908,7 +9907,7 @@
    "rank": 172,
    "rating": 7.7,
    "weight": 2.61,
-   "usersrated": 19049,
+   "usersrated": 19050,
    "categories": [
     "Strategy"
    ],
@@ -9949,11 +9948,11 @@
      3,
      4
     ],
-    "avg_minutes": 48,
+    "avg_minutes": 47,
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 2244
+    "plays": 2258
    },
    "steam": [
     {
@@ -10000,7 +9999,7 @@
    "rank": 173,
    "rating": 8.02,
    "weight": 3.03,
-   "usersrated": 8335,
+   "usersrated": 8344,
    "categories": [
     "Strategy"
    ],
@@ -10044,7 +10043,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 91559
+    "plays": 91750
    },
    "steam": [],
    "vtt": [],
@@ -10058,7 +10057,7 @@
    "rank": 174,
    "rating": 7.82,
    "weight": 2.18,
-   "usersrated": 13423,
+   "usersrated": 13427,
    "categories": [
     "Strategy"
    ],
@@ -10165,11 +10164,11 @@
      5,
      6
     ],
-    "avg_minutes": 26,
+    "avg_minutes": 25,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 173484
+    "plays": 173540
    },
    "steam": [],
    "vtt": [],
@@ -10183,7 +10182,7 @@
    "rank": 176,
    "rating": 7.51,
    "weight": 2.39,
-   "usersrated": 137255,
+   "usersrated": 137266,
    "categories": [
     "Strategy",
     "Family"
@@ -10226,11 +10225,11 @@
      3,
      4
     ],
-    "avg_minutes": 16,
+    "avg_minutes": 17,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1619080
+    "plays": 1619909
    },
    "steam": [],
    "vtt": [],
@@ -10244,7 +10243,7 @@
    "rank": 177,
    "rating": 7.58,
    "weight": 2.34,
-   "usersrated": 27352,
+   "usersrated": 27356,
    "categories": [
     "Strategy"
    ],
@@ -10282,7 +10281,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 600873
+    "plays": 600956
    },
    "steam": [],
    "vtt": [],
@@ -10335,7 +10334,7 @@
    "rank": 179,
    "rating": 8.4,
    "weight": 4.44,
-   "usersrated": 5023,
+   "usersrated": 5028,
    "categories": [
     "Strategy"
    ],
@@ -10375,7 +10374,7 @@
    "rank": 180,
    "rating": 7.56,
    "weight": 2.79,
-   "usersrated": 33971,
+   "usersrated": 33975,
    "categories": [
     "Strategy"
    ],
@@ -10425,7 +10424,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1093341
+    "plays": 1093489
    },
    "steam": [
     {
@@ -10468,7 +10467,7 @@
    "rank": 181,
    "rating": 7.55,
    "weight": 1.91,
-   "usersrated": 48710,
+   "usersrated": 48713,
    "categories": [
     "Strategy"
    ],
@@ -10530,97 +10529,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 14996,
-   "name": "Ticket to Ride: Europe",
-   "year": 2005,
-   "rank": 182,
-   "rating": 7.52,
-   "weight": 1.91,
-   "usersrated": 87397,
-   "categories": [
-    "Family"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 1214,
-   "rec_players": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Build train routes across Europe in this sequel to the hit family board game.",
-   "digital": [
-    "Board Game Arena"
-   ],
-   "image": "https://cf.geekdo-images.com/EQJZDO1Jq8KL-HxmWLwL-Q__square200/img/57UisWMU6B8z4rB2WWWycIyJ00U=/200x200/filters:strip_icc()/pic9580918.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Trains"
-   ],
-   "bga": {
-    "slug": "tickettorideeurope",
-    "name": "Ticket to Ride: Europe",
-    "url": "https://boardgamearena.com/gamepanel?game=tickettorideeurope",
-    "premium": true,
-    "status": "public",
-    "players": [
-     2,
-     3,
-     4,
-     5
-    ],
-    "avg_minutes": 11,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 3524749
-   },
-   "steam": [
-    {
-     "appid": 2477010,
-     "name": "Ticket to Ride®",
-     "dlc": false,
-     "url": "https://store.steampowered.com/app/2477010/",
-     "confidence": 0.85,
-     "is_free": false,
-     "price": 5.09,
-     "price_initial": 16.99,
-     "discount": 70,
-     "currency": "AUD",
-     "mp": [
-      "crossplay",
-      "local_pvp",
-      "online_pvp"
-     ],
-     "developers": [
-      "Marmalade Game Studio Ltd"
-     ],
-     "publishers": [
-      "Marmalade Game Studio Ltd"
-     ],
-     "release": "14 Nov, 2023",
-     "coming_soon": false,
-     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477010/6cc7b815fca64fb4b05f308db6bc6144526ae340/header_alt_assets_13.jpg?t=1797421444",
-     "reviews": null
-    }
-   ],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 161970,
    "name": "Alchemists",
    "year": 2014,
-   "rank": 183,
+   "rank": 182,
    "rating": 7.64,
    "weight": 3.92,
-   "usersrated": 24819,
+   "usersrated": 24822,
    "categories": [
     "Strategy"
    ],
@@ -10664,9 +10579,93 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11593
+    "plays": 11614
    },
    "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 14996,
+   "name": "Ticket to Ride: Europe",
+   "year": 2005,
+   "rank": 183,
+   "rating": 7.52,
+   "weight": 1.91,
+   "usersrated": 87407,
+   "categories": [
+    "Family"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 1214,
+   "rec_players": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Build train routes across Europe in this sequel to the hit family board game.",
+   "digital": [
+    "Board Game Arena"
+   ],
+   "image": "https://cf.geekdo-images.com/EQJZDO1Jq8KL-HxmWLwL-Q__square200/img/57UisWMU6B8z4rB2WWWycIyJ00U=/200x200/filters:strip_icc()/pic9580918.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Trains"
+   ],
+   "bga": {
+    "slug": "tickettorideeurope",
+    "name": "Ticket to Ride: Europe",
+    "url": "https://boardgamearena.com/gamepanel?game=tickettorideeurope",
+    "premium": true,
+    "status": "public",
+    "players": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "avg_minutes": 11,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 3527686
+   },
+   "steam": [
+    {
+     "appid": 2477010,
+     "name": "Ticket to Ride®",
+     "dlc": false,
+     "url": "https://store.steampowered.com/app/2477010/",
+     "confidence": 0.85,
+     "is_free": false,
+     "price": 5.09,
+     "price_initial": 16.99,
+     "discount": 70,
+     "currency": "AUD",
+     "mp": [
+      "crossplay",
+      "local_pvp",
+      "online_pvp"
+     ],
+     "developers": [
+      "Marmalade Game Studio Ltd"
+     ],
+     "publishers": [
+      "Marmalade Game Studio Ltd"
+     ],
+     "release": "14 Nov, 2023",
+     "coming_soon": false,
+     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477010/6cc7b815fca64fb4b05f308db6bc6144526ae340/header_alt_assets_13.jpg?t=1797421444",
+     "reviews": null
+    }
+   ],
    "vtt": [],
    "note": null,
    "steam_delisted": false
@@ -10720,7 +10719,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 590944
+    "plays": 591251
    },
    "steam": [],
    "vtt": [],
@@ -10734,7 +10733,7 @@
    "rank": 185,
    "rating": 7.6,
    "weight": 2.13,
-   "usersrated": 31506,
+   "usersrated": 31508,
    "categories": [
     "Family"
    ],
@@ -10780,7 +10779,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 169206
+    "plays": 169300
    },
    "steam": [],
    "vtt": [],
@@ -10794,7 +10793,7 @@
    "rank": 186,
    "rating": 7.62,
    "weight": 2.32,
-   "usersrated": 24130,
+   "usersrated": 24133,
    "categories": [
     "Strategy"
    ],
@@ -10838,11 +10837,11 @@
      4,
      5
     ],
-    "avg_minutes": 14,
+    "avg_minutes": 13,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4494882
+    "plays": 4497367
    },
    "steam": [],
    "vtt": [],
@@ -10891,7 +10890,7 @@
    "rank": 188,
    "rating": 7.54,
    "weight": 1.89,
-   "usersrated": 37530,
+   "usersrated": 37539,
    "categories": [
     "Family"
    ],
@@ -10952,7 +10951,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1826354
+    "plays": 1827703
    },
    "steam": [
     {
@@ -11108,7 +11107,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 60166
+    "plays": 60388
    },
    "steam": [],
    "vtt": [],
@@ -11122,7 +11121,7 @@
    "rank": 191,
    "rating": 7.6,
    "weight": 2.66,
-   "usersrated": 26450,
+   "usersrated": 26451,
    "categories": [
     "Strategy"
    ],
@@ -11164,7 +11163,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1357740
+    "plays": 1358055
    },
    "steam": [],
    "vtt": [],
@@ -11175,10 +11174,10 @@
    "bgg_id": 34635,
    "name": "Stone Age",
    "year": 2008,
-   "rank": 192,
+   "rank": 193,
    "rating": 7.51,
    "weight": 2.45,
-   "usersrated": 56583,
+   "usersrated": 56584,
    "categories": [
     "Strategy",
     "Family"
@@ -11226,7 +11225,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 6043927
+    "plays": 6045194
    },
    "steam": [
     {
@@ -11311,7 +11310,7 @@
    "rank": 194,
    "rating": 7.81,
    "weight": 2.27,
-   "usersrated": 13059,
+   "usersrated": 13065,
    "categories": [
     "Strategy",
     "Family"
@@ -11357,7 +11356,7 @@
    "rank": 195,
    "rating": 7.67,
    "weight": 1.74,
-   "usersrated": 17774,
+   "usersrated": 17788,
    "categories": [
     "Family"
    ],
@@ -11403,7 +11402,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2745775
+    "plays": 2748706
    },
    "steam": [],
    "vtt": [],
@@ -11417,7 +11416,7 @@
    "rank": 196,
    "rating": 7.7,
    "weight": 2.3,
-   "usersrated": 14858,
+   "usersrated": 14859,
    "categories": [
     "Strategy"
    ],
@@ -11457,7 +11456,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 28191
+    "plays": 28212
    },
    "steam": [],
    "vtt": [],
@@ -11471,7 +11470,7 @@
    "rank": 197,
    "rating": 8.23,
    "weight": 4.45,
-   "usersrated": 5981,
+   "usersrated": 5983,
    "categories": [
     "Strategy",
     "Thematic"
@@ -11510,37 +11509,35 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 328871,
-   "name": "Terraforming Mars: Ares Expedition",
-   "year": 2021,
+   "bgg_id": 364011,
+   "name": "Great Western Trail: Argentina",
+   "year": 2022,
    "rank": 198,
-   "rating": 7.63,
-   "weight": 2.93,
-   "usersrated": 21814,
+   "rating": 8.18,
+   "weight": 3.91,
+   "usersrated": 5867,
    "categories": [
     "Strategy"
    ],
    "best_players": [
     3
    ],
-   "player_votes": 412,
+   "player_votes": 134,
    "rec_players": [
     1,
     2,
     3,
     4
    ],
-   "blurb": "Return to Mars and terraform it once again, this time using only cards.",
+   "blurb": "Travel the beautiful plains of the Pampas with your cattle.",
    "digital": [],
-   "image": "https://cf.geekdo-images.com/eT_Atcy_vRJvuUMgYakNrQ__square200/img/gshLljyujr02hwulHyYht5rw074=/200x200/filters:strip_icc()/pic6260098.jpg",
+   "image": "https://cf.geekdo-images.com/qPNWng17gy-ghltZfNcBwA__square200/img/s622yDeC9kprYRqzZnddZFfKIc4=/200x200/filters:strip_icc()/pic6893215.png",
    "maxplayers": 4,
-   "maxplaytime": 60,
+   "maxplaytime": 150,
    "minplayers": 1,
-   "minplaytime": 45,
+   "minplaytime": 75,
    "themes": [
-    "Card Game",
-    "Science Fiction",
-    "Space Exploration"
+    "Animals"
    ],
    "bga": null,
    "steam": [],
@@ -11555,7 +11552,7 @@
    "rank": 199,
    "rating": 7.53,
    "weight": 2.58,
-   "usersrated": 34210,
+   "usersrated": 34218,
    "categories": [
     "Strategy"
    ],
@@ -11620,35 +11617,37 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 364011,
-   "name": "Great Western Trail: Argentina",
-   "year": 2022,
+   "bgg_id": 328871,
+   "name": "Terraforming Mars: Ares Expedition",
+   "year": 2021,
    "rank": 200,
-   "rating": 8.18,
-   "weight": 3.91,
-   "usersrated": 5862,
+   "rating": 7.63,
+   "weight": 2.93,
+   "usersrated": 21819,
    "categories": [
     "Strategy"
    ],
    "best_players": [
     3
    ],
-   "player_votes": 134,
+   "player_votes": 412,
    "rec_players": [
     1,
     2,
     3,
     4
    ],
-   "blurb": "Travel the beautiful plains of the Pampas with your cattle.",
+   "blurb": "Return to Mars and terraform it once again, this time using only cards.",
    "digital": [],
-   "image": "https://cf.geekdo-images.com/qPNWng17gy-ghltZfNcBwA__square200/img/s622yDeC9kprYRqzZnddZFfKIc4=/200x200/filters:strip_icc()/pic6893215.png",
+   "image": "https://cf.geekdo-images.com/eT_Atcy_vRJvuUMgYakNrQ__square200/img/gshLljyujr02hwulHyYht5rw074=/200x200/filters:strip_icc()/pic6260098.jpg",
    "maxplayers": 4,
-   "maxplaytime": 150,
+   "maxplaytime": 60,
    "minplayers": 1,
-   "minplaytime": 75,
+   "minplaytime": 45,
    "themes": [
-    "Animals"
+    "Card Game",
+    "Science Fiction",
+    "Space Exploration"
    ],
    "bga": null,
    "steam": [],
@@ -11663,7 +11662,7 @@
    "rank": 201,
    "rating": 7.91,
    "weight": 1.97,
-   "usersrated": 10052,
+   "usersrated": 10053,
    "categories": [
     "Strategy"
    ],
@@ -11772,8 +11771,48 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 51371
+    "plays": 51396
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 296151,
+   "name": "Viscounts of the West Kingdom",
+   "year": 2020,
+   "rank": 203,
+   "rating": 7.79,
+   "weight": 3.46,
+   "usersrated": 11919,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 281,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Travel the Kingdom seeking upgrades in an attempt to bring poverty or prosperity.",
+   "digital": [
+    "TableTop Simulator Mod (TTS)",
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/kMgSC_kRlJWt3KLj5y0BxQ__square200/img/xbwxvuD7ICQFij1X4NzAck8z1l8=/200x200/filters:strip_icc()/pic5230695.png",
+   "maxplayers": 4,
+   "maxplaytime": 90,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Medieval"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -11821,53 +11860,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 296151,
-   "name": "Viscounts of the West Kingdom",
-   "year": 2020,
-   "rank": 204,
-   "rating": 7.79,
-   "weight": 3.46,
-   "usersrated": 11916,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 281,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Travel the Kingdom seeking upgrades in an attempt to bring poverty or prosperity.",
-   "digital": [
-    "TableTop Simulator Mod (TTS)",
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/kMgSC_kRlJWt3KLj5y0BxQ__square200/img/xbwxvuD7ICQFij1X4NzAck8z1l8=/200x200/filters:strip_icc()/pic5230695.png",
-   "maxplayers": 4,
-   "maxplaytime": 90,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Medieval"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 54043,
    "name": "Jaipur",
    "year": 2009,
    "rank": 205,
    "rating": 7.48,
    "weight": 1.46,
-   "usersrated": 59583,
+   "usersrated": 59587,
    "categories": [
     "Family"
    ],
@@ -11907,7 +11906,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 3028771
+    "plays": 3029253
    },
    "steam": [],
    "vtt": [],
@@ -11921,7 +11920,7 @@
    "rank": 206,
    "rating": 7.85,
    "weight": 3.21,
-   "usersrated": 11341,
+   "usersrated": 11343,
    "categories": [
     "Strategy",
     "Thematic"
@@ -11973,7 +11972,7 @@
    "rank": 207,
    "rating": 7.81,
    "weight": 2.04,
-   "usersrated": 11856,
+   "usersrated": 11861,
    "categories": [
     "Strategy"
    ],
@@ -12010,7 +12009,7 @@
    "rank": 208,
    "rating": 7.55,
    "weight": 1.85,
-   "usersrated": 28771,
+   "usersrated": 28777,
    "categories": [
     "Family"
    ],
@@ -12077,7 +12076,7 @@
    "rank": 209,
    "rating": 7.91,
    "weight": 3.37,
-   "usersrated": 8598,
+   "usersrated": 8599,
    "categories": [
     "Strategy"
    ],
@@ -12120,7 +12119,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 134256
+    "plays": 134277
    },
    "steam": [],
    "vtt": [],
@@ -12297,7 +12296,7 @@
    "rank": 214,
    "rating": 7.6,
    "weight": 2.37,
-   "usersrated": 25951,
+   "usersrated": 25955,
    "categories": [
     "Strategy",
     "Family"
@@ -12347,7 +12346,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 359811
+    "plays": 359982
    },
    "steam": [
     {
@@ -12395,7 +12394,7 @@
    "rank": 215,
    "rating": 7.84,
    "weight": 2.86,
-   "usersrated": 10526,
+   "usersrated": 10527,
    "categories": [
     "Strategy"
    ],
@@ -12436,7 +12435,7 @@
    "rank": 216,
    "rating": 7.91,
    "weight": 3.98,
-   "usersrated": 11266,
+   "usersrated": 11268,
    "categories": [
     "Strategy",
     "Thematic"
@@ -12478,7 +12477,7 @@
    "rank": 217,
    "rating": 7.61,
    "weight": 2.91,
-   "usersrated": 22490,
+   "usersrated": 22498,
    "categories": [
     "Strategy"
    ],
@@ -12527,7 +12526,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 447986
+    "plays": 448232
    },
    "steam": [],
    "vtt": [],
@@ -12593,7 +12592,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 321608
+    "plays": 321882
    },
    "steam": [],
    "vtt": [],
@@ -12607,7 +12606,7 @@
    "rank": 219,
    "rating": 7.5,
    "weight": 1.85,
-   "usersrated": 35569,
+   "usersrated": 35572,
    "categories": [
     "Family"
    ],
@@ -12664,7 +12663,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3130247
+    "plays": 3131138
    },
    "steam": [],
    "vtt": [],
@@ -12678,7 +12677,7 @@
    "rank": 220,
    "rating": 7.73,
    "weight": 2.27,
-   "usersrated": 15065,
+   "usersrated": 15071,
    "categories": [
     "Strategy"
    ],
@@ -12797,7 +12796,7 @@
    "rank": 223,
    "rating": 7.7,
    "weight": 2.25,
-   "usersrated": 14444,
+   "usersrated": 14449,
    "categories": [
     "Strategy",
     "Family"
@@ -12840,7 +12839,7 @@
    "rank": 224,
    "rating": 7.53,
    "weight": 2.27,
-   "usersrated": 26117,
+   "usersrated": 26118,
    "categories": [
     "Strategy"
    ],
@@ -12878,7 +12877,7 @@
    "rank": 225,
    "rating": 7.66,
    "weight": 3.19,
-   "usersrated": 16277,
+   "usersrated": 16278,
    "categories": [
     "Strategy",
     "Thematic"
@@ -13024,7 +13023,7 @@
    "rank": 228,
    "rating": 7.65,
    "weight": 2.82,
-   "usersrated": 16210,
+   "usersrated": 16216,
    "categories": [
     "Strategy"
    ],
@@ -13094,7 +13093,7 @@
    "rank": 229,
    "rating": 7.47,
    "weight": 1.92,
-   "usersrated": 49465,
+   "usersrated": 49473,
    "categories": [
     "Family",
     "Abstract"
@@ -13244,7 +13243,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 796707
+    "plays": 797067
    },
    "steam": [],
    "vtt": [],
@@ -13258,7 +13257,7 @@
    "rank": 232,
    "rating": 7.54,
    "weight": 2.14,
-   "usersrated": 24442,
+   "usersrated": 24446,
    "categories": [
     "Family"
    ],
@@ -13304,7 +13303,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4244999
+    "plays": 4247264
    },
    "steam": [],
    "vtt": [],
@@ -13318,7 +13317,7 @@
    "rank": 233,
    "rating": 8.26,
    "weight": 3.75,
-   "usersrated": 5320,
+   "usersrated": 5321,
    "categories": [
     "Strategy"
    ],
@@ -13400,7 +13399,7 @@
    "rank": 235,
    "rating": 7.5,
    "weight": 2.58,
-   "usersrated": 35408,
+   "usersrated": 35411,
    "categories": [
     "Strategy",
     "Thematic"
@@ -13510,7 +13509,7 @@
    "rank": 237,
    "rating": 7.84,
    "weight": 1.5,
-   "usersrated": 9282,
+   "usersrated": 9295,
    "categories": [
     "Family"
    ],
@@ -13546,7 +13545,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1602148
+    "plays": 1604485
    },
    "steam": [],
    "vtt": [],
@@ -13560,7 +13559,7 @@
    "rank": 238,
    "rating": 7.5,
    "weight": 2.64,
-   "usersrated": 28321,
+   "usersrated": 28322,
    "categories": [
     "Strategy"
    ],
@@ -13604,7 +13603,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 88628
+    "plays": 88696
    },
    "steam": [],
    "vtt": [],
@@ -13618,7 +13617,7 @@
    "rank": 239,
    "rating": 7.64,
    "weight": 2.66,
-   "usersrated": 16872,
+   "usersrated": 16875,
    "categories": [
     "Strategy",
     "Thematic"
@@ -13661,7 +13660,7 @@
    "rank": 240,
    "rating": 7.42,
    "weight": 1.88,
-   "usersrated": 142889,
+   "usersrated": 142908,
    "categories": [
     "Family"
    ],
@@ -13709,7 +13708,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 16126414
+    "plays": 16132483
    },
    "steam": [
     {
@@ -13847,11 +13846,11 @@
     "players": [
      2
     ],
-    "avg_minutes": 30,
+    "avg_minutes": 31,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 95118
+    "plays": 95139
    },
    "steam": [],
    "vtt": [],
@@ -13865,7 +13864,7 @@
    "rank": 243,
    "rating": 7.53,
    "weight": 3.74,
-   "usersrated": 37488,
+   "usersrated": 37491,
    "categories": [
     "Strategy"
    ],
@@ -13936,7 +13935,7 @@
    "rank": 244,
    "rating": 7.62,
    "weight": 1.97,
-   "usersrated": 15378,
+   "usersrated": 15380,
    "categories": [
     "Family"
    ],
@@ -13999,7 +13998,7 @@
    "rank": 245,
    "rating": 7.42,
    "weight": 1.77,
-   "usersrated": 92641,
+   "usersrated": 92655,
    "categories": [
     "Family"
    ],
@@ -14043,7 +14042,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 11532758
+    "plays": 11538811
    },
    "steam": [
     {
@@ -14129,11 +14128,11 @@
      5,
      6
     ],
-    "avg_minutes": 74,
+    "avg_minutes": 76,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 38037
+    "plays": 38047
    },
    "steam": [],
    "vtt": [],
@@ -14181,13 +14180,55 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 70149,
+   "name": "Ora et Labora",
+   "year": 2011,
+   "rank": 248,
+   "rating": 7.68,
+   "weight": 3.88,
+   "usersrated": 11752,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 242,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Manage workers and resources to build up the land around your medieval monastery.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/MLvyN4VJ3QNXBKxli8XLiA__square200/img/l68YyKYC2kXGXgiV40ezK1F23jk=/200x200/filters:strip_icc()/pic5089618.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 180,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "City Building",
+    "Economic",
+    "Industry / Manufacturing",
+    "Medieval",
+    "Religious",
+    "Territory Building"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 454103,
    "name": "Magical Athlete",
    "year": 2025,
-   "rank": 248,
+   "rank": 249,
    "rating": 7.72,
-   "weight": 1.17,
-   "usersrated": 12689,
+   "weight": 1.18,
+   "usersrated": 12743,
    "categories": [
     "Family",
     "Party"
@@ -14224,55 +14265,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 70149,
-   "name": "Ora et Labora",
-   "year": 2011,
-   "rank": 249,
-   "rating": 7.68,
-   "weight": 3.88,
-   "usersrated": 11751,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 242,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Manage workers and resources to build up the land around your medieval monastery.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/MLvyN4VJ3QNXBKxli8XLiA__square200/img/l68YyKYC2kXGXgiV40ezK1F23jk=/200x200/filters:strip_icc()/pic5089618.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 180,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "City Building",
-    "Economic",
-    "Industry / Manufacturing",
-    "Medieval",
-    "Religious",
-    "Territory Building"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 287954,
    "name": "Azul: Summer Pavilion",
    "year": 2019,
    "rank": 250,
    "rating": 7.55,
    "weight": 2.08,
-   "usersrated": 20066,
+   "usersrated": 20067,
    "categories": [
     "Family",
     "Abstract"
@@ -14315,7 +14314,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 604461
+    "plays": 604869
    },
    "steam": [],
    "vtt": [],
@@ -14329,7 +14328,7 @@
    "rank": 251,
    "rating": 7.51,
    "weight": 1.5,
-   "usersrated": 25621,
+   "usersrated": 25630,
    "categories": [
     "Family"
    ],
@@ -14370,7 +14369,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 4626341
+    "plays": 4629421
    },
    "steam": [],
    "vtt": [],
@@ -14424,8 +14423,8 @@
    "year": 2019,
    "rank": 253,
    "rating": 7.57,
-   "weight": 2.68,
-   "usersrated": 17655,
+   "weight": 2.69,
+   "usersrated": 17658,
    "categories": [
     "Strategy",
     "Family"
@@ -14468,7 +14467,7 @@
    "rank": 254,
    "rating": 7.53,
    "weight": 1.95,
-   "usersrated": 20698,
+   "usersrated": 20709,
    "categories": [
     "Family"
    ],
@@ -14517,7 +14516,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 3565996
+    "plays": 3569895
    },
    "steam": [
     {
@@ -14555,7 +14554,7 @@
    "rank": 255,
    "rating": 7.48,
    "weight": 3.06,
-   "usersrated": 24676,
+   "usersrated": 24677,
    "categories": [
     "Strategy"
    ],
@@ -14595,7 +14594,7 @@
    "rank": 256,
    "rating": 7.57,
    "weight": 2.34,
-   "usersrated": 17181,
+   "usersrated": 17182,
    "categories": [
     "Strategy"
    ],
@@ -14635,7 +14634,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 338472
+    "plays": 338653
    },
    "steam": [
     {
@@ -14703,7 +14702,7 @@
    "rank": 257,
    "rating": 7.45,
    "weight": 2.75,
-   "usersrated": 26782,
+   "usersrated": 26783,
    "categories": [
     "Strategy"
    ],
@@ -14787,7 +14786,7 @@
    "rank": 259,
    "rating": 7.71,
    "weight": 3.14,
-   "usersrated": 12051,
+   "usersrated": 12054,
    "categories": [
     "Strategy"
    ],
@@ -14829,7 +14828,7 @@
    "rank": 260,
    "rating": 7.55,
    "weight": 2.12,
-   "usersrated": 16760,
+   "usersrated": 16761,
    "categories": [
     "Strategy",
     "Family"
@@ -14875,7 +14874,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 322301
+    "plays": 322361
    },
    "steam": [],
    "vtt": [],
@@ -14926,7 +14925,7 @@
    "rank": 262,
    "rating": 7.62,
    "weight": 1.05,
-   "usersrated": 12709,
+   "usersrated": 12712,
    "categories": [
     "Family",
     "Party"
@@ -15001,7 +15000,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 36844
+    "plays": 36865
    },
    "steam": [],
    "vtt": [],
@@ -15015,7 +15014,7 @@
    "rank": 264,
    "rating": 7.38,
    "weight": 1.82,
-   "usersrated": 100361,
+   "usersrated": 100370,
    "categories": [
     "Family"
    ],
@@ -15060,7 +15059,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18668463
+    "plays": 18678484
    },
    "steam": [
     {
@@ -15102,7 +15101,7 @@
    "rank": 265,
    "rating": 8.02,
    "weight": 2.87,
-   "usersrated": 6021,
+   "usersrated": 6023,
    "categories": [
     "Strategy"
    ],
@@ -15208,7 +15207,7 @@
    "rank": 267,
    "rating": 8.47,
    "weight": 3.61,
-   "usersrated": 3795,
+   "usersrated": 3804,
    "categories": [
     "Strategy"
    ],
@@ -15286,7 +15285,7 @@
    "rank": 269,
    "rating": 7.76,
    "weight": 1.98,
-   "usersrated": 8987,
+   "usersrated": 9001,
    "categories": [
     "Strategy",
     "Family"
@@ -15327,7 +15326,7 @@
    "rank": 270,
    "rating": 7.53,
    "weight": 1.51,
-   "usersrated": 18979,
+   "usersrated": 18982,
    "categories": [
     "Family",
     "Party"
@@ -15371,7 +15370,7 @@
    "rank": 271,
    "rating": 7.59,
    "weight": 3.24,
-   "usersrated": 13198,
+   "usersrated": 13199,
    "categories": [
     "Strategy"
    ],
@@ -15456,7 +15455,7 @@
    "rank": 273,
    "rating": 7.77,
    "weight": 1.87,
-   "usersrated": 8951,
+   "usersrated": 8950,
    "categories": [
     "Strategy"
    ],
@@ -15521,7 +15520,7 @@
    "rank": 274,
    "rating": 7.58,
    "weight": 2.4,
-   "usersrated": 14496,
+   "usersrated": 14497,
    "categories": [
     "Strategy"
    ],
@@ -15554,9 +15553,9 @@
    "name": "Fantasy Realms",
    "year": 2017,
    "rank": 275,
-   "rating": 7.5,
-   "weight": 1.82,
-   "usersrated": 19037,
+   "rating": 7.49,
+   "weight": 1.83,
+   "usersrated": 19041,
    "categories": [
     "Family"
    ],
@@ -15595,7 +15594,7 @@
    "rank": 276,
    "rating": 7.74,
    "weight": 3.02,
-   "usersrated": 9625,
+   "usersrated": 9626,
    "categories": [
     "Strategy"
    ],
@@ -15642,7 +15641,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 213965
+    "plays": 214058
    },
    "steam": [],
    "vtt": [],
@@ -15698,7 +15697,7 @@
    "rank": 278,
    "rating": 7.56,
    "weight": 1.99,
-   "usersrated": 13882,
+   "usersrated": 13886,
    "categories": [
     "Strategy",
     "Family"
@@ -15739,7 +15738,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 69705
+    "plays": 69727
    },
    "steam": [],
    "vtt": [],
@@ -15753,7 +15752,7 @@
    "rank": 279,
    "rating": 7.59,
    "weight": 3.54,
-   "usersrated": 12754,
+   "usersrated": 12756,
    "categories": [
     "Strategy"
    ],
@@ -15836,7 +15835,7 @@
    "rank": 281,
    "rating": 7.47,
    "weight": 2.2,
-   "usersrated": 24424,
+   "usersrated": 24434,
    "categories": [
     "Family",
     "Abstract"
@@ -15910,7 +15909,7 @@
    "rank": 282,
    "rating": 7.85,
    "weight": 3.39,
-   "usersrated": 7356,
+   "usersrated": 7358,
    "categories": [
     "Strategy"
    ],
@@ -15949,7 +15948,7 @@
    "rank": 283,
    "rating": 7.58,
    "weight": 1.72,
-   "usersrated": 14559,
+   "usersrated": 14560,
    "categories": [
     "Strategy",
     "Family"
@@ -15990,7 +15989,7 @@
    "rank": 284,
    "rating": 7.4,
    "weight": 1.36,
-   "usersrated": 27543,
+   "usersrated": 27544,
    "categories": [
     "Family",
     "Party"
@@ -16059,7 +16058,7 @@
    "rank": 285,
    "rating": 7.58,
    "weight": 3.57,
-   "usersrated": 12134,
+   "usersrated": 12135,
    "categories": [
     "Strategy"
    ],
@@ -16099,11 +16098,11 @@
      3,
      4
     ],
-    "avg_minutes": 35,
+    "avg_minutes": 34,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 234729
+    "plays": 234768
    },
    "steam": [],
    "vtt": [],
@@ -16115,9 +16114,9 @@
    "name": "Skull King",
    "year": 2013,
    "rank": 286,
-   "rating": 7.53,
+   "rating": 7.52,
    "weight": 1.73,
-   "usersrated": 16901,
+   "usersrated": 16906,
    "categories": [
     "Family"
    ],
@@ -16167,7 +16166,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 478625
+    "plays": 479375
    },
    "steam": [],
    "vtt": [],
@@ -16179,9 +16178,9 @@
    "name": "Samurai",
    "year": 1998,
    "rank": 287,
-   "rating": 7.48,
+   "rating": 7.49,
    "weight": 2.44,
-   "usersrated": 17392,
+   "usersrated": 17393,
    "categories": [
     "Strategy"
    ],
@@ -16218,7 +16217,7 @@
    "rank": 288,
    "rating": 7.86,
    "weight": 4.03,
-   "usersrated": 7460,
+   "usersrated": 7466,
    "categories": [
     "Strategy"
    ],
@@ -16291,50 +16290,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 21050,
-   "name": "Combat Commander: Europe",
-   "year": 2006,
-   "rank": 290,
-   "rating": 7.95,
-   "weight": 3.27,
-   "usersrated": 6195,
-   "categories": [
-    "Wargames"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 169,
-   "rec_players": [
-    2
-   ],
-   "blurb": "Recreate the European theater of World War II in this acclaimed card-driven wargame.",
-   "digital": [
-    "VASSAL"
-   ],
-   "image": "https://cf.geekdo-images.com/uKaL10FK-u9wfYyK6MQaNg__square200/img/LzgVa92xXzUBt7qX-RdZOwsA9qY=/200x200/filters:strip_icc()/pic992459.jpg",
-   "maxplayers": 2,
-   "maxplaytime": 180,
-   "minplayers": 2,
-   "minplaytime": 60,
-   "themes": [
-    "Wargame",
-    "World War II"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 19777,
    "name": "Indonesia",
    "year": 2005,
-   "rank": 291,
+   "rank": 290,
    "rating": 7.95,
    "weight": 3.97,
-   "usersrated": 5607,
+   "usersrated": 5610,
    "categories": [
     "Strategy"
    ],
@@ -16376,13 +16338,50 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 21050,
+   "name": "Combat Commander: Europe",
+   "year": 2006,
+   "rank": 290,
+   "rating": 7.95,
+   "weight": 3.27,
+   "usersrated": 6195,
+   "categories": [
+    "Wargames"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 169,
+   "rec_players": [
+    2
+   ],
+   "blurb": "Recreate the European theater of World War II in this acclaimed card-driven wargame.",
+   "digital": [
+    "VASSAL"
+   ],
+   "image": "https://cf.geekdo-images.com/uKaL10FK-u9wfYyK6MQaNg__square200/img/LzgVa92xXzUBt7qX-RdZOwsA9qY=/200x200/filters:strip_icc()/pic992459.jpg",
+   "maxplayers": 2,
+   "maxplaytime": 180,
+   "minplayers": 2,
+   "minplaytime": 60,
+   "themes": [
+    "Wargame",
+    "World War II"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 158600,
    "name": "Hanamikoji",
    "year": 2013,
    "rank": 292,
    "rating": 7.44,
    "weight": 1.67,
-   "usersrated": 22004,
+   "usersrated": 22009,
    "categories": [
     "Family"
    ],
@@ -16419,7 +16418,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 228748
+    "plays": 228877
    },
    "steam": [],
    "vtt": [],
@@ -16471,7 +16470,7 @@
    "bgg_id": 221194,
    "name": "Dinosaur Island",
    "year": 2017,
-   "rank": 294,
+   "rank": 295,
    "rating": 7.52,
    "weight": 3.05,
    "usersrated": 17377,
@@ -16587,7 +16586,7 @@
    "rank": 297,
    "rating": 7.37,
    "weight": 1.33,
-   "usersrated": 41389,
+   "usersrated": 41392,
    "categories": [
     "Family"
    ],
@@ -16637,7 +16636,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 396910
+    "plays": 397060
    },
    "steam": [
     {
@@ -16771,7 +16770,7 @@
    "rank": 300,
    "rating": 7.38,
    "weight": 2.26,
-   "usersrated": 27668,
+   "usersrated": 27670,
    "categories": [
     "Strategy",
     "Family"
@@ -16918,59 +16917,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 156129,
-   "name": "Deception: Murder in Hong Kong",
-   "year": 2014,
-   "rank": 303,
-   "rating": 7.41,
-   "weight": 1.6,
-   "usersrated": 25717,
-   "categories": [
-    "Party"
-   ],
-   "best_players": [
-    6,
-    7,
-    8
-   ],
-   "player_votes": 325,
-   "rec_players": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "blurb": "Interpret forensic evidence to solve a murder. Beware, the murderer may be among you!",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/1COY3oeK9aN2_XNimKaNww__square200/img/SCK4YkeazQhC-_B2k7xFCZ0stPw=/200x200/filters:strip_icc()/pic3033330.jpg",
-   "maxplayers": 12,
-   "maxplaytime": 20,
-   "minplayers": 4,
-   "minplaytime": 20,
-   "themes": [
-    "Bluffing",
-    "Deduction",
-    "Murder / Mystery",
-    "Party Game"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 270633,
    "name": "Aeon's End: The New Age",
    "year": 2019,
-   "rank": 304,
+   "rank": 303,
    "rating": 8.46,
    "weight": 2.96,
-   "usersrated": 3591,
+   "usersrated": 3592,
    "categories": [
     "Strategy"
    ],
@@ -17030,24 +16983,23 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 156546,
-   "name": "Monikers",
-   "year": 2015,
-   "rank": 305,
-   "rating": 7.75,
-   "weight": 1.09,
-   "usersrated": 8131,
+   "bgg_id": 156129,
+   "name": "Deception: Murder in Hong Kong",
+   "year": 2014,
+   "rank": 303,
+   "rating": 7.41,
+   "weight": 1.6,
+   "usersrated": 25717,
    "categories": [
     "Party"
    ],
    "best_players": [
     6,
-    8,
-    10
+    7,
+    8
    ],
-   "player_votes": 54,
+   "player_votes": 325,
    "rec_players": [
-    4,
     5,
     6,
     7,
@@ -17057,19 +17009,18 @@
     11,
     12
    ],
-   "blurb": "Get your friends to guess the name on the card with different rule each round.",
+   "blurb": "Interpret forensic evidence to solve a murder. Beware, the murderer may be among you!",
    "digital": [],
-   "image": "https://cf.geekdo-images.com/XvWGuvDebUB5Vht9x00ZMg__square200/img/_20lBzjCsv5Zd6HfvU4tfqqtpow=/200x200/filters:strip_icc()/pic9147640.png",
-   "maxplayers": 16,
-   "maxplaytime": 60,
+   "image": "https://cf.geekdo-images.com/1COY3oeK9aN2_XNimKaNww__square200/img/SCK4YkeazQhC-_B2k7xFCZ0stPw=/200x200/filters:strip_icc()/pic3033330.jpg",
+   "maxplayers": 12,
+   "maxplaytime": 20,
    "minplayers": 4,
-   "minplaytime": 30,
+   "minplaytime": 20,
    "themes": [
-    "Card Game",
-    "Humor",
-    "Mature / Adult",
-    "Party Game",
-    "Print & Play"
+    "Bluffing",
+    "Deduction",
+    "Murder / Mystery",
+    "Party Game"
    ],
    "bga": null,
    "steam": [],
@@ -17081,10 +17032,10 @@
    "bgg_id": 274637,
    "name": "Unmatched: Battle of Legends, Volume One",
    "year": 2019,
-   "rank": 306,
+   "rank": 305,
    "rating": 7.67,
    "weight": 1.96,
-   "usersrated": 11378,
+   "usersrated": 11380,
    "categories": [
     "Strategy"
    ],
@@ -17145,13 +17096,61 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 156546,
+   "name": "Monikers",
+   "year": 2015,
+   "rank": 305,
+   "rating": 7.75,
+   "weight": 1.09,
+   "usersrated": 8131,
+   "categories": [
+    "Party"
+   ],
+   "best_players": [
+    6,
+    8,
+    10
+   ],
+   "player_votes": 54,
+   "rec_players": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "blurb": "Get your friends to guess the name on the card with different rule each round.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/XvWGuvDebUB5Vht9x00ZMg__square200/img/_20lBzjCsv5Zd6HfvU4tfqqtpow=/200x200/filters:strip_icc()/pic9147640.png",
+   "maxplayers": 16,
+   "maxplaytime": 60,
+   "minplayers": 4,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Humor",
+    "Mature / Adult",
+    "Party Game",
+    "Print & Play"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 311193,
    "name": "Anno 1800: The Board Game",
    "year": 2020,
    "rank": 307,
    "rating": 7.69,
    "weight": 3.13,
-   "usersrated": 9327,
+   "usersrated": 9330,
    "categories": [
     "Strategy"
    ],
@@ -17220,7 +17219,7 @@
    "rank": 308,
    "rating": 7.43,
    "weight": 1.11,
-   "usersrated": 20567,
+   "usersrated": 20572,
    "categories": [
     "Family"
    ],
@@ -17257,7 +17256,7 @@
    "rank": 309,
    "rating": 7.43,
    "weight": 2.98,
-   "usersrated": 23468,
+   "usersrated": 23469,
    "categories": [
     "Strategy"
    ],
@@ -17302,7 +17301,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 626504
+    "plays": 626785
    },
    "steam": [],
    "vtt": [
@@ -17322,7 +17321,7 @@
    "rank": 310,
    "rating": 7.77,
    "weight": 3.77,
-   "usersrated": 8330,
+   "usersrated": 8331,
    "categories": [
     "Strategy"
    ],
@@ -17362,7 +17361,7 @@
    "rank": 311,
    "rating": 7.41,
    "weight": 2.42,
-   "usersrated": 22947,
+   "usersrated": 22949,
    "categories": [
     "Strategy"
    ],
@@ -17516,7 +17515,7 @@
    "rank": 314,
    "rating": 7.5,
    "weight": 1.13,
-   "usersrated": 17371,
+   "usersrated": 17382,
    "categories": [
     "Family",
     "Party"
@@ -17563,7 +17562,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 946639
+    "plays": 946891
    },
    "steam": [
     {
@@ -17681,7 +17680,7 @@
    "rank": 317,
    "rating": 7.49,
    "weight": 1.85,
-   "usersrated": 20327,
+   "usersrated": 20329,
    "categories": [
     "Strategy"
    ],
@@ -17793,7 +17792,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 846043
+    "plays": 846215
    },
    "steam": [],
    "vtt": [],
@@ -17807,7 +17806,7 @@
    "rank": 319,
    "rating": 8.19,
    "weight": 4.4,
-   "usersrated": 4692,
+   "usersrated": 4693,
    "categories": [
     "Strategy"
    ],
@@ -17844,52 +17843,10 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 228341,
-   "name": "Pulsar 2849",
-   "year": 2017,
-   "rank": 320,
-   "rating": 7.63,
-   "weight": 3.34,
-   "usersrated": 9939,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 215,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Draft dice to harness the power of pulsars in the gold rush of a new millennium!",
-   "digital": [
-    "TableTop Simulator Mod (TTS)",
-    "Tabletopia",
-    "Yucata"
-   ],
-   "image": "https://cf.geekdo-images.com/6TOzhqw0BXNxbUZCl0k1sg__square200/img/amu8q3ac3Cn6LW4ogfTggZMrktw=/200x200/filters:strip_icc()/pic6285702.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 90,
-   "minplayers": 2,
-   "minplaytime": 60,
-   "themes": [
-    "Dice",
-    "Science Fiction",
-    "Space Exploration"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 421,
    "name": "1830: Railways & Robber Barons",
    "year": 1986,
-   "rank": 321,
+   "rank": 320,
    "rating": 7.87,
    "weight": 4.16,
    "usersrated": 6100,
@@ -17928,13 +17885,55 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 228341,
+   "name": "Pulsar 2849",
+   "year": 2017,
+   "rank": 321,
+   "rating": 7.63,
+   "weight": 3.34,
+   "usersrated": 9938,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 215,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Draft dice to harness the power of pulsars in the gold rush of a new millennium!",
+   "digital": [
+    "TableTop Simulator Mod (TTS)",
+    "Tabletopia",
+    "Yucata"
+   ],
+   "image": "https://cf.geekdo-images.com/6TOzhqw0BXNxbUZCl0k1sg__square200/img/amu8q3ac3Cn6LW4ogfTggZMrktw=/200x200/filters:strip_icc()/pic6285702.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 90,
+   "minplayers": 2,
+   "minplaytime": 60,
+   "themes": [
+    "Dice",
+    "Science Fiction",
+    "Space Exploration"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 230253,
    "name": "Star Realms: Frontiers",
    "year": 2018,
    "rank": 322,
    "rating": 7.9,
    "weight": 1.88,
-   "usersrated": 6483,
+   "usersrated": 6484,
    "categories": [
     "Strategy"
    ],
@@ -18001,7 +18000,7 @@
    "rank": 323,
    "rating": 7.64,
    "weight": 3.03,
-   "usersrated": 9980,
+   "usersrated": 9982,
    "categories": [
     "Strategy"
    ],
@@ -18049,7 +18048,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 62583
+    "plays": 62617
    },
    "steam": [],
    "vtt": [],
@@ -18063,7 +18062,7 @@
    "rank": 324,
    "rating": 7.5,
    "weight": 3.36,
-   "usersrated": 14752,
+   "usersrated": 14751,
    "categories": [
     "Strategy"
    ],
@@ -18106,7 +18105,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5351
+    "plays": 5355
    },
    "steam": [],
    "vtt": [],
@@ -18120,7 +18119,7 @@
    "rank": 325,
    "rating": 7.59,
    "weight": 2.53,
-   "usersrated": 11268,
+   "usersrated": 11272,
    "categories": [
     "Strategy"
    ],
@@ -18168,11 +18167,11 @@
      11,
      12
     ],
-    "avg_minutes": 8,
+    "avg_minutes": 7,
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 858650
+    "plays": 859378
    },
    "steam": [],
    "vtt": [],
@@ -18227,7 +18226,7 @@
    "rank": 327,
    "rating": 7.76,
    "weight": 2.9,
-   "usersrated": 7695,
+   "usersrated": 7696,
    "categories": [
     "Strategy"
    ],
@@ -18270,11 +18269,11 @@
      4,
      5
     ],
-    "avg_minutes": 26,
+    "avg_minutes": 27,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 13764
+    "plays": 13779
    },
    "steam": [],
    "vtt": [],
@@ -18288,7 +18287,7 @@
    "rank": 328,
    "rating": 7.47,
    "weight": 2.95,
-   "usersrated": 15914,
+   "usersrated": 15916,
    "categories": [
     "Strategy"
    ],
@@ -18335,8 +18334,49 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 505159
+    "plays": 505319
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 109276,
+   "name": "Kanban: Driver's Edition",
+   "year": 2014,
+   "rank": 329,
+   "rating": 7.77,
+   "weight": 4.35,
+   "usersrated": 7173,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3,
+    4
+   ],
+   "player_votes": 145,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Car-factory workers optimise and innovate to stand out at the big board meeting.",
+   "digital": [
+    "Boiteajeux",
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/rzSmS-GD8_pGl9bWo07FWQ__square200/img/ExKg1yZ_YIJrEXsui27lGQaI3c0=/200x200/filters:strip_icc()/pic5638431.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 120,
+   "minplayers": 2,
+   "minplaytime": 90,
+   "themes": [
+    "Economic",
+    "Industry / Manufacturing"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -18346,7 +18386,7 @@
    "bgg_id": 244271,
    "name": "Dice Throne: Season Two – Battle Chest",
    "year": 2019,
-   "rank": 329,
+   "rank": 330,
    "rating": 8.03,
    "weight": 2.16,
    "usersrated": 5642,
@@ -18412,7 +18452,7 @@
    "bgg_id": 9216,
    "name": "Goa",
    "year": 2004,
-   "rank": 330,
+   "rank": 331,
    "rating": 7.53,
    "weight": 3.36,
    "usersrated": 12091,
@@ -18456,53 +18496,12 @@
      3,
      4
     ],
-    "avg_minutes": 65,
+    "avg_minutes": 66,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5876
+    "plays": 5878
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 109276,
-   "name": "Kanban: Driver's Edition",
-   "year": 2014,
-   "rank": 331,
-   "rating": 7.77,
-   "weight": 4.35,
-   "usersrated": 7171,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3,
-    4
-   ],
-   "player_votes": 145,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Car-factory workers optimise and innovate to stand out at the big board meeting.",
-   "digital": [
-    "Boiteajeux",
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/rzSmS-GD8_pGl9bWo07FWQ__square200/img/ExKg1yZ_YIJrEXsui27lGQaI3c0=/200x200/filters:strip_icc()/pic5638431.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 120,
-   "minplayers": 2,
-   "minplaytime": 90,
-   "themes": [
-    "Economic",
-    "Industry / Manufacturing"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -18515,7 +18514,7 @@
    "rank": 332,
    "rating": 7.57,
    "weight": 1.64,
-   "usersrated": 12307,
+   "usersrated": 12310,
    "categories": [
     "Family"
    ],
@@ -18621,7 +18620,7 @@
    "rank": 334,
    "rating": 8.01,
    "weight": 3.94,
-   "usersrated": 5051,
+   "usersrated": 5054,
    "categories": [
     "Strategy"
    ],
@@ -18698,7 +18697,7 @@
    "rank": 336,
    "rating": 7.68,
    "weight": 3.63,
-   "usersrated": 9218,
+   "usersrated": 9222,
    "categories": [
     "Strategy"
    ],
@@ -18760,7 +18759,7 @@
    "rank": 337,
    "rating": 7.59,
    "weight": 2.15,
-   "usersrated": 10924,
+   "usersrated": 10928,
    "categories": [
     "Strategy",
     "Family"
@@ -18805,7 +18804,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 334003
+    "plays": 334147
    },
    "steam": [],
    "vtt": [],
@@ -18819,7 +18818,7 @@
    "rank": 338,
    "rating": 7.29,
    "weight": 1.24,
-   "usersrated": 54277,
+   "usersrated": 54283,
    "categories": [
     "Family"
    ],
@@ -18866,7 +18865,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 7293217
+    "plays": 7295271
    },
    "steam": [
     {
@@ -18908,7 +18907,7 @@
    "rank": 339,
    "rating": 7.7,
    "weight": 4.12,
-   "usersrated": 9922,
+   "usersrated": 9923,
    "categories": [
     "Strategy",
     "Thematic"
@@ -18992,7 +18991,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1072855
+    "plays": 1072974
    },
    "steam": [],
    "vtt": [],
@@ -19006,7 +19005,7 @@
    "rank": 341,
    "rating": 7.41,
    "weight": 1.89,
-   "usersrated": 18461,
+   "usersrated": 18463,
    "categories": [
     "Strategy"
    ],
@@ -19043,7 +19042,7 @@
    "rank": 342,
    "rating": 7.46,
    "weight": 2.11,
-   "usersrated": 15038,
+   "usersrated": 15039,
    "categories": [
     "Strategy"
    ],
@@ -19117,7 +19116,7 @@
    "rank": 344,
    "rating": 7.53,
    "weight": 1.85,
-   "usersrated": 13754,
+   "usersrated": 13756,
    "categories": [
     "Family"
    ],
@@ -19153,7 +19152,7 @@
    "bgg_id": 140620,
    "name": "Lewis & Clark: The Expedition",
    "year": 2013,
-   "rank": 345,
+   "rank": 346,
    "rating": 7.43,
    "weight": 3.32,
    "usersrated": 16766,
@@ -19199,11 +19198,11 @@
      4,
      5
     ],
-    "avg_minutes": 30,
+    "avg_minutes": 29,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 77716
+    "plays": 77730
    },
    "steam": [],
    "vtt": [],
@@ -19288,7 +19287,7 @@
    "rank": 347,
    "rating": 7.54,
    "weight": 1.56,
-   "usersrated": 11562,
+   "usersrated": 11573,
    "categories": [
     "Family"
    ],
@@ -19330,7 +19329,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 223577
+    "plays": 223951
    },
    "steam": [],
    "vtt": [],
@@ -19344,7 +19343,7 @@
    "rank": 348,
    "rating": 7.42,
    "weight": 2.27,
-   "usersrated": 17795,
+   "usersrated": 17797,
    "categories": [
     "Strategy",
     "Family"
@@ -19381,7 +19380,7 @@
    "rank": 349,
    "rating": 7.75,
    "weight": 3.8,
-   "usersrated": 7268,
+   "usersrated": 7269,
    "categories": [
     "Strategy"
    ],
@@ -19425,7 +19424,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 25387
+    "plays": 25433
    },
    "steam": [],
    "vtt": [],
@@ -19476,7 +19475,7 @@
    "rank": 351,
    "rating": 7.26,
    "weight": 1.47,
-   "usersrated": 51965,
+   "usersrated": 51972,
    "categories": [
     "Family"
    ],
@@ -19516,7 +19515,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 5438399
+    "plays": 5439710
    },
    "steam": [
     {
@@ -19597,7 +19596,7 @@
    "rank": 353,
    "rating": 7.6,
    "weight": 3.32,
-   "usersrated": 10309,
+   "usersrated": 10310,
    "categories": [
     "Strategy"
    ],
@@ -19639,7 +19638,7 @@
    "rank": 354,
    "rating": 7.54,
    "weight": 3.45,
-   "usersrated": 10528,
+   "usersrated": 10527,
    "categories": [
     "Strategy"
    ],
@@ -19709,7 +19708,7 @@
    "rank": 355,
    "rating": 7.67,
    "weight": 2.37,
-   "usersrated": 7978,
+   "usersrated": 7984,
    "categories": [
     "Strategy"
    ],
@@ -19754,7 +19753,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 149492
+    "plays": 149619
    },
    "steam": [],
    "vtt": [],
@@ -19882,13 +19881,54 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 424981,
+   "name": "Eternal Decks",
+   "year": 2025,
+   "rank": 359,
+   "rating": 8.17,
+   "weight": 2.87,
+   "usersrated": 4206,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 114,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Can you solve each stage before your deck runs out?",
+   "digital": [
+    "TableTop Simulator Mod (TTS)"
+   ],
+   "image": "https://cf.geekdo-images.com/Bo6QYIQWzRRcn7KyO3AIPg__square200/img/lMisyX6fUky0XQ6hWnHroY4L0Uk=/200x200/filters:strip_icc()/pic8512516.png",
+   "maxplayers": 4,
+   "maxplaytime": 40,
+   "minplayers": 1,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Mythology",
+    "Puzzle"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 350933,
    "name": "The Guild of Merchant Explorers",
    "year": 2022,
-   "rank": 359,
+   "rank": 360,
    "rating": 7.61,
    "weight": 2.05,
-   "usersrated": 8873,
+   "usersrated": 8877,
    "categories": [
     "Strategy",
     "Family"
@@ -19934,7 +19974,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 305517
+    "plays": 305685
    },
    "steam": [],
    "vtt": [],
@@ -19945,10 +19985,10 @@
    "bgg_id": 276182,
    "name": "Dead Reckoning",
    "year": 2022,
-   "rank": 360,
+   "rank": 361,
    "rating": 8.13,
    "weight": 3.44,
-   "usersrated": 4361,
+   "usersrated": 4362,
    "categories": [
     "Strategy"
    ],
@@ -19984,13 +20024,52 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 357873,
+   "name": "The Old King's Crown",
+   "year": 2025,
+   "rank": 362,
+   "rating": 8.03,
+   "weight": 3.73,
+   "usersrated": 5496,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 205,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Out-manoeuvre your rivals as you vie for control of an ancient, crumbling kingdom.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/q3Qp4L-rU3VOW6fMAFUJnQ__square200/img/L9f5yQQkCRDRPUQQBuKrzE6we2k=/200x200/filters:strip_icc()/pic8937255.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 120,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Card Game",
+    "Fantasy",
+    "Medieval"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 172,
    "name": "For Sale",
    "year": 1997,
-   "rank": 361,
+   "rank": 363,
    "rating": 7.27,
    "weight": 1.25,
-   "usersrated": 35087,
+   "usersrated": 35090,
    "categories": [
     "Family"
    ],
@@ -20033,88 +20112,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 885185
+    "plays": 885327
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 357873,
-   "name": "The Old King's Crown",
-   "year": 2025,
-   "rank": 362,
-   "rating": 8.03,
-   "weight": 3.73,
-   "usersrated": 5487,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 205,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Out-manoeuvre your rivals as you vie for control of an ancient, crumbling kingdom.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/q3Qp4L-rU3VOW6fMAFUJnQ__square200/img/L9f5yQQkCRDRPUQQBuKrzE6we2k=/200x200/filters:strip_icc()/pic8937255.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 120,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Card Game",
-    "Fantasy",
-    "Medieval"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 424981,
-   "name": "Eternal Decks",
-   "year": 2025,
-   "rank": 363,
-   "rating": 8.17,
-   "weight": 2.87,
-   "usersrated": 4192,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 114,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Can you solve each stage before your deck runs out?",
-   "digital": [
-    "TableTop Simulator Mod (TTS)"
-   ],
-   "image": "https://cf.geekdo-images.com/Bo6QYIQWzRRcn7KyO3AIPg__square200/img/lMisyX6fUky0XQ6hWnHroY4L0Uk=/200x200/filters:strip_icc()/pic8512516.png",
-   "maxplayers": 4,
-   "maxplaytime": 40,
-   "minplayers": 1,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Mythology",
-    "Puzzle"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -20248,7 +20247,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 10568582
+    "plays": 10569677
    },
    "steam": [],
    "vtt": [],
@@ -20421,7 +20420,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 135357
+    "plays": 135382
    },
    "steam": [],
    "vtt": [],
@@ -20435,7 +20434,7 @@
    "rank": 371,
    "rating": 8.07,
    "weight": 2.87,
-   "usersrated": 4515,
+   "usersrated": 4518,
    "categories": [
     "Strategy",
     "Thematic"
@@ -20473,7 +20472,7 @@
    "rank": 372,
    "rating": 7.36,
    "weight": 2.49,
-   "usersrated": 22594,
+   "usersrated": 22595,
    "categories": [
     "Strategy"
    ],
@@ -20514,7 +20513,7 @@
    "rank": 373,
    "rating": 7.92,
    "weight": 2.91,
-   "usersrated": 5155,
+   "usersrated": 5159,
    "categories": [
     "Strategy"
    ],
@@ -20560,7 +20559,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 84927
+    "plays": 84975
    },
    "steam": [],
    "vtt": [],
@@ -20612,7 +20611,7 @@
    "rank": 375,
    "rating": 8.37,
    "weight": 4.65,
-   "usersrated": 3420,
+   "usersrated": 3421,
    "categories": [
     "Strategy"
    ],
@@ -20652,11 +20651,11 @@
      3,
      4
     ],
-    "avg_minutes": 31,
+    "avg_minutes": 32,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 80055
+    "plays": 80098
    },
    "steam": [],
    "vtt": [],
@@ -20670,7 +20669,7 @@
    "rank": 376,
    "rating": 8.11,
    "weight": 4.41,
-   "usersrated": 4902,
+   "usersrated": 4904,
    "categories": [
     "Strategy",
     "Thematic"
@@ -20736,7 +20735,7 @@
    "rank": 377,
    "rating": 7.23,
    "weight": 1.18,
-   "usersrated": 72741,
+   "usersrated": 72746,
    "categories": [
     "Family"
    ],
@@ -20804,7 +20803,7 @@
    "rank": 378,
    "rating": 7.33,
    "weight": 2.79,
-   "usersrated": 21238,
+   "usersrated": 21240,
    "categories": [
     "Strategy"
    ],
@@ -20845,7 +20844,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2160776
+    "plays": 2161391
    },
    "steam": [],
    "vtt": [],
@@ -20859,7 +20858,7 @@
    "rank": 379,
    "rating": 7.62,
    "weight": 3.07,
-   "usersrated": 9240,
+   "usersrated": 9243,
    "categories": [
     "Strategy"
    ],
@@ -20903,7 +20902,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 6763
+    "plays": 6795
    },
    "steam": [],
    "vtt": [],
@@ -20917,7 +20916,7 @@
    "rank": 380,
    "rating": 7.58,
    "weight": 2.16,
-   "usersrated": 9060,
+   "usersrated": 9061,
    "categories": [
     "Strategy"
    ],
@@ -20955,7 +20954,7 @@
    "rank": 381,
    "rating": 7.5,
    "weight": 1.96,
-   "usersrated": 10986,
+   "usersrated": 10987,
    "categories": [
     "Family"
    ],
@@ -21001,7 +21000,7 @@
    "rank": 382,
    "rating": 7.53,
    "weight": 3.08,
-   "usersrated": 9760,
+   "usersrated": 9759,
    "categories": [
     "Strategy"
    ],
@@ -21077,6 +21076,47 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 425549,
+   "name": "Moon Colony Bloodbath",
+   "year": 2025,
+   "rank": 384,
+   "rating": 7.62,
+   "weight": 2.17,
+   "usersrated": 8504,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 166,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "blurb": "Whatever can go wrong will go wrong. Players compete to keep their colonists alive.",
+   "digital": [
+    "TableTop Simulator Mod (TTS)"
+   ],
+   "image": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__square200/img/mljgQpJjOAhLBHeMegGCTCJkGcs=/200x200/filters:strip_icc()/pic8638247.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 90,
+   "minplayers": 1,
+   "minplaytime": 45,
+   "themes": [
+    "Card Game",
+    "Science Fiction"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 271601,
    "name": "Feed the Kraken",
    "year": 2022,
@@ -21125,54 +21165,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 425549,
-   "name": "Moon Colony Bloodbath",
-   "year": 2025,
-   "rank": 385,
-   "rating": 7.62,
-   "weight": 2.17,
-   "usersrated": 8487,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 166,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "blurb": "Whatever can go wrong will go wrong. Players compete to keep their colonists alive.",
-   "digital": [
-    "TableTop Simulator Mod (TTS)"
-   ],
-   "image": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__square200/img/mljgQpJjOAhLBHeMegGCTCJkGcs=/200x200/filters:strip_icc()/pic8638247.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 90,
-   "minplayers": 1,
-   "minplaytime": 45,
-   "themes": [
-    "Card Game",
-    "Science Fiction"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 176734,
    "name": "The Manhattan Project: Energy Empire",
    "year": 2016,
    "rank": 386,
    "rating": 7.71,
    "weight": 3.05,
-   "usersrated": 6707,
+   "usersrated": 6708,
    "categories": [
     "Strategy"
    ],
@@ -21258,7 +21257,7 @@
    "rank": 388,
    "rating": 7.42,
    "weight": 2.05,
-   "usersrated": 13639,
+   "usersrated": 13641,
    "categories": [
     "Family"
    ],
@@ -21300,7 +21299,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 76720
+    "plays": 76741
    },
    "steam": [],
    "vtt": [],
@@ -21352,9 +21351,9 @@
    "name": "Nusfjord",
    "year": 2017,
    "rank": 390,
-   "rating": 7.64,
+   "rating": 7.63,
    "weight": 2.87,
-   "usersrated": 7619,
+   "usersrated": 7620,
    "categories": [
     "Strategy"
    ],
@@ -21394,7 +21393,7 @@
    "rank": 391,
    "rating": 7.44,
    "weight": 1.56,
-   "usersrated": 13906,
+   "usersrated": 13909,
    "categories": [
     "Family",
     "Abstract"
@@ -21438,7 +21437,7 @@
    "rank": 392,
    "rating": 7.58,
    "weight": 3.56,
-   "usersrated": 9072,
+   "usersrated": 9071,
    "categories": [
     "Strategy"
    ],
@@ -21480,7 +21479,7 @@
    "rank": 393,
    "rating": 7.38,
    "weight": 3.63,
-   "usersrated": 15706,
+   "usersrated": 15705,
    "categories": [
     "Strategy"
    ],
@@ -21524,8 +21523,46 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 21111
+    "plays": 21114
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 47,
+   "name": "Chinatown",
+   "year": 1999,
+   "rank": 394,
+   "rating": 7.44,
+   "weight": 2.23,
+   "usersrated": 12644,
+   "categories": [
+    "Strategy",
+    "Family"
+   ],
+   "best_players": [
+    5
+   ],
+   "player_votes": 229,
+   "rec_players": [
+    4,
+    5
+   ],
+   "blurb": "Negotiate and build the most successful business in all of Chinatown!",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/o23NBqu_LBRAtRaVoOBBhQ__square200/img/zRx0iOV4dctVeeXVo2Zq-YDQukI=/200x200/filters:strip_icc()/pic403442.jpg",
+   "maxplayers": 5,
+   "maxplaytime": 60,
+   "minplayers": 3,
+   "minplaytime": 60,
+   "themes": [
+    "Economic",
+    "Negotiation",
+    "Territory Building"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -21535,10 +21572,10 @@
    "bgg_id": 2653,
    "name": "Survive: Escape from Atlantis!",
    "year": 1982,
-   "rank": 394,
+   "rank": 395,
    "rating": 7.3,
    "weight": 1.7,
-   "usersrated": 28258,
+   "usersrated": 28257,
    "categories": [
     "Family"
    ],
@@ -21572,51 +21609,13 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 47,
-   "name": "Chinatown",
-   "year": 1999,
-   "rank": 395,
-   "rating": 7.44,
-   "weight": 2.23,
-   "usersrated": 12642,
-   "categories": [
-    "Strategy",
-    "Family"
-   ],
-   "best_players": [
-    5
-   ],
-   "player_votes": 229,
-   "rec_players": [
-    4,
-    5
-   ],
-   "blurb": "Negotiate and build the most successful business in all of Chinatown!",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/o23NBqu_LBRAtRaVoOBBhQ__square200/img/zRx0iOV4dctVeeXVo2Zq-YDQukI=/200x200/filters:strip_icc()/pic403442.jpg",
-   "maxplayers": 5,
-   "maxplaytime": 60,
-   "minplayers": 3,
-   "minplaytime": 60,
-   "themes": [
-    "Economic",
-    "Negotiation",
-    "Territory Building"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 54,
    "name": "Tikal",
    "year": 1999,
    "rank": 396,
    "rating": 7.32,
    "weight": 2.78,
-   "usersrated": 21762,
+   "usersrated": 21761,
    "categories": [
     "Strategy"
    ],
@@ -21655,11 +21654,11 @@
      3,
      4
     ],
-    "avg_minutes": 95,
+    "avg_minutes": 96,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 15990
+    "plays": 15997
    },
    "steam": [],
    "vtt": [],
@@ -21673,7 +21672,7 @@
    "rank": 397,
    "rating": 7.66,
    "weight": 2.29,
-   "usersrated": 8537,
+   "usersrated": 8547,
    "categories": [
     "Strategy",
     "Family"
@@ -21756,7 +21755,7 @@
    "rank": 399,
    "rating": 7.4,
    "weight": 2.3,
-   "usersrated": 15313,
+   "usersrated": 15314,
    "categories": [
     "Strategy",
     "Family"
@@ -21801,7 +21800,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 435325
+    "plays": 435572
    },
    "steam": [],
    "vtt": [],
@@ -21815,7 +21814,7 @@
    "rank": 400,
    "rating": 7.29,
    "weight": 1.8,
-   "usersrated": 28168,
+   "usersrated": 28170,
    "categories": [
     "Family"
    ],
@@ -21855,7 +21854,7 @@
    "rank": 401,
    "rating": 7.75,
    "weight": 3.55,
-   "usersrated": 6516,
+   "usersrated": 6518,
    "categories": [
     "Strategy"
    ],
@@ -21940,7 +21939,7 @@
    "rank": 403,
    "rating": 7.4,
    "weight": 2.95,
-   "usersrated": 12955,
+   "usersrated": 12956,
    "categories": [
     "Strategy"
    ],
@@ -21981,11 +21980,11 @@
      3,
      4
     ],
-    "avg_minutes": 34,
+    "avg_minutes": 33,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 18153
+    "plays": 18159
    },
    "steam": [],
    "vtt": [],
@@ -21999,7 +21998,7 @@
    "rank": 404,
    "rating": 7.69,
    "weight": 2.77,
-   "usersrated": 7306,
+   "usersrated": 7309,
    "categories": [
     "Strategy"
    ],
@@ -22079,7 +22078,7 @@
    "rank": 406,
    "rating": 7.52,
    "weight": 3.17,
-   "usersrated": 9470,
+   "usersrated": 9471,
    "categories": [
     "Strategy"
    ],
@@ -22230,7 +22229,7 @@
    "rank": 409,
    "rating": 8.12,
    "weight": 3.84,
-   "usersrated": 3994,
+   "usersrated": 4000,
    "categories": [
     "Strategy"
    ],
@@ -22274,7 +22273,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 20001
+    "plays": 20133
    },
    "steam": [],
    "vtt": [],
@@ -22328,7 +22327,7 @@
    "rank": 411,
    "rating": 7.95,
    "weight": 2.02,
-   "usersrated": 4944,
+   "usersrated": 4945,
    "categories": [
     "Family"
    ],
@@ -22362,10 +22361,64 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 424219,
+   "name": "Zenith",
+   "year": 2025,
+   "rank": 412,
+   "rating": 7.97,
+   "weight": 2.31,
+   "usersrated": 4772,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 107,
+   "rec_players": [
+    2,
+    4
+   ],
+   "blurb": "Players struggle to get control of the Solar System.",
+   "digital": [
+    "Board Game Arena",
+    "Game Park",
+    "TableTop Simulator Mod (TTS)"
+   ],
+   "image": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__square200/img/T7H3uWrEZxngmETSISjxdHARiGM=/200x200/filters:strip_icc()/pic8855575.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 35,
+   "minplayers": 2,
+   "minplaytime": 25,
+   "themes": [
+    "Card Game",
+    "Science Fiction"
+   ],
+   "bga": {
+    "slug": "zenith",
+    "name": "Zenith",
+    "url": "https://boardgamearena.com/gamepanel?game=zenith",
+    "premium": true,
+    "status": "public",
+    "players": [
+     2
+    ],
+    "avg_minutes": 20,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 392358
+   },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 154203,
    "name": "Imperial Settlers",
    "year": 2014,
-   "rank": 412,
+   "rank": 413,
    "rating": 7.28,
    "weight": 2.78,
    "usersrated": 25670,
@@ -22409,65 +22462,11 @@
      3,
      4
     ],
-    "avg_minutes": 53,
+    "avg_minutes": 55,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 20280
-   },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 424219,
-   "name": "Zenith",
-   "year": 2025,
-   "rank": 413,
-   "rating": 7.97,
-   "weight": 2.31,
-   "usersrated": 4768,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 107,
-   "rec_players": [
-    2,
-    4
-   ],
-   "blurb": "Players struggle to get control of the Solar System.",
-   "digital": [
-    "Board Game Arena",
-    "Game Park",
-    "TableTop Simulator Mod (TTS)"
-   ],
-   "image": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__square200/img/T7H3uWrEZxngmETSISjxdHARiGM=/200x200/filters:strip_icc()/pic8855575.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 35,
-   "minplayers": 2,
-   "minplaytime": 25,
-   "themes": [
-    "Card Game",
-    "Science Fiction"
-   ],
-   "bga": {
-    "slug": "zenith",
-    "name": "Zenith",
-    "url": "https://boardgamearena.com/gamepanel?game=zenith",
-    "premium": true,
-    "status": "public",
-    "players": [
-     2
-    ],
-    "avg_minutes": 20,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 391796
+    "plays": 20288
    },
    "steam": [],
    "vtt": [],
@@ -22481,7 +22480,7 @@
    "rank": 414,
    "rating": 7.36,
    "weight": 2.2,
-   "usersrated": 22945,
+   "usersrated": 22953,
    "categories": [
     "Strategy",
     "Family"
@@ -22547,13 +22546,54 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 54138,
+   "name": "Imperial 2030",
+   "year": 2009,
+   "rank": 415,
+   "rating": 7.63,
+   "weight": 3.49,
+   "usersrated": 7405,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 202,
+   "rec_players": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "blurb": "Use money to manipulate countries into warring with each other for your own profit.",
+   "digital": [
+    "BrettspielWelt"
+   ],
+   "image": "https://cf.geekdo-images.com/YSopSx1x5iea7qI21ogYBw__square200/img/r_vqnaKTDiin7VwHiVSE7a_U0nc=/200x200/filters:strip_icc()/pic586346.jpg",
+   "maxplayers": 6,
+   "maxplaytime": 180,
+   "minplayers": 2,
+   "minplaytime": 120,
+   "themes": [
+    "Economic",
+    "Nautical",
+    "Political"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 334986,
    "name": "Daybreak",
    "year": 2023,
-   "rank": 415,
+   "rank": 416,
    "rating": 7.66,
    "weight": 2.88,
-   "usersrated": 7180,
+   "usersrated": 7183,
    "categories": [
     "Strategy"
    ],
@@ -22599,49 +22639,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 816247
+    "plays": 816978
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 54138,
-   "name": "Imperial 2030",
-   "year": 2009,
-   "rank": 416,
-   "rating": 7.63,
-   "weight": 3.49,
-   "usersrated": 7405,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 202,
-   "rec_players": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "blurb": "Use money to manipulate countries into warring with each other for your own profit.",
-   "digital": [
-    "BrettspielWelt"
-   ],
-   "image": "https://cf.geekdo-images.com/YSopSx1x5iea7qI21ogYBw__square200/img/r_vqnaKTDiin7VwHiVSE7a_U0nc=/200x200/filters:strip_icc()/pic586346.jpg",
-   "maxplayers": 6,
-   "maxplaytime": 180,
-   "minplayers": 2,
-   "minplaytime": 120,
-   "themes": [
-    "Economic",
-    "Nautical",
-    "Political"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -22654,7 +22653,7 @@
    "rank": 417,
    "rating": 7.19,
    "weight": 2.34,
-   "usersrated": 75726,
+   "usersrated": 75731,
    "categories": [
     "Strategy",
     "Family"
@@ -22701,7 +22700,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 151692
+    "plays": 151773
    },
    "steam": [
     {
@@ -22861,7 +22860,7 @@
    "rank": 420,
    "rating": 8.67,
    "weight": 4.06,
-   "usersrated": 2674,
+   "usersrated": 2678,
    "categories": [
     "Strategy",
     "Thematic"
@@ -22899,9 +22898,9 @@
    "name": "Let's Go! To Japan",
    "year": 2024,
    "rank": 421,
-   "rating": 7.55,
+   "rating": 7.56,
    "weight": 2.27,
-   "usersrated": 8514,
+   "usersrated": 8517,
    "categories": [
     "Family"
    ],
@@ -22946,46 +22945,8 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 246974
+    "plays": 247155
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 93260,
-   "name": "Summoner Wars: Master Set",
-   "year": 2011,
-   "rank": 422,
-   "rating": 7.47,
-   "weight": 2.52,
-   "usersrated": 11175,
-   "categories": [
-    "Strategy",
-    "Customizable"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 117,
-   "rec_players": [
-    2,
-    4
-   ],
-   "blurb": "Harness the magic! Summon your warrior hordes onto the field of battle.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/JvkUZy1YS7V9GX-7JutIYg__square200/img/tVkuRfHF7oIjy-0ltV-ZifxoqMc=/200x200/filters:strip_icc()/pic923048.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 30,
-   "themes": [
-    "Card Game",
-    "Fantasy",
-    "Fighting"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -22995,10 +22956,10 @@
    "bgg_id": 246192,
    "name": "Gizmos",
    "year": 2018,
-   "rank": 423,
+   "rank": 422,
    "rating": 7.36,
    "weight": 2.08,
-   "usersrated": 15339,
+   "usersrated": 15341,
    "categories": [
     "Strategy",
     "Family"
@@ -23040,8 +23001,46 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2672238
+    "plays": 2673790
    },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 93260,
+   "name": "Summoner Wars: Master Set",
+   "year": 2011,
+   "rank": 423,
+   "rating": 7.47,
+   "weight": 2.52,
+   "usersrated": 11176,
+   "categories": [
+    "Strategy",
+    "Customizable"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 117,
+   "rec_players": [
+    2,
+    4
+   ],
+   "blurb": "Harness the magic! Summon your warrior hordes onto the field of battle.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/JvkUZy1YS7V9GX-7JutIYg__square200/img/tVkuRfHF7oIjy-0ltV-ZifxoqMc=/200x200/filters:strip_icc()/pic923048.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Card Game",
+    "Fantasy",
+    "Fighting"
+   ],
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -23140,7 +23139,7 @@
    "rank": 426,
    "rating": 7.51,
    "weight": 2.32,
-   "usersrated": 10008,
+   "usersrated": 10009,
    "categories": [
     "Strategy",
     "Family"
@@ -23191,7 +23190,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": false,
-    "plays": 17480
+    "plays": 17537
    },
    "steam": [],
    "vtt": [],
@@ -23205,7 +23204,7 @@
    "rank": 427,
    "rating": 7.34,
    "weight": 2.56,
-   "usersrated": 15658,
+   "usersrated": 15657,
    "categories": [
     "Strategy"
    ],
@@ -23247,7 +23246,7 @@
    "rank": 428,
    "rating": 7.38,
    "weight": 2.61,
-   "usersrated": 15914,
+   "usersrated": 15915,
    "categories": [
     "Strategy"
    ],
@@ -23311,10 +23310,49 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 368305,
+   "name": "Life of the Amazonia",
+   "year": 2023,
+   "rank": 429,
+   "rating": 8.07,
+   "weight": 2.87,
+   "usersrated": 4099,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 130,
+   "rec_players": [
+    1,
+    2,
+    3
+   ],
+   "blurb": "Build your very own thriving jungle by discovering various wild animals.",
+   "digital": [
+    "Tabletopia"
+   ],
+   "image": "https://cf.geekdo-images.com/lRk6_QqYHNM0Bb-6pFK7Jg__square200/img/2CXDOuZd6dhxhaPrbiQ_uIdK3DM=/200x200/filters:strip_icc()/pic7002853.png",
+   "maxplayers": 4,
+   "maxplaytime": 150,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Animals",
+    "Puzzle"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 247367,
    "name": "Air, Land, & Sea",
    "year": 2019,
-   "rank": 429,
+   "rank": 430,
    "rating": 7.43,
    "weight": 1.73,
    "usersrated": 11246,
@@ -23342,45 +23380,6 @@
     "Card Game",
     "Print & Play",
     "World War II"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 368305,
-   "name": "Life of the Amazonia",
-   "year": 2023,
-   "rank": 430,
-   "rating": 8.07,
-   "weight": 2.87,
-   "usersrated": 4098,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    2
-   ],
-   "player_votes": 130,
-   "rec_players": [
-    1,
-    2,
-    3
-   ],
-   "blurb": "Build your very own thriving jungle by discovering various wild animals.",
-   "digital": [
-    "Tabletopia"
-   ],
-   "image": "https://cf.geekdo-images.com/lRk6_QqYHNM0Bb-6pFK7Jg__square200/img/2CXDOuZd6dhxhaPrbiQ_uIdK3DM=/200x200/filters:strip_icc()/pic7002853.png",
-   "maxplayers": 4,
-   "maxplaytime": 150,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Animals",
-    "Puzzle"
    ],
    "bga": null,
    "steam": [],
@@ -23474,7 +23473,7 @@
    "rank": 433,
    "rating": 7.59,
    "weight": 3.64,
-   "usersrated": 7865,
+   "usersrated": 7868,
    "categories": [
     "Strategy"
    ],
@@ -23508,10 +23507,51 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 59294,
+   "name": "Runewars",
+   "year": 2010,
+   "rank": 434,
+   "rating": 7.6,
+   "weight": 3.79,
+   "usersrated": 8642,
+   "categories": [
+    "Strategy",
+    "Thematic"
+   ],
+   "best_players": [
+    4
+   ],
+   "player_votes": 256,
+   "rec_players": [
+    2,
+    3,
+    4
+   ],
+   "blurb": "Build, conquer, gather, recruit, and find runes in the Terrinoth realm.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/5cjKhFwhZwBcr8e3YA-9Nw__square200/img/ZyQLHUGv_9PwhCfR20OyTgN0Kyo=/200x200/filters:strip_icc()/pic1534815.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 240,
+   "minplayers": 2,
+   "minplaytime": 180,
+   "themes": [
+    "Adventure",
+    "Exploration",
+    "Fantasy",
+    "Fighting",
+    "Wargame"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 334590,
    "name": "For Northwood! A Solo Trick-Taking Game",
    "year": 2021,
-   "rank": 434,
+   "rank": 436,
    "rating": 7.74,
    "weight": 1.84,
    "usersrated": 5970,
@@ -23550,53 +23590,12 @@
     "players": [
      1
     ],
-    "avg_minutes": 23,
+    "avg_minutes": 22,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 126432
+    "plays": 126472
    },
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 59294,
-   "name": "Runewars",
-   "year": 2010,
-   "rank": 435,
-   "rating": 7.6,
-   "weight": 3.79,
-   "usersrated": 8642,
-   "categories": [
-    "Strategy",
-    "Thematic"
-   ],
-   "best_players": [
-    4
-   ],
-   "player_votes": 256,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Build, conquer, gather, recruit, and find runes in the Terrinoth realm.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/5cjKhFwhZwBcr8e3YA-9Nw__square200/img/ZyQLHUGv_9PwhCfR20OyTgN0Kyo=/200x200/filters:strip_icc()/pic1534815.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 240,
-   "minplayers": 2,
-   "minplaytime": 180,
-   "themes": [
-    "Adventure",
-    "Exploration",
-    "Fantasy",
-    "Fighting",
-    "Wargame"
-   ],
-   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -23689,7 +23688,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2442
+    "plays": 2468
    },
    "steam": [],
    "vtt": [],
@@ -23816,7 +23815,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 659654
+    "plays": 659995
    },
    "steam": [
     {
@@ -23850,13 +23849,54 @@
    "steam_delisted": false
   },
   {
+   "bgg_id": 404431,
+   "name": "Men-Nefer",
+   "year": 2024,
+   "rank": 440,
+   "rating": 8.14,
+   "weight": 3.69,
+   "usersrated": 3743,
+   "categories": [
+    "Strategy"
+   ],
+   "best_players": [
+    3
+   ],
+   "player_votes": 146,
+   "rec_players": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "blurb": "Travel to the capital of ancient Egypt & take part in the development of its culture.",
+   "digital": [
+    "TableTop Simulator Mod (TTS)"
+   ],
+   "image": "https://cf.geekdo-images.com/hMkpLfORIUsMe4dHuuHPyg__square200/img/4jAmqhJhUWDpdVpZ1b8DQ12-8Vc=/200x200/filters:strip_icc()/pic7984201.jpg",
+   "maxplayers": 4,
+   "maxplaytime": 120,
+   "minplayers": 1,
+   "minplaytime": 60,
+   "themes": [
+    "Ancient",
+    "Civilization",
+    "Industry / Manufacturing"
+   ],
+   "bga": null,
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
    "bgg_id": 297030,
    "name": "Tekhenu: Obelisk of the Sun",
    "year": 2020,
-   "rank": 440,
+   "rank": 441,
    "rating": 7.66,
    "weight": 4.07,
-   "usersrated": 6890,
+   "usersrated": 6892,
    "categories": [
     "Strategy"
    ],
@@ -23894,10 +23934,10 @@
    "bgg_id": 345584,
    "name": "Mindbug: First Contact",
    "year": 2022,
-   "rank": 441,
+   "rank": 442,
    "rating": 7.53,
    "weight": 1.93,
-   "usersrated": 9707,
+   "usersrated": 9709,
    "categories": [
     "Strategy",
     "Family"
@@ -23961,47 +24001,6 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 404431,
-   "name": "Men-Nefer",
-   "year": 2024,
-   "rank": 442,
-   "rating": 8.14,
-   "weight": 3.69,
-   "usersrated": 3738,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3
-   ],
-   "player_votes": 146,
-   "rec_players": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "blurb": "Travel to the capital of ancient Egypt & take part in the development of its culture.",
-   "digital": [
-    "TableTop Simulator Mod (TTS)"
-   ],
-   "image": "https://cf.geekdo-images.com/hMkpLfORIUsMe4dHuuHPyg__square200/img/4jAmqhJhUWDpdVpZ1b8DQ12-8Vc=/200x200/filters:strip_icc()/pic7984201.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 120,
-   "minplayers": 1,
-   "minplaytime": 60,
-   "themes": [
-    "Ancient",
-    "Civilization",
-    "Industry / Manufacturing"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
    "bgg_id": 25292,
    "name": "Merchants & Marauders",
    "year": 2010,
@@ -24048,7 +24047,7 @@
    "rank": 444,
    "rating": 7.35,
    "weight": 1.67,
-   "usersrated": 14799,
+   "usersrated": 14801,
    "categories": [
     "Family"
    ],
@@ -24084,7 +24083,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 491811
+    "plays": 492311
    },
    "steam": [],
    "vtt": [],
@@ -24139,7 +24138,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 270635
+    "plays": 270734
    },
    "steam": [],
    "vtt": [],
@@ -24197,7 +24196,7 @@
    "rank": 447,
    "rating": 7.34,
    "weight": 2.52,
-   "usersrated": 17316,
+   "usersrated": 17317,
    "categories": [
     "Strategy",
     "Thematic"
@@ -24240,7 +24239,7 @@
    "rank": 448,
    "rating": 7.44,
    "weight": 1.82,
-   "usersrated": 11163,
+   "usersrated": 11165,
    "categories": [
     "Family"
    ],
@@ -24284,7 +24283,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 722261
+    "plays": 722571
    },
    "steam": [],
    "vtt": [],
@@ -24339,7 +24338,7 @@
    "rank": 450,
    "rating": 7.37,
    "weight": 3.9,
-   "usersrated": 16450,
+   "usersrated": 16451,
    "categories": [
     "Strategy"
    ],
@@ -24379,7 +24378,7 @@
    "rank": 451,
    "rating": 7.38,
    "weight": 2.22,
-   "usersrated": 12628,
+   "usersrated": 12629,
    "categories": [
     "Strategy"
    ],
@@ -24456,7 +24455,7 @@
    "rank": 453,
    "rating": 7.48,
    "weight": 2.9,
-   "usersrated": 9092,
+   "usersrated": 9094,
    "categories": [
     "Strategy"
    ],
@@ -24503,7 +24502,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 31139
+    "plays": 31147
    },
    "steam": [],
    "vtt": [],
@@ -24517,7 +24516,7 @@
    "rank": 454,
    "rating": 7.33,
    "weight": 2.64,
-   "usersrated": 17242,
+   "usersrated": 17244,
    "categories": [
     "Strategy",
     "Thematic"
@@ -24559,7 +24558,7 @@
    "rank": 455,
    "rating": 7.84,
    "weight": 3.77,
-   "usersrated": 5254,
+   "usersrated": 5255,
    "categories": [
     "Strategy"
    ],
@@ -24617,10 +24616,10 @@
    "bgg_id": 70919,
    "name": "Takenoko",
    "year": 2011,
-   "rank": 456,
+   "rank": 457,
    "rating": 7.19,
    "weight": 1.97,
-   "usersrated": 48787,
+   "usersrated": 48792,
    "categories": [
     "Family"
    ],
@@ -24666,7 +24665,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 2786762
+    "plays": 2787030
    },
    "steam": [],
    "vtt": [],
@@ -24727,7 +24726,7 @@
    "rank": 458,
    "rating": 7.23,
    "weight": 2.11,
-   "usersrated": 24426,
+   "usersrated": 24428,
    "categories": [
     "Family"
    ],
@@ -24769,7 +24768,62 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 26467
+    "plays": 26476
+   },
+   "steam": [],
+   "vtt": [],
+   "note": null,
+   "steam_delisted": false
+  },
+  {
+   "bgg_id": 319910,
+   "name": "Pagan: Fate of Roanoke",
+   "year": 2022,
+   "rank": 459,
+   "rating": 7.83,
+   "weight": 3.05,
+   "usersrated": 5369,
+   "categories": [
+    "Strategy",
+    "Customizable"
+   ],
+   "best_players": [
+    2
+   ],
+   "player_votes": 77,
+   "rec_players": [
+    2
+   ],
+   "blurb": "Witch and Hunter duel for the fate of Roanoke in an asymmetrical deduction card game.",
+   "digital": [
+    "Board Game Arena"
+   ],
+   "image": "https://cf.geekdo-images.com/UReUHUg3rKE0JkB2InwMfg__square200/img/xsdXLohdJA_Chbu27Pt89ycpyXg=/200x200/filters:strip_icc()/pic8063277.png",
+   "maxplayers": 2,
+   "maxplaytime": 60,
+   "minplayers": 2,
+   "minplaytime": 30,
+   "themes": [
+    "Adventure",
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Fantasy"
+   ],
+   "bga": {
+    "slug": "paganfateofroanoke",
+    "name": "Pagan: Fate of Roanoke",
+    "url": "https://boardgamearena.com/gamepanel?game=paganfateofroanoke",
+    "premium": true,
+    "status": "public",
+    "players": [
+     2
+    ],
+    "avg_minutes": 59,
+    "realtime": true,
+    "turnbased": true,
+    "tutorial": true,
+    "plays": 18415
    },
    "steam": [],
    "vtt": [],
@@ -24780,10 +24834,10 @@
    "bgg_id": 155987,
    "name": "Abyss",
    "year": 2014,
-   "rank": 459,
+   "rank": 460,
    "rating": 7.32,
    "weight": 2.32,
-   "usersrated": 17164,
+   "usersrated": 17165,
    "categories": [
     "Strategy"
    ],
@@ -24827,7 +24881,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 216538
+    "plays": 216561
    },
    "steam": [],
    "vtt": [],
@@ -24835,55 +24889,39 @@
    "steam_delisted": false
   },
   {
-   "bgg_id": 319910,
-   "name": "Pagan: Fate of Roanoke",
-   "year": 2022,
-   "rank": 460,
-   "rating": 7.83,
-   "weight": 3.05,
-   "usersrated": 5367,
+   "bgg_id": 303057,
+   "name": "Pan Am",
+   "year": 2020,
+   "rank": 461,
+   "rating": 7.52,
+   "weight": 2.4,
+   "usersrated": 8776,
    "categories": [
-    "Strategy",
-    "Customizable"
+    "Strategy"
    ],
    "best_players": [
-    2
+    3,
+    4
    ],
-   "player_votes": 77,
+   "player_votes": 205,
    "rec_players": [
-    2
+    2,
+    3,
+    4
    ],
-   "blurb": "Witch and Hunter duel for the fate of Roanoke in an asymmetrical deduction card game.",
-   "digital": [
-    "Board Game Arena"
-   ],
-   "image": "https://cf.geekdo-images.com/UReUHUg3rKE0JkB2InwMfg__square200/img/xsdXLohdJA_Chbu27Pt89ycpyXg=/200x200/filters:strip_icc()/pic8063277.png",
-   "maxplayers": 2,
+   "blurb": "Triumph in the golden age of air travel.",
+   "digital": [],
+   "image": "https://cf.geekdo-images.com/Dkd1DKelqroYz21llrqJ_A__square200/img/_TWFYZkXlhTNorVwQcva0ApTWOQ=/200x200/filters:strip_icc()/pic5252922.jpg",
+   "maxplayers": 4,
    "maxplaytime": 60,
    "minplayers": 2,
-   "minplaytime": 30,
+   "minplaytime": 60,
    "themes": [
-    "Adventure",
-    "Bluffing",
-    "Card Game",
-    "Deduction",
-    "Fantasy"
+    "Aviation / Flight",
+    "Economic",
+    "Transportation"
    ],
-   "bga": {
-    "slug": "paganfateofroanoke",
-    "name": "Pagan: Fate of Roanoke",
-    "url": "https://boardgamearena.com/gamepanel?game=paganfateofroanoke",
-    "premium": true,
-    "status": "public",
-    "players": [
-     2
-    ],
-    "avg_minutes": 58,
-    "realtime": true,
-    "turnbased": true,
-    "tutorial": true,
-    "plays": 18407
-   },
+   "bga": null,
    "steam": [],
    "vtt": [],
    "note": null,
@@ -24893,7 +24931,7 @@
    "bgg_id": 386368,
    "name": "Ezra and Nehemiah",
    "year": 2024,
-   "rank": 461,
+   "rank": 462,
    "rating": 8.12,
    "weight": 3.85,
    "usersrated": 3734,
@@ -24921,45 +24959,6 @@
     "Ancient",
     "City Building",
     "Religious"
-   ],
-   "bga": null,
-   "steam": [],
-   "vtt": [],
-   "note": null,
-   "steam_delisted": false
-  },
-  {
-   "bgg_id": 303057,
-   "name": "Pan Am",
-   "year": 2020,
-   "rank": 462,
-   "rating": 7.52,
-   "weight": 2.4,
-   "usersrated": 8774,
-   "categories": [
-    "Strategy"
-   ],
-   "best_players": [
-    3,
-    4
-   ],
-   "player_votes": 205,
-   "rec_players": [
-    2,
-    3,
-    4
-   ],
-   "blurb": "Triumph in the golden age of air travel.",
-   "digital": [],
-   "image": "https://cf.geekdo-images.com/Dkd1DKelqroYz21llrqJ_A__square200/img/_TWFYZkXlhTNorVwQcva0ApTWOQ=/200x200/filters:strip_icc()/pic5252922.jpg",
-   "maxplayers": 4,
-   "maxplaytime": 60,
-   "minplayers": 2,
-   "minplaytime": 60,
-   "themes": [
-    "Aviation / Flight",
-    "Economic",
-    "Transportation"
    ],
    "bga": null,
    "steam": [],
@@ -25015,7 +25014,7 @@
    "rank": 464,
    "rating": 8.11,
    "weight": 3.56,
-   "usersrated": 3760,
+   "usersrated": 3761,
    "categories": [
     "Strategy"
    ],
@@ -25055,7 +25054,7 @@
    "rank": 465,
    "rating": 7.23,
    "weight": 2.28,
-   "usersrated": 24486,
+   "usersrated": 24487,
    "categories": [
     "Strategy"
    ],
@@ -25095,7 +25094,7 @@
    "rank": 466,
    "rating": 7.69,
    "weight": 1.98,
-   "usersrated": 6332,
+   "usersrated": 6333,
    "categories": [
     "Strategy",
     "Family"
@@ -25198,7 +25197,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 1460421
+    "plays": 1460937
    },
    "steam": [],
    "vtt": [],
@@ -25298,7 +25297,7 @@
    "rank": 470,
    "rating": 7.49,
    "weight": 2.54,
-   "usersrated": 9041,
+   "usersrated": 9043,
    "categories": [
     "Strategy"
    ],
@@ -25336,7 +25335,7 @@
    "rank": 471,
    "rating": 7.55,
    "weight": 2.81,
-   "usersrated": 7592,
+   "usersrated": 7593,
    "categories": [
     "Strategy"
    ],
@@ -25447,10 +25446,10 @@
    "bgg_id": 440540,
    "name": "Take Time",
    "year": 2025,
-   "rank": 473,
-   "rating": 7.71,
+   "rank": 472,
+   "rating": 7.72,
    "weight": 1.79,
-   "usersrated": 6047,
+   "usersrated": 6056,
    "categories": [
     "Family"
    ],
@@ -25492,7 +25491,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 17580
+    "plays": 17644
    },
    "steam": [],
    "vtt": [],
@@ -25554,7 +25553,7 @@
    "rank": 475,
    "rating": 8.01,
    "weight": 4.12,
-   "usersrated": 4036,
+   "usersrated": 4040,
    "categories": [
     "Strategy"
    ],
@@ -25699,7 +25698,7 @@
    "bgg_id": 119890,
    "name": "Agricola: All Creatures Big and Small",
    "year": 2012,
-   "rank": 478,
+   "rank": 479,
    "rating": 7.32,
    "weight": 2.35,
    "usersrated": 14379,
@@ -25766,10 +25765,10 @@
    "bgg_id": 365258,
    "name": "World Wonders",
    "year": 2023,
-   "rank": 479,
+   "rank": 480,
    "rating": 7.6,
    "weight": 2.25,
-   "usersrated": 7447,
+   "usersrated": 7448,
    "categories": [
     "Strategy",
     "Family"
@@ -25950,7 +25949,7 @@
    "rank": 483,
    "rating": 7.47,
    "weight": 1.91,
-   "usersrated": 9172,
+   "usersrated": 9176,
    "categories": [
     "Family"
    ],
@@ -25990,7 +25989,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 324101
+    "plays": 324243
    },
    "steam": [],
    "vtt": [],
@@ -26004,7 +26003,7 @@
    "rank": 484,
    "rating": 7.25,
    "weight": 2.91,
-   "usersrated": 21999,
+   "usersrated": 22000,
    "categories": [
     "Strategy",
     "Thematic"
@@ -26091,7 +26090,7 @@
    "rank": 486,
    "rating": 7.74,
    "weight": 3.33,
-   "usersrated": 5817,
+   "usersrated": 5818,
    "categories": [
     "Strategy"
    ],
@@ -26170,7 +26169,7 @@
    "rank": 488,
    "rating": 7.38,
    "weight": 1.08,
-   "usersrated": 13207,
+   "usersrated": 13212,
    "categories": [
     "Family"
    ],
@@ -26215,7 +26214,7 @@
     "realtime": true,
     "turnbased": false,
     "tutorial": true,
-    "plays": 208039
+    "plays": 208206
    },
    "steam": [],
    "vtt": [],
@@ -26229,7 +26228,7 @@
    "rank": 489,
    "rating": 7.49,
    "weight": 1.22,
-   "usersrated": 8610,
+   "usersrated": 8617,
    "categories": [
     "Family"
    ],
@@ -26270,7 +26269,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 381866
+    "plays": 382182
    },
    "steam": [],
    "vtt": [],
@@ -26326,7 +26325,7 @@
    "rank": 491,
    "rating": 7.48,
    "weight": 2.74,
-   "usersrated": 9170,
+   "usersrated": 9174,
    "categories": [
     "Strategy",
     "Family"
@@ -26365,7 +26364,7 @@
    "rank": 492,
    "rating": 7.31,
    "weight": 2.74,
-   "usersrated": 13922,
+   "usersrated": 13924,
    "categories": [
     "Strategy"
    ],
@@ -26406,7 +26405,7 @@
    "rank": 493,
    "rating": 7.25,
    "weight": 2.81,
-   "usersrated": 18576,
+   "usersrated": 18577,
    "categories": [
     "Strategy"
    ],
@@ -26446,8 +26445,8 @@
    "year": 2015,
    "rank": 494,
    "rating": 7.58,
-   "weight": 3.06,
-   "usersrated": 7105,
+   "weight": 3.05,
+   "usersrated": 7107,
    "categories": [
     "Strategy"
    ],
@@ -26483,7 +26482,7 @@
    "rank": 495,
    "rating": 7.49,
    "weight": 3.36,
-   "usersrated": 8224,
+   "usersrated": 8226,
    "categories": [
     "Strategy"
    ],
@@ -26524,11 +26523,11 @@
      3,
      4
     ],
-    "avg_minutes": 26,
+    "avg_minutes": 27,
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 32611
+    "plays": 32623
    },
    "steam": [],
    "vtt": [],
@@ -26542,7 +26541,7 @@
    "rank": 496,
    "rating": 7.92,
    "weight": 2.33,
-   "usersrated": 4688,
+   "usersrated": 4690,
    "categories": [
     "Strategy",
     "Family"
@@ -26678,7 +26677,7 @@
     "realtime": true,
     "turnbased": true,
     "tutorial": true,
-    "plays": 212212
+    "plays": 212656
    },
    "steam": [],
    "vtt": [
